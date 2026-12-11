@@ -2340,8 +2340,8 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
-    resposta: false,
+    texto: "Etanol: crise e oportunidades. No cenário de crises mundiais, o etanol brasileiro se destaca principalmente por ser uma alternativa aos combustíveis fósseis no processo de descarbonização. Ele pode ser considerado um protagonista e uma resposta nacional e renovável à crescente demanda mundial por diversificação de combustíveis. (Disponível em: www.etanoleficiente.org.br. Acesso em: 9 abr. 2026 Adaptado. Do ponto de vista ambiental, qual aspecto pode ser considerado vantajoso na produção do referido combustívl?As emissões decorrentes da combustão do etanol são utilizadas no desenvolvimento da cana-de-açúcar, pois são incorporadas ao ciclo do carbono.",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
