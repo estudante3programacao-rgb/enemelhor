@@ -2345,8 +2345,8 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
-    resposta: false,
+    texto: "Como um júri, a seleção natural atua nas possibilidades trazidas à sua presença.” (KARDONG, Kenneth V. Vertebrados: anatomia comparada, função e evolução. São Paulo: Roca, 2010. O trecho “possibilidades trazidas à sua presença”), na citação, refere-se: à variação dos indivíduos.", 
+    resposta: true,
     dificuldade: "fácil"
   },
   {
