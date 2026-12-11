@@ -2330,7 +2330,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
+    texto: "Texto I. PORTINARI, Candido. Palhacinhos na gangorra. Óleo sobre tela, 54 cm × 85 cm, 1957. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026. Texto II. PORTINARI, Candido. Futebol. Óleo sobre tela, 97 cm × 130 cm, 1935. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026. Palhacinhos na gangorra (1957) e Futebol (1935) são obras de Portinari que têm em comum a representação: de estéticas relacionadas ao contexto artístico-cultural impressionista.",
     resposta: false,
     dificuldade: "fácil"
   },
