@@ -2360,8 +2360,8 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
-    resposta: false,
+    texto: "Ao trafegar à noite, é necessário manter os faróis dos veículos acesos. Quando a umidade relativa do ar é baixa, o motorista consegue ter boa visibilidade da pista. No entanto, em noites em que há neblina, essa visibilidade é reduzida. Nessa situação, a visibilidade reduzida deve-se à: dispersão da luz pelas gotículas de água suspensas no ar.",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
