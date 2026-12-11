@@ -2365,7 +2365,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
+    texto: "E venham, então, os alegres incendiários de dedos carbonizados! Vamos! Ateiem fogo às estantes das bibliotecas! Desviem o curso dos canais, para inundar os museus! Empunhem as picaretas, os machados, os martelos e deitem abaixo sem piedade as cidades veneradas! (MARINETTI, F. T. Manifesto futurista. Disponível em: www.sibila.com.br. Acesso em: 2 ago. 2012. Adaptado). Que princípio marcante do Futurismo e comum a várias correntes artísticas e culturais das primeiras três décadas do século XX está destacado no texto: a memória é um elemento crucial da identidade cultural. ",
     resposta: false,
     dificuldade: "fácil"
   },
