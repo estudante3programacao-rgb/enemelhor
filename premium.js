@@ -2350,7 +2350,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
+    texto: "Em 2012, durante várias campanhas de combate à dengue, uma das ações de prevenção foi a eliminação de espécimes de plantas epífitas conhecidas como bromélias, por facilitarem o acúmulo de água parada em suas folhas sobrepostas. (Disponível em: www.ensp.fiocruz.br. Acesso em: 28 fev. 2012. Adaptado). A eliminação dessas plantas foi justificada para o combate à dengue porque: os mosquitos adultos das espécies vetoras se abrigam entre as suas folhas sobrepostas",
     resposta: false,
     dificuldade: "fácil"
   },
