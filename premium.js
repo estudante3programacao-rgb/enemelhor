@@ -2335,8 +2335,8 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
-    resposta: false,
+    texto: "A inteligência artificial (IA) é cada vez mais usada na produção de textos. Mas isso também está se tornando um problema, especialmente em ambientes acadêmicos, em que autenticidade e originalidade são fatores essenciais. Assim, também cresce a demanda por detectores de textos gerados por IA, o que exige cuidados por professores, pesquisadores e editores. A função principal dos detectores de textos gerados por IA é analisar vários recursos linguísticos, como estrutura de frases, escolha de palavras e elementos estilísticos. Essas ferramentas geralmente empregam algoritmos de aprendizado de máquina treinados em grandes conjuntos de dados para reconhecer padrões típicos de textos produzidos por IA. A precisão desses detectores, no entanto, pode variar dependendo da complexidade do texto, da língua e da sofisticação da IA que o gerou. (PIMENTEL, André S. Disponível em: https://g1.globo.com. Acesso em: 24 set. 2025. Adaptado). De acordo com essa reportagem, uma tecnologia que identifica textos produzidos por inteligência artificial é caracterizada por reconhecer: padrões de escrita.",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
