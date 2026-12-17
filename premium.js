@@ -2370,7 +2370,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "",
+    texto: "<p>Por séculos, o Rio Reno tem sido uma rota de navegação confiável, ajudando a criar gigantes fabris ao longo de suas margens. No entanto, esses dias parecem estar no fim, pois o nível da água tem diminuído regularmente, o que impede a navegação fluvial do final do verão até o outono. Isso mostra como a crise climática atinge as economias dos países ricos.</p><p>(Disponível em: www.estadao.com.br. Acesso em: 10 ago. 2023. Adaptado)</p><p>O efeito econômico do problema ambiental apresentado no texto é: Sucateamento da indústria de transformação.</p>",
     resposta: false,
     dificuldade: "fácil"
   }, 
