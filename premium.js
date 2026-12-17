@@ -2485,22 +2485,22 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Atribuo a causa desse florescimento estéril a um sistema de educação falso, extraído de livros sobre o assunto escrito por homens que, ao considerar as mulheres mais como fêmeas do que como criaturas humanas, estão mais ansiosos em torná-las damas sedutoras do que esposas afetuosas e mães racionais. O entendimento do sexo feminino tem sido tão distorcido por essa homenagem ilusória de que as mulheres civilizadas de nosso século, com raras exceções, anseiam apenas inspirar amor, quando deveriam nutrir uma ambição mais nobre e exigir respeito por suas capacidades e virtudes.</p><p>(WOLLSTONECRAFT, M. Reivindicação dos direitos da mulher. São Paulo: Boitempo, 2016)</p><p>Nesse texto, escrito no século XVIII, a autora reivindica para as mulheres a: valorização de seu papel social.</p>",
+    resposta: true,
+    dificuldade: "fácil"
+  },
+  {
+    texto: "<p>Como conclusão provisória, parece então que a globalização tem, sim, o efeito de contestar e deslocar as identidades centradas e “fechadas” de uma  cultura nacional. Ela tem um efeito pluralizante sobre as identidades, produzindo uma variedade de possibilidades e novas posições de identificação, e tornando as identidades mais posicionais, mais políticas, mais plurais e diversas; menos fixas, unificadas ou trans-históricas.</p><p>(HALL, S. A identidade cultural na pós-modernidade. Rio de Janeiro: DP&A, 2011)</p><p>De acordo com o texto, o processo apresentado contribuiu para: inverter os fluxos das migrações.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
+    texto: "<p>Eu sentia falta do futuro. É claro que eu sabia, muito mesmo antes da recorrência dele, que nunca envelheceria. Era muito provável que eu nunca mais fosse ver o oceano de uma altura de trinta mil pés de novo, uma distância tão grande que não dá nem para distinguir as ondas, nem nenhum barco, de um jeito que faz o oceano parecer um enorme e infinito monólito. Eu poderia imaginá-lo. Eu poderia me lembrar dele. Mas não poderia vê-lo de novo, e me ocorreu que a ambição voraz dos seres humanos nunca é saciada quando os sonhos são realizados, porque há sempre a sensação de que tudo poderia ter sido feito melhor e ser feito outra vez.</p><p>(GREEN, J. A culpa é das estrelas. Rio de Janeiro: Intrínseca, 2012)</p><p>O texto apresenta uma reflexão da personagem acerca de um problema característico da filosofia contemporânea, que trata da(s): finitude humana.</p>",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
-    dificuldade: "fácil"
-  },
-  {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Há experiências de lutas sociais de reapropriação cultural da natureza que são movimentos emblemáticos, como a dos seringueiros no Brasil, que da luta sindical para a comercialização da borracha cheg aram a inventar o conceito de reserva extrativista e estão avançando para um novo modo de produção, uma nova racionalidade produtiva, mostrando que é possível viver bem, e não apenas sobreviver, em harmonia com a natureza que habitam. O novo planeta que podemos imaginar é feito desses territórios produtivos que não são apenas economias de autossubsistência mas economias que potencializam a produtividade ecológica de seus territórios.</p><p>(LEFF, E. Discursos sustentáveis. São Paulo: Cortez, 2010. Adaptado)</p><p>O texto expõe a possibilidade de uma nova racionalidade produtiva por meio de uma gestão territorial que se baseia na: integração de mercados regidos por pressões regionais.</p>",
     resposta: false,
     dificuldade: "fácil"
   }
