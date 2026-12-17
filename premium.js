@@ -2375,8 +2375,8 @@ const perguntasPremium = [
     dificuldade: "fácil"
   }, 
   {
-    texto: "",
-    resposta: false,
+    texto: "<p>Pela falta de chuvas, a geração de energia eólica, solar e térmica atingiu níveis recordes em agosto de 2021, quando as hidrelétricas ficaram com cerca de 50% do total. Para um professor da Universidade Federal da Bahia, essa queda não é uma surpresa. “Não aconteceu de uma hora para outra. Se olharmos o mapa do Brasil, um dos grandes provedores de água é a Floresta Amazônica. Se você diminui a floresta, diminui a quantidade de água que vai para a atmosfera”, explica.</p><p>(BORGES, T. O fantasma do apagão. Disponível em: www.correio24horas.com.br. Acesso em: 9 out. 2021. Adaptado)</p><p>De acordo com o texto, a dificuldade na produção de energia é causada pela alteração da(s): paisagem em locais estratégicos.</p>",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
