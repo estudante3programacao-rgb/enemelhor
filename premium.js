@@ -2060,7 +2060,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Em 1914, uma expedição estudantil saiu da Rússia em direção à América do Sul, sendo considerada a segunda campanha científica da Rússia no continente depois da longa viagem do barão Langsdorff pelo interior do Brasil na primeira metade do século XIX. O empreendimento foi enviado pelo Museu de Antropologia e Etnografia de São Petersburgo e integrado por cinco jovens cientistas, sendo dois zoólogos, dois etnógrafos e um antropólogo, cujo objetivo era a coleta de material de valor biológico e etnográfico para compor coleções nas instituições que participaram de seu financiamento. A expedição passou por países como Brasil, Paraguai e Argentina, resultando em amplo material manuscrito e algumas publicações, além dos objetos coletados.</p><p>(CARNEIRO, L. A. F. A Rússia no Brasil do início do século XX. Rio de Janeiro: Casa de Oswaldo Cruz, 2015. Adaptado)</p><p>Além do significado científico, o evento mencionado conectava-se a um projeto nacionalista de caráter: lúdico e filantrópico.</p>",
+    texto: "<p>Em 1914, uma expedição estudantil saiu da Rússia em direção à América do Sul, sendo considerada a segunda campanha científica da Rússia no continente depois da longa viagem do barão Langsdorff pelo interior do Brasil na primeira metade do século XIX. O empreendimento foi enviado pelo Museu de Antropologia e Etnografia de São Petersburgo e integrado por cinco jovens cientistas, sendo dois zoólogos, dois etnógrafos e um antropólogo, cujo objetivo era a coleta de material de valor biológico e etnográfico para compor coleções nas instituições que participaram de seu financiamento. A expedição passou por países como Brasil, Paraguai e Argentina, resultando em amplo material manuscrito e algumas publicações, além dos objetos coletados.</p><p>(CARNEIRO, L. A. F. A Rússia no Brasil do início do século XX. Rio de Janeiro: Casa de Oswaldo Cruz, 2015. Adaptado)</p><p>Além do significado científico, o evento mencionado conectava-se a um projeto nacionalista de caráter: lúdico e filantrópico, imperialista e colonizador.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2400,37 +2400,37 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Moradores de Berlim protestaram contra a demolição de um trecho do muro que dividiu a cidade durante quase três décadas. Tratado como patrimônio cultural e histórico da cidade, o East Side Gallery, repleto de grafites emblemáticos, está na mira de uma construtora que pretende levantar um condomínio de luxo às margens do Rio Spree, que corta a cidade.</p><p>(ALMEIDA, R. Alemães impedem demolição de último trecho original do muro de Berlim. Disponível em: http://operamundi.uol.com.br. Acesso em: 2 fev. 2021. Adaptado).</p><p>A demolição do símbolo histórico mencionado representa uma: adesão à arquitetura neoclássica.</p>",
+    texto: "<p>Moradores de Berlim protestaram contra a demolição de um trecho do muro que dividiu a cidade durante quase três décadas. Tratado como patrimônio cultural e histórico da cidade, o <i>East Side Gallery</i>, repleto de grafites emblemáticos, está na mira de uma construtora que pretende levantar um condomínio de luxo às margens do Rio Spree, que corta a cidade.</p><p>(ALMEIDA, R. Alemães impedem demolição de último trecho original do muro de Berlim. Disponível em: http://operamundi.uol.com.br. Acesso em: 2 fev. 2021. Adaptado).</p><p>A demolição do símbolo histórico mencionado representa uma: adesão à arquitetura neoclássica.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Pesquisa pioneira no Brasil propõe o uso de energia do solo para climatizar edifícios</p><p>ela primeira vez na história, o Brasil terá um prédio que usa energia do solo para climatizar seus ambientes. Uma pesquisa inovadora avaliou o uso das fundações de edifícios como meio para a troca de energia térmica entre o prédio e o subsolo. A energia geotérmica é aquela encontrada dentro da crosta terrestre, seja no solo, nas rochas ou mesmo na água, sendo identificada pela temperatura. Essa energia pode ser transferida para a superfície por processos de troca térmica a partir das fundações da edificação</p><p>(Disponível em: https://jornal.usp.br. Acesso em: 7 nov. 2021. Adaptado)</p><p>Para o sistema elétrico brasileiro, a expansão de tecnologias como a descrita no texto representa uma tendência de: homogeneização da oferta da matriz produtiva.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Em decorrência da naturalização da inferioridade social da mulher e da concepção de justiça do Estado, baseada na igualdade abstratamente concebida, torna-se possível convencer o Estado burguês a conceber e implementar políticas públicas cujo conteúdo se define pela discriminação positiva de mulheres, embora isso aparentemente seja paradoxal.</p><p>(SAFFIOTI, H.; ALMEIDA, S. S. Violência de gênero, poder e impotência. Rio de Janeiro: Revinter, 1995. Adaptado).</p><p> O contexto atual, qual medida atende ao tipo de política pública abordada no texto é: criação de delegacia especializada.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
    {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Com o objetivo de auxiliar a prevenção e o combate a incêndios no Cerrado, o Centro de Sensoriamento Remoto da Universidade Federal de Minas Gerais (UFMG) desenvolveu um modelo computacional capaz de prever o comportamento do fogo. Essa tecnologia integra o projeto Monitoramento do Cerrado, do qual também participa o Instituto Nacional de Pesquisas Espaciais (Inpe). O instituto produz e processa dados de satélite sobre focos de calor para determinar a localização de incêndios no bioma. Esses focos são o ponto de ignição para o modelo desenvolvido na UFMG: com base em outros dados, como relevo, ventos, umidade e biomassa seca, a ferramenta estima as áreas com maior risco de incêndio e prevê a intensidade e a direção de propagação do fogo no Cerrado brasileiro</p><p>(LAGES, L. Tecnologia antiqueimada. Revista Minas Faz Ciência, n. 84, dez. 2020 – jan.-fev. 2021. Adaptado).</p><p>Em relação à causa ambiental, o uso da tecnologia mencionada indica a: influência da produção orgânica.</p>", 
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>A missão dos governantes consiste em promover a felicidade da sociedade, punindo e recompensando. A parte da missão de governo que consiste em punir constitui mais particularmente o objeto da lei penal. A obrigatoriedade ou necessidade de punir uma ação é proporcional à medida que tal ação tende a perturbar a felicidade e à medida que a tendência do referido ato é perniciosa. A felicidade consiste naquilo que já vimos,  ou seja, em desfrutar prazeres e em estar isento de dores.</p><p>(BENTHAM, J. Uma introdução aos princípios da moral e da legislação. São Paulo: Abril Cultural, 1974. Adaptado)</p><p> A perspectiva de justiça que emerge da relação, estabelecida no texto, entre punição e felicidade é: aplicação de meios para atingir um fim.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>A Roda dos Expostos de Salvador (Bahia) data de 1726 e foi uma das instituições implantadas com o objetivo de acolher e prover um encaminhamento para a criança recém-nascida abandonada. Essa assistência fundamenta va-se em práticas caritativas, paternalistas e imediatistas que visavam ao cuidado básico da criança e, especialmente, à salvação da sua alma, via batismo, devido à alta mortalidade.</p><p>(BORRIONE, R.; CHAVES, A. M. Análise documental e contexto de desenvolvimento. Disponível em: www.scielo.br. Acesso em: 15 ago. 2013)</p><p>A instituição apresentada no texto justificava-se pelo(a): reconhecimento de vínculos familiares.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Fragmentada em pequenos grupos, fragilizada pela ausência de algum tipo de organização ampla, tendo que carregar o peso do preconceito racial que se transfere do negro para a cultura negra, a religião dos orixás tem poucas chances de se sair melhor na competição — desigual — com outras religiões. Silenciosamente, assistimos hoje a um verdadeiro massacre das religiões afro-brasileiras.</p><p>(PRANDI, R. O Brasil com axé. Estudos Avançados, n. 52, dez. 2004)</p><p>No processo de invisibilização dos cultos afro-brasileiros, o texto associa os seguintes elementos essenciais: Precariedade de coesão representativa e recusa da alteridade.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
