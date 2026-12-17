@@ -2430,13 +2430,13 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Fragmentada em pequenos grupos, fragilizada pela ausência de algum tipo de organização ampla, tendo que carregar o peso do preconceito racial que se transfere do negro para a cultura negra, a religião dos orixás tem poucas chances de se sair melhor na competição — desigual — com outras religiões. Silenciosamente, assistimos hoje a um verdadeiro massacre das religiões afro-brasileiras.</p><p>(PRANDI, R. O Brasil com axé. Estudos Avançados, n. 52, dez. 2004)</p><p>No processo de invisibilização dos cultos afro-brasileiros, o texto associa os seguintes elementos essenciais: Precariedade de coesão representativa e recusa da alteridade.</p>",
-    resposta: false,
+    texto: "<p>Fragmentada em pequenos grupos, fragilizada pela ausência de algum tipo de organização ampla, tendo que carregar o peso do preconceito racial que se transfere do negro para a cultura negra, a religião dos orixás tem poucas chances de se sair melhor na competição — desigual — com outras religiões. Silenciosamente, assistimos hoje a um verdadeiro massacre das religiões afro-brasileiras.</p><p>(PRANDI, R. O Brasil com axé. Estudos Avançados, n. 52, dez. 2004)</p><p>No processo de invisibilização dos cultos afro-brasileiros, o texto associa os seguintes elementos essenciais: precariedade de coesão representativa e recusa da alteridade.</p>",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
+    texto: "<p>Do ponto de vista administrativo e judicial, a desapropriação da fazenda Cabaceiras, localizada na região sul do estado do Pará, é a primeira da história motivada pelo desrespeito à função social de um imóvel rural, como prevê a Constituição Federal de 1988, em decorrência da exploração de “trabalho em condições análogas à escravidão”. Na realidade, essa desapropriação não se deu apenas pela ocorrência de relações de trabalho extremamente degradantes, mas também pelas graves infrações ambientais verificadas na fazenda — o que também configura um ataque à função social da terra, de acordo com os preceitos constitucionais</p><p>(BARROS, C. J. A conquista da fazenda Cabaceiras. Disponível em: www.agb.org.br. Acesso em: 15 maio 2023)</p><p>O texto considera a promoção da justiça como um mecanismo de: revisão das desigualdades econômicas.</p>",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
