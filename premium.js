@@ -2440,38 +2440,38 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>O rompimento da barragem de Fundão levou muito consigo. A lama soterrou sonhos e modificou de forma permanente centenas de vidas nascidas e criadas em Bento Rodrigues e Paracatu, em Mariana (MG). Mas não somente. Ao se estender ao longo do rio, outras famílias e histórias foram atingidas de formas diferentes. Ao fugirem dos rejeitos que rapidamente tomaram as localidades, deixaram para trás os resquícios da vida que tiveram até o 5 de novembro de 2015. Nada jamais seria igual</p><p>(SANTOS, P. Histórias soterradas. Curinga, n. 19, nov. 2016. Adaptado).</p><p>Conforme o texto, o evento gerou o seguinte impacto na relação entre as pessoas e o seu espaço vivido: fragilização de vínculos afetivos.</p>",
+    resposta: true,
+    dificuldade: "fácil"
+  },
+  {
+    texto: "<p>A finalidade mais marcante em toda a história dos mapas, desde o seu início, teria sido a de estarem sempre voltados à prática, principalmente a serviço da dominação, do poder. Sempre registraram o que mais interessava a uma minoria, fato este que acabou estimulando o incessante aperfeiçoamento deles.</p><p>(MARTINELLI, M. Mapas da geografia e cartografia temática. São Paulo: Contexto, 2011. Adaptado).</p><p>No texto, a cartografia é apresentada como um instrumento usado essencialmente para a: revalorização de culturas reprimidas.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Bertrand Russell conta a história de um peru que descobrira, em sua primeira manhã na fazenda de perus, que fora alimentado às 9 da manhã. Contudo, ele não tirou conclusões apressadas. Esperou até recolher um grande número de observações do fato de que era alimentado às 9 da manhã e fez essas observações sob uma ampla variedade de circunstâncias, às quartas e quintas-feiras, em dias quentes e dias frios, em dias chuvosos e dias secos. A cada dia acrescentava uma outra proposição de observação à sua lista. Finalmente, sua consciência ficou satisfeita e ele concluiu. “Eu sou alimentado sempre às 9 da manhã”.</p><p>(CHALMERS, A. O que é ciência, afinal? São Paulo: Brasiliense, 1993. Adaptado)</p><p>O tipo de raciocínio corresponde ao padrão de pensamento exibido pelo personagem do texto é: indutivo, porque observa eventos particulares e infere leis universais.</p>",
+    resposta: true,
+    dificuldade: "fácil"
+  },
+  {
+    texto: "<p>No Brasil, os remanescentes de antigos quilombos, “mocambos”, “comunidades negras rurais”, “quilombos contemporâneos”, “comunidades quilombolas” ou “terras de preto” referem-se a um mesmo patrimônio territorial e cultural inestimável, que só recentemente passaram a ter atenção do Estado e ser do interesse de algumas autoridades e organismos oficiais.</p><p>(ANJOS, R. S. A. Cartografia e quilombos: territórios étnicos africanos no Brasil. Africana Studia, n. 9, 2007)</p><p>Na esfera de ação do Estado, com a Constituição de 1988, os espaços mencionados tornaram-se objeto de: medidas de homogeneização educacional.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
+    texto: "<p>Resumamos os principais caracteres de um rizoma: diferentemente das árvores ou de suas raízes, o rizoma conecta um ponto qualquer com outro ponto qualquer e cada um de seus traços não remete necessariamente a traços de mesma natureza. Contra os sistemas centrados (e mesmo policentrados), de comunicação hierárquica e ligações preestabelecidas, o rizoma é um sistema a-centrado não hierárquico e não significante, sem general, sem memória organizadora ou autômato central, unicamente definido por uma circulação de estados.</p><p>(DELEUZE, G.; GUATTARI, F. Mil platôs.São Paulo: Editora 34, 1995. Adaptado)</p><p> O elemento da cultura contemporânea se relaciona às características do conceito de rizoma, conforme descrito no texto, é: pluralidade de interações.</p>",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
+    texto: "<p>Os salões permitiam aos escritores da época do Iluminismo adentrar no universo dos poderosos. Figuras como as de Voltaire e Duclos exortavam seus “irmãos” a aproveitarem da mobilidade que era oferecida pela ordem social do Antigo Regime, juntando-se à elite. Nos últimos decênios do Ancien Régime, ele foi se tornando cada vez mais o reduto dos filósofos do Alto Iluminismo, que deixavam os cafés para os tipos inferiores de literário. Com efeito, os cafés se constituíram na antítese lógica dos salões. Eles eram abertos a todos, a um passo da rua. Como é possível constatar, salões e cafés constituem interessantes instituições do espaço público literário através das quais é possível vislumbrar as bases sociais nas quais se assentavam o Alto e o Baixo Iluminismo.</p><p>(HABERMAS, J. Mudança estrutural da esfera pública: investigações quanto a uma categoria da sociedade burguesa. Rio de Janeiro: Tempo Brasileiro, 1984.Adaptado)</p><p>No período iluminista, os espaços sociais mencionados contribuíram para: segregar pensadores e aumentar a circulação de ideias.</p>",
+    resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
-    dificuldade: "fácil"
-  },
-  {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
-    dificuldade: "fácil"
-  },
-  {
-    texto: "<p></p><p></p><p></p>",
-    resposta: false,
+    texto: "<p>As capas dos folhetos de cordel, já então ilustradas por postais fotográficos, desenhos ou fotogramas de filmes, demoravam mais de uma semana para serem transformadas em clichês em Recife ou Fortaleza, o que levou a que santeiros e artesãos locais fossem requisitados para cortar na umburana — madeira preferida para o taco xilográfico pela facilidade do talhe e abundância — princesas, dragões, cangaceiros.</p><p>(CARVALHO, G. Xilogravura: os percursos da criação popular. Revista do Instituto de Estudos Brasileiros, n. 39, 1986. Adaptado).</p><p>No início do século XX, a incorporação da técnica de produção descrita no texto promoveu uma renovação da: estética editorial.</p>", 
+    resposta: true,
     dificuldade: "fácil"
   },
   {
