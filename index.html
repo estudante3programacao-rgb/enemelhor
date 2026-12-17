@@ -87,6 +87,54 @@
             Reiniciar posição
           </button>
        </div>
+       <script>
+         const cena = document.getElementById("cena");
+         const cubo = document.getElementById("cubo");
+         const resetar = document.getElementById("resetar");
+
+         let rotacaoX = -25;
+         let rotacaoY = -35;
+         let arrastando = false;
+         let inicioX = 0;
+         let inicioY = 0;
+
+         function atualizarCubo() {
+           cubo.style.transform =
+             `rotateX(${rotacaoX}deg) rotateY(${rotacaoY}deg)`;
+         }
+
+         cena.addEventListener("pointerdown", (e) => {
+           arrastando = true;
+           inicioX = e.clientX;
+           inicioY = e.clientY;
+           cena.setPointerCapture(e.pointerId);
+         });
+
+         cena.addEventListener("pointermove", (e) => {
+           if (!arrastando) return;
+
+           rotacaoY += (e.clientX - inicioX) * 0.7;
+           rotacaoX -= (e.clientY - inicioY) * 0.7;
+
+           inicioX = e.clientX;
+           inicioY = e.clientY;
+
+           atualizarCubo();
+         });
+
+         function parar() {
+           arrastando = false;
+         }
+
+         cena.addEventListener("pointerup", parar);
+         cena.addEventListener("pointercancel", parar);
+
+         resetar.addEventListener("click", () => {
+           rotacaoX = -25;
+           rotacaoY = -35;
+           atualizarCubo();
+         });    
+       </script>
     </section>
     
     <section id="projetos" class="projetos">
