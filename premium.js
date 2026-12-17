@@ -2373,7 +2373,8 @@ const perguntasPremium = [
     texto: "",
     resposta: false,
     dificuldade: "fácil"
-  },  {
+  }, 
+  {
     texto: "",
     resposta: false,
     dificuldade: "fácil"
