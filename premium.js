@@ -2475,12 +2475,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>Cada objeto é, em si mesmo, um sistema funcionando sistemicamente. Um grande supermercado ou shopping center seria incapaz de existir se não fossem servidos por vias rápidas, estacionamentos adequados e acessíveis, sistemas de transportes públicos com horários regulares e conhecidos e se, no seu próprio interior, as atividades não estivessem subordinadas a uma coordenação. Esse é o caso dos armazéns, dos silos etc. Os portos, a rede rodoviária de um país e, sobretudo, a rede ferroviária são exemplos de objetos complexos e sistêmicos.</p><p>(SANTOS, M. A natureza do espaço: técnica, tempo, razão e emoção. São Paulo: Hucitec, 1996. Adaptado)</p><p>De acordo com o texto, o território torna-se cada vez mais dotado de objetos com a finalidade de intensificar: dinamização dos fluxos.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p><p></p><p></p>",
+    texto: "<p>A pessoa com deficiência de qualquer modalidade — seja visual, auditiva, física ou mental — encontra-se em uma posição de grande vulnerabilidade em relação às pessoas sem deficiência, sendo frequentemente marcante a assimetria das relações de poder na interação entre ambas. Tal assimetria de relação hierárquica é multiplicada conforme a severidade de cada caso, sendo ampliada se a pessoa com necessidades especiais pertencer a um outro grupo de risco, por exemplo, se for mulher ou criança></p><p>(PASIAN, M. S. A negligência parental e a relação com a deficiência: o que mostra a pesquisa nacional. Revista Educação Especial, n. 53, set.-dez. 2015. Adaptado).</p><p>A realidade abordada no texto indica a necessidade de se promover uma ética interpessoal centrada no:  cerceamento, arregimentação e controle de entidades.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
