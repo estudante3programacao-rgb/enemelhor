@@ -169,6 +169,73 @@ h1 {
     line-height: 1.6;
 }
 
+.cubo-container {
+  margin: 35px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.cubo-container h3 {
+  color: #fff;
+  font-size: 22px;
+}
+
+.cena {
+  width: 260px;
+  height: 260px;
+  perspective: 800px;
+  margin: auto;
+  cursor: grab;
+  touch-action: none;
+}
+
+.cena:active {
+  cursor: grabbing;
+}
+
+.cubo {
+  width: 150px;
+  height: 150px;
+  position: relative;
+  margin: 55px auto;
+  transform-style: preserve-3d;
+  transform: rotateX(-25deg) rotateY(-35deg);
+}
+
+.face {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: #fff;
+  border: 3px solid #17365b;
+  color: #17365b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.frente { transform: translateZ(75px); }
+.tras { transform: rotateY(180deg) translateZ(75px); }
+.direita { transform: rotateY(90deg) translateZ(75px); }
+.esquerda { transform: rotateY(-90deg) translateZ(75px); }
+.topo { transform: rotateX(90deg) translateZ(75px); }
+.base { transform: rotateX(-90deg) translateZ(75px); }
+
+.cubo-instrucao {
+  color: #fff;
+}
+
+#resetar {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fff;
+  color: #17365b;
+}
+
 .projetos {
     padding: 6rem 2rem;
     justify-content: center;
