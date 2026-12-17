@@ -2095,7 +2095,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p><b>O que eu queria ter sido</b></p><p>Um nome para o que sou, importa muito pouco. Importa o que eu gostaria de ser. O que eu gostaria de ser era uma lutadora. Quero dizer, uma pessoa que luta pelo bem dos outros. Isso desde pequena eu quis. Por que foi o destino me levando a escrever o que já escrevi, em vez de também desenvolver em mim a qualidade de lutadora que eu tinha? Em pequena, minha família por brincadeira chamava-me de “a protetora dos animais”. Porque bastava acusarem uma pessoa para eu imediatamente defendê-la. E eu sentia o drama social com tanta intensidade que vivia de coração perplexo diante das grandes injustiças a que são submetidas as chamadas classes menos privilegiadas.</p><p>(LISPECTOR, C. Aprendendo a viver. Rio de Janeiro: Rocco Digital, 2013.)</p><p>A reflexão contida no texto faz referência aos pressupostos de uma doutrina ética representada pelo: estado eudaimônico.</p>",
+    texto: "<p><b>O que eu queria ter sido</b></p><p>Um nome para o que sou, importa muito pouco. Importa o que eu gostaria de ser. O que eu gostaria de ser era uma lutadora. Quero dizer, uma pessoa que luta pelo bem dos outros. Isso desde pequena eu quis. Por que foi o destino me levando a escrever o que já escrevi, em vez de também desenvolver em mim a qualidade de lutadora que eu tinha? Em pequena, minha família por brincadeira chamava-me de “a protetora dos animais”. Porque bastava acusarem uma pessoa para eu imediatamente defendê-la. E eu sentia o drama social com tanta intensidade que vivia de coração perplexo diante das grandes injustiças a que são submetidas as chamadas classes menos privilegiadas.</p><p>(LISPECTOR, C. Aprendendo a viver. Rio de Janeiro: Rocco Digital, 2013.)</p><p>A reflexão contida no texto faz referência aos pressupostos de uma doutrina ética representada pelo: estado eudaimônico e pensamento altruístico</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2390,117 +2390,117 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p>Em toda a sua carreira política, Getúlio Vargas sempre contara com o seu talento pessoal de persuasão e poder de manipulação. Agora, porém, seus amigos começavam a perceber que ele parecia envelhecido e cansado. A principal figura da oposição, concordavam eles, era o belicoso jornalista Carlos Lacerda. Se ao menos pudessem “removê-lo” do cenário político, talvez Vargas se salvasse da situação. Esses seguidores decidiram tomar o assunto em suas próprias mãos com o atentado da Rua Tonelero.</p><p>(SKDIMORE, T. Brasil: de Getúlio a Castelo. Rio de Janeiro: Paz e Terra, 2003. Adaptado)</p><p>Nesse contexto, a ação dos aliados de Getúlio Vargas teve como consequência imediata o(a): intensificação dos ataques do grupo udenista. </p>",
+    resposta: true,
+    dificuldade: "fácil"
+  },
+  {
+    texto: "<p>Nos Estados Unidos, um hotel perto de um parque foi engolido por uma enorme cratera. E não é a primeira vez que esse tipo de incidente acontece na Flórida. Em minutos, uma ala inteira do hotel era engolida pela cratera de 30 metros de diâmetro e cinco de profundidade. O diretor do resort em Clermont, perto dos parques temáticos da Flórida, diz que o prédio tinha 15 anos, e que até então o solo nunca havia apresentado problemas. Os afundamentos são um fenômeno comum na Flórida por causa das formações de calcário e argila no subsolo, mas às vezes chuvas fortes, ou a drenagem do solo para construção, acabam contribuindo para o surgimento desses buracos.</p><p>(Disponível em: http://g1.globo.com. Acesso em: 10 dez. 2024. Adaptado)</p><p>A situação de desmoronamento do solo descrita no texto origina-se da: ação do intemperismo químico.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p>Moradores de Berlim protestaram contra a demolição de um trecho do muro que dividiu a cidade durante quase três décadas. Tratado como patrimônio cultural e histórico da cidade, o East Side Gallery, repleto de grafites emblemáticos, está na mira de uma construtora que pretende levantar um condomínio de luxo às margens do Rio Spree, que corta a cidade.</p><p>(ALMEIDA, R. Alemães impedem demolição de último trecho original do muro de Berlim. Disponível em: http://operamundi.uol.com.br. Acesso em: 2 fev. 2021. Adaptado).</p><p>A demolição do símbolo histórico mencionado representa uma: adesão à arquitetura neoclássica.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
-    resposta: false,
-    dificuldade: "fácil"
-  },
-  {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
    {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p></p>",
+    texto: "<p></p><p></p><p></p>",
     resposta: false,
     dificuldade: "fácil"
   }
