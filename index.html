@@ -375,7 +375,22 @@ MatrizNumber(0,9,7,2,3,4,6,5,1);
           <h3 class="ordem-premium" id="numeroQuestaoPremium">1</h3> 
           
           <p class="teste-pergunta-premium" id="perguntaPremium"></p>
-        </div>
+          <div class="ajuda-premium">
+            <button class="livro-premium"
+              onmouseenter="mostrarAjudaPremium()"
+              onclick="mostrarAjudaPremium()">
+                📖
+            </button>
+
+            <div id="comentarioFlutuantePremium"
+                 class="comentario-flutuante-premium">
+
+            <h3>Vamos aprender com a questão!</h3>
+
+            <p id="comentarioTextoPremium"></p>
+
+            </div>
+         </div>
 
       <div class="teste-botoes-premium">
         <button class="btn-opcao-premium" onclick="responderPremium(true)">
