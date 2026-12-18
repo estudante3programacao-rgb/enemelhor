@@ -700,6 +700,39 @@ h1 {
   transition: width 0.5s;
 }
 
+.ajuda-premium {
+    position: relative;
+    display: inline-block;
+}
+
+.livro-premium {
+    background: #ffb000;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.comentario-flutuante-premium {
+    display: none;
+    position: absolute;
+    z-index: 999;
+    top: 60px;
+    left: 0;
+    width: 320px;
+    background: white;
+    color: #333;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+}
+
+.ajuda-premium:hover .comentario-flutuante-premium {
+    display: block;
+}
+
 .premium-login {
     max-width: 600px;
     margin: 0 auto;
