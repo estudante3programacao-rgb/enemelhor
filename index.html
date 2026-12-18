@@ -369,29 +369,13 @@ MatrizNumber(0,9,7,2,3,4,6,5,1);
           <button class="botao-entrar" onclick="validarChave()">Entrar</button>
         </section>        
                
-      <section id="quiz-premium" class="quiz-premium" style="display:none;">          
+        <section id="quiz-premium" class="quiz-premium" style="display:none;">          
               
-        <div class="pergunta-box-premium">
-          <h3 class="ordem-premium" id="numeroQuestaoPremium">1</h3> 
+          <div class="pergunta-box-premium">
+            <h3 class="ordem-premium" id="numeroQuestaoPremium">1</h3> 
           
-          <p class="teste-pergunta-premium" id="perguntaPremium"></p>
-          
-          <div class="ajuda-premium">
-            <button class="livro-premium"
-              onmouseenter="mostrarAjudaPremium()"
-              onclick="mostrarAjudaPremium()">
-                📖
-            </button>
-
-            <div id="comentarioFlutuantePremium"
-                 class="comentario-flutuante-premium">
-
-            <h3>Vamos aprender com a questão!</h3>
-
-            <p id="comentarioTextoPremium"></p>
-
-            </div>
-         </div>
+            <p class="teste-pergunta-premium" id="perguntaPremium"></p>      
+          </div>
 
       <div class="teste-botoes-premium">
         <button class="btn-opcao-premium" onclick="responderPremium(true)">
@@ -412,8 +396,24 @@ MatrizNumber(0,9,7,2,3,4,6,5,1);
 
       <div class="barra-container-premium">
         <div id="progressoPremium" class="barra-progresso-premium"></div>
-      </div>  
-    </div>        
+      </div> 
+      <div class="ajuda-premium">
+            <button class="livro-premium"
+              onmouseenter="mostrarAjudaPremium()"
+              onclick="mostrarAjudaPremium()">
+                📖
+            </button>
+
+            <div id="comentarioFlutuantePremium"
+                 class="comentario-flutuante-premium">
+
+            <h3>Vamos aprender com a questão!</h3>
+
+            <p id="comentarioTextoPremium"></p>
+
+            </div>
+        </div>
+     </div>        
     </section>
   </section>
         
