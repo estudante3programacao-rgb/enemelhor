@@ -10,12 +10,12 @@ const perguntasPremium = [
     dificuldade: "facil"
   },
   {
-    texto: "A cidade justa é governada pelos filósofos, administrada pelos cientistas, protegida pelos guerreiros e mantida pelos produtores. Cada classe cumprirá sua função para o bem da pólis, racionalmente dirigida pelos filósofos. Em contrapartida, a cidade injusta é aquela onde o governo está nas mãos dos proprietários. O texto apresenta a estrutura de governo da cidade ideal pensada por Platão, que postula uma indissociabilidade entre ética e exercício do poder. </p>",
+    texto: "<p>A cidade justa é governada pelos filósofos, administrada pelos cientistas, protegida pelos guerreiros e mantida pelos produtores. Cada classe cumprirá sua função para o bem da pólis, racionalmente dirigida pelos filósofos. Em contrapartida, a cidade injusta é aquela onde o governo está nas mãos dos proprietários. O texto apresenta a estrutura de governo da cidade ideal pensada por Platão, que postula uma indissociabilidade entre ética e exercício do poder. </p>",
     resposta: true,
     dificuldade: "media"
   },
   {
-    texto: "Cidade sustentável é o assentamento humano constituído por uma sociedade com consciência de seu papel de agente transformador dos espaços. Uma medida pública que contradiz o modelo de cidade exposto no texto é coleta seletiva de lixo.</p>",
+    texto: "<p>Cidade sustentável é o assentamento humano constituído por uma sociedade com consciência de seu papel de agente transformador dos espaços. Uma medida pública que contradiz o modelo de cidade exposto no texto é coleta seletiva de lixo.</p>",
     resposta: false,
     dificuldade: "facil"
   },
@@ -40,12 +40,12 @@ const perguntasPremium = [
     dificuldade:  "media"
   },
   {
-    texto: "Saudado por centenas de militantes de movimentos sociais de quarenta países, o papa Francisco encerrou no dia 09/07/2015 o 2º Encontro Mundial dos Movimentos Populares, em Santa Cruz de La Sierra, na Bolívia. Segundo ele, a “globalização da esperança, que nasce dos povos e cresce entre os pobres, deve substituir esta globalização da exclusão e da indiferença”.<p>(Disponível em: http://cartamaior.com.br. Acesso em: 15 jul. 2015. Adaptado)</p><p>No texto há uma crítica ao seguinte aspecto do mundo globalizado: disparidade econômica.</p>",
+    texto: "<p>Saudado por centenas de militantes de movimentos sociais de quarenta países, o papa Francisco encerrou no dia 09/07/2015 o 2º Encontro Mundial dos Movimentos Populares, em Santa Cruz de La Sierra, na Bolívia. Segundo ele, a “globalização da esperança, que nasce dos povos e cresce entre os pobres, deve substituir esta globalização da exclusão e da indiferença”.<p>(Disponível em: http://cartamaior.com.br. Acesso em: 15 jul. 2015. Adaptado)</p><p>No texto há uma crítica ao seguinte aspecto do mundo globalizado: disparidade econômica.</p>",
     resposta: true,
     dificuldade:  "media"
   },
   {
-    texto: " <p>O bônus demográfico é caracterizado pelo período em que, por causa da redução do número de filhos por mulher, a estrutura populacional fica favorável ao crescimento econômico. Isso acontece porque há proporcionalmente menos crianças na população, e o percentual de idosos ainda não é alto.</p><p>(GOIS, A. O Globo, 5 abr. 2015. Adaptado)</p><p>A ação estatal que contribui para o aproveitamento do bônus demográfico é o estímulo à qualificação da mão de obra.</p>", 
+    texto: "<p>O bônus demográfico é caracterizado pelo período em que, por causa da redução do número de filhos por mulher, a estrutura populacional fica favorável ao crescimento econômico. Isso acontece porque há proporcionalmente menos crianças na população, e o percentual de idosos ainda não é alto.</p><p>(GOIS, A. O Globo, 5 abr. 2015. Adaptado)</p><p>A ação estatal que contribui para o aproveitamento do bônus demográfico é o estímulo à qualificação da mão de obra.</p>", 
     resposta: true,
     dificuldade:  "media"
   },
@@ -70,12 +70,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "O leite UHT (do inglês <i>Ultra-High Temperature</i>) é o leite tratado termicamente por um processo que recebe o nome de ultrapasteurização. Elevando sua temperatura homogeneamente a 135 °C por apenas 1 ou 2 segundos, o leite é esterilizado sem prejudicar significativamente seu sabor e aparência. Desse modo, ele pode ser armazenado, sem a necessidade de refrigeração, por meses. Para alcançar essa temperatura sem que a água que o compõe vaporize, o leite é aquecido em alta pressão. É necessário, entretanto, resfriar o leite rapidamente para evitar o seu cozimento. Para tanto, a pressão é reduzida subitamente, de modo que parte da água vaporize e a temperatura diminua. <p>O processo termodinâmico que explica essa redução súbita de temperatura é a transferência de energia térmica durante a vaporização da água presente no leite.</p>", 
+    texto: "<p>O leite UHT (do inglês <i>Ultra-High Temperature</i>) é o leite tratado termicamente por um processo que recebe o nome de ultrapasteurização. Elevando sua temperatura homogeneamente a 135 °C por apenas 1 ou 2 segundos, o leite é esterilizado sem prejudicar significativamente seu sabor e aparência. Desse modo, ele pode ser armazenado, sem a necessidade de refrigeração, por meses. Para alcançar essa temperatura sem que a água que o compõe vaporize, o leite é aquecido em alta pressão. É necessário, entretanto, resfriar o leite rapidamente para evitar o seu cozimento. Para tanto, a pressão é reduzida subitamente, de modo que parte da água vaporize e a temperatura diminua. <p>O processo termodinâmico que explica essa redução súbita de temperatura é a transferência de energia térmica durante a vaporização da água presente no leite.</p>", 
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "No Autódromo de Interlagos, um carro de Fórmula 1 realiza a curva S do Senna numa trajetória curvilínea. Enquanto percorre esse trecho, o velocímetro do carro indica velocidade constante. Quais são a direção e o sentido da aceleração do carro? Radial, apontada para dentro da curva.",
+    texto: "<p>No Autódromo de Interlagos, um carro de Fórmula 1 realiza a curva S do Senna numa trajetória curvilínea. Enquanto percorre esse trecho, o velocímetro do carro indica velocidade constante. Quais são a direção e o sentido da aceleração do carro? Radial, apontada para dentro da curva.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -105,7 +105,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Reflorestamento é uma ação ambiental que visa repovoar áreas que tiveram a vegetação removida. Uma empresa deseja fazer um replantio de árvores e dispõe de cinco produtos que podem ser utilizados para corrigir o pH do solo que se encontra básico. As substâncias presentes nos produtos disponíveis são: CH<sub>3</sub>COONa, NH<sub>4</sub>Cl, NaBr, NaOH e KCl. <p>A substância a ser adicionada ao solo para neutralizá-lo é NH<sub>4</sub>Cl.</p>",
+    texto: "<p>Reflorestamento é uma ação ambiental que visa repovoar áreas que tiveram a vegetação removida. Uma empresa deseja fazer um replantio de árvores e dispõe de cinco produtos que podem ser utilizados para corrigir o pH do solo que se encontra básico. As substâncias presentes nos produtos disponíveis são: CH<sub>3</sub>COONa, NH<sub>4</sub>Cl, NaBr, NaOH e KCl. <p>A substância a ser adicionada ao solo para neutralizá-lo é NH<sub>4</sub>Cl.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -140,17 +140,17 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "A água bruta coletada de mananciais apresenta alto índice de sólidos suspensos, o que a deixa com um aspecto turvo. Para se obter uma água límpida e potável,	ela	deve passar por	um processo de	purificação numa	estação	de tratamento	de água. Nesse	processo,	as principais etapas são, nesta	ordem: coagulação, decantação, filtração,	desinfecção	e	fluoretação. <p>A etapa de retirada de grande parte desses sólidos é a fluoretação.</p>",
+    texto: "<p>A água bruta coletada de mananciais apresenta alto índice de sólidos suspensos, o que a deixa com um aspecto turvo. Para se obter uma água límpida e potável,	ela	deve passar por	um processo de	purificação numa	estação	de tratamento	de água. Nesse	processo,	as principais etapas são, nesta	ordem: coagulação, decantação, filtração,	desinfecção	e	fluoretação. <p>A etapa de retirada de grande parte desses sólidos é a fluoretação.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "No processo	de captação	da luz pelo	olho para	a	formação de	imagens	estão	envolvidas duas	estruturas celulares:	os cones e os bastonetes.	Os cones são sensíveis à energia dos fótons, e os bastonetes, à quantidade de fótons incidentes. A energia dos fótons que compõem os raios luminosos está associada à sua frequência, e a intensidade, ao número de fótons incidentes.<p>Um animal que tem bastonetes mais sensíveis irá enxergar bem em ambientes mal iluminados.</p>",
+    texto: "<p>No processo	de captação	da luz pelo	olho para	a	formação de	imagens	estão	envolvidas duas	estruturas celulares:	os cones e os bastonetes.	Os cones são sensíveis à energia dos fótons, e os bastonetes, à quantidade de fótons incidentes. A energia dos fótons que compõem os raios luminosos está associada à sua frequência, e a intensidade, ao número de fótons incidentes.<p>Um animal que tem bastonetes mais sensíveis irá enxergar bem em ambientes mal iluminados.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "As células da epiderme da folha da <i>Tradescantia Pallida</i> purpurea, uma herbácea popularmente conhecida como trapoeraba-roxa, contém um vacúolo onde	se encontra	um pigmento que	dá a coloração arroxeada a esse tecido. Em um experimento, um corte da epiderme de uma folha da	trapoeraba-roxa	foi	imerso em ambiente hipotônico e, logo em seguida, foi colocado em uma lâmina e observado em microscópio óptico. <p>Durante	a	observação	desse	corte, foi	possível	identificar	o aumento	do vacúolo com	diluição do pigmento no	seu	interior.</p>",
+    texto: "<p>As células da epiderme da folha da <i>Tradescantia Pallida</i> purpurea, uma herbácea popularmente conhecida como trapoeraba-roxa, contém um vacúolo onde	se encontra	um pigmento que	dá a coloração arroxeada a esse tecido. Em um experimento, um corte da epiderme de uma folha da	trapoeraba-roxa	foi	imerso em ambiente hipotônico e, logo em seguida, foi colocado em uma lâmina e observado em microscópio óptico. <p>Durante	a	observação	desse	corte, foi	possível	identificar	o aumento	do vacúolo com	diluição do pigmento no	seu	interior.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -160,12 +160,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "De acordo com	a	Organização	Mundial	da Saúde, a filariose e a leishmaniose são consideradas doenças tropicais infecciosas e constituem uma preocupação	para a saúde pública por ser alto o índice de mortalidade a elas associado. Uma medida profilática comum a essas duas doenças é o uso de vermífugo pela população.",
+    texto: "<p>De acordo com	a	Organização	Mundial	da Saúde, a filariose e a leishmaniose são consideradas doenças tropicais infecciosas e constituem uma preocupação	para a saúde pública por ser alto o índice de mortalidade a elas associado. Uma medida profilática comum a essas duas doenças é o uso de vermífugo pela população.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "Ao escutar a notícia de que um filme recém-lançado	arrecadou, no	primeiro mês de lançamento,	R$ 1,35	bilhão em bilheteria, um estudante escreveu corretamente o número que representa essa quantia, com todos os seus algarismos assim: 1350000,00.",
+    texto: "<p>Ao escutar a notícia de que um filme recém-lançado	arrecadou, no	primeiro mês de lançamento,	R$ 1,35	bilhão em bilheteria, um estudante escreveu corretamente o número que representa essa quantia, com todos os seus algarismos assim: 1350000,00.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
