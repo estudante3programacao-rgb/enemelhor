@@ -1,6 +1,6 @@
 const perguntasPremium = [
   {
-    texto: "<p>Durante a realeza, e nos primeiros anos republicanos, as leis eram transmitidas oralmente de uma geração para outra. A ausência de uma legislação escrita permitia aos patrícios manipular a justiça conforme seus interesses.</p><p>(COULANGES, F. A cidade antiga. São Paulo: Martins Fontes, 2000.)</p><p>A conjuntura sociopolítica da Roma Antiga, conforme apresentada no texto, foi contestada pelos Plebeus que almejavam participar da vida política.</p>",
+    texto: "<p>Durante a realeza, e nos primeiros anos republicanos, as leis eram transmitidas oralmente de uma geração para outra. A ausência de uma legislação escrita permitia aos patrícios manipular a justiça conforme seus interesses.</p><p>(COULANGES, F. A cidade antiga. São Paulo: Martins Fontes, 2000)</p><p>A conjuntura sociopolítica da Roma Antiga, conforme apresentada no texto, foi contestada pelos Plebeus que almejavam participar da vida política.</p>",
     resposta: true,
     dificuldade: "facil"
   },
@@ -35,12 +35,12 @@ const perguntasPremium = [
     dificuldade:  "media"
   },
   {
-    texto: "<p>A Declaração Universal dos Direitos Humanos, adotada e proclamada pela Assembleia Geral da ONU na Resolução 217-A, de 10 de dezembro de 1948, foi um acontecimento histórico de grande relevância. Ao afirmar, pela primeira vez em escala planetária, o papel dos direitos humanos na convivência coletiva, pode ser considerada um evento inaugural de uma nova concepção de vida internacional.</p><p>(LAFER, C. Declaração Universal dos Direitos Humanos (1948). In: MAGNOLI, D. (Org.). História da paz. São Paulo: Contexto, 2008.)</p><p>A declaração citada no texto introduziu uma nova concepção nas relações internacionais ao possibilitar a impunidade de atos criminosos.</p>", 
+    texto: "<p>A Declaração Universal dos Direitos Humanos, adotada e proclamada pela Assembleia Geral da ONU na Resolução 217-A, de 10 de dezembro de 1948, foi um acontecimento histórico de grande relevância. Ao afirmar, pela primeira vez em escala planetária, o papel dos direitos humanos na convivência coletiva, pode ser considerada um evento inaugural de uma nova concepção de vida internacional.</p><p>(LAFER, C. Declaração Universal dos Direitos Humanos (1948). In: MAGNOLI, D. (Org.). História da paz. São Paulo: Contexto, 2008)</p><p>A declaração citada no texto introduziu uma nova concepção nas relações internacionais ao possibilitar a impunidade de atos criminosos.</p>", 
     resposta: false,
     dificuldade:  "media"
   },
   {
-    texto: "Saudado por centenas de militantes de movimentos sociais de quarenta países, o papa Francisco encerrou no dia 09/07/2015 o 2º Encontro Mundial dos Movimentos Populares, em Santa Cruz de La Sierra, na Bolívia. Segundo ele, a “globalização da esperança, que nasce dos povos e cresce entre os pobres, deve substituir esta globalização da exclusão e da indiferença”. (Disponível em: http://cartamaior.com.br. Acesso em: 15 jul. 2015. Adaptado). <p>No texto há uma crítica ao seguinte aspecto do mundo globalizado: disparidade econômica.</p>",
+    texto: "Saudado por centenas de militantes de movimentos sociais de quarenta países, o papa Francisco encerrou no dia 09/07/2015 o 2º Encontro Mundial dos Movimentos Populares, em Santa Cruz de La Sierra, na Bolívia. Segundo ele, a “globalização da esperança, que nasce dos povos e cresce entre os pobres, deve substituir esta globalização da exclusão e da indiferença”.<p>(Disponível em: http://cartamaior.com.br. Acesso em: 15 jul. 2015. Adaptado)</p><p>No texto há uma crítica ao seguinte aspecto do mundo globalizado: disparidade econômica.</p>",
     resposta: true,
     dificuldade:  "media"
   },
