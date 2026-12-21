@@ -1270,7 +1270,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p><img src="unesco.png"></p><p>Disponível em: www.unicef.org.br. Acesso em: 15 jan. 2024 (adaptado)</p><p>Nesse cartaz, a utilização de frases que projetam a vida profissional de duas crianças tem como objetivo: sensibilizar a sociedade sobre os benefícios decorrentes do combate ao racismo.</p>`,
+    texto: `<p><img src="unesco.png"></p><p>(Disponível em: www.unicef.org.br. Acesso em: 15 jan. 2024. Adaptado)</p><p>Nesse cartaz, a utilização de frases que projetam a vida profissional de duas crianças tem como objetivo: sensibilizar a sociedade sobre os benefícios decorrentes do combate ao racismo.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
