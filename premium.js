@@ -260,7 +260,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O Projeto Nova Cartografia Social da Amazônia ensina indígenas, quilombolas e outros grupos tradicionais a empregar o GPS e técnicas modernas de georreferenciamento para produzir mapas artesanais, mas bastante precisos, de suas próprias terras.</p><p>(LOPES, R. J. O novo mapa da floresta. Folha de S. Paulo, 7 maio 2011 (adaptado)</p><p>A existência de um projeto como o apresentado no texto indica a importância da cartografia como elemento promotor da valorização de identidades coletivas.</p>",
+    texto: "<p>O Projeto Nova Cartografia Social da Amazônia ensina indígenas, quilombolas e outros grupos tradicionais a empregar o GPS e técnicas modernas de georreferenciamento para produzir mapas artesanais, mas bastante precisos, de suas próprias terras.</p><p>(LOPES, R. J. O novo mapa da floresta. Folha de S. Paulo, 7 maio 2011. Adaptado)</p><p>A existência de um projeto como o apresentado no texto indica a importância da cartografia como elemento promotor da valorização de identidades coletivas.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
