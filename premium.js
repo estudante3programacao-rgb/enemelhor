@@ -900,7 +900,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Em aeroportos, por razões de segurança, os passageiros devem ter suas bagagens de mão examinadas antes do embarque, passando-as em esteiras para sua inspeção por aparelhos de raios X. Nessas inspeções, os passageiros são orientados a retirar seus computadores portáteis (notebooks ou laptops) de malas, mochilas ou bolsas para passá-los isoladamente pela esteira. A explicação física justifica esse procedimento é: os raios X não atravessam os componentes densos do computador, o que impede a visualização de objetos que estão à frente ou atrás deles.",
+    texto: "Em aeroportos, por razões de segurança, os passageiros devem ter suas bagagens de mão examinadas antes do embarque, passando-as em esteiras para sua inspeção por aparelhos de raios X. Nessas inspeções, os passageiros são orientados a retirar seus computadores portáteis - notebooks ou laptops - de malas, mochilas ou bolsas para passá-los isoladamente pela esteira. A explicação física justifica esse procedimento é: os raios X não atravessam os componentes densos do computador, o que impede a visualização de objetos que estão à frente ou atrás deles.",
     resposta: true,
     dificuldade: "fácil"
   },
