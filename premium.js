@@ -225,7 +225,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O que ocorreu na Bahia de 1798, ao contrário das outras situações de contestação política na América portuguesa, é que o projeto que lhe era subjacente não tocou somente na condição, ou no instrumento, da integração subordinada das colônias no império luso. Dessa feita, ao contrário do que se deu nas Minas Gerais (1789), a sedição avançou sobre a sua decorrência. </p><p>(JANCSÓ, I.; PIMENTA, J. P. Peças de um mosaico. In: MOTA, C. G. (Org.). Viagem incompleta: a experiência brasileira (1500-2000). São Paulo: Senac, 2000.)</p><p>A diferença entre as sedições abordadas no texto encontrava-se na pretensão de eliminar a hierarquia militar.</p>",
+    texto: "<p>O que ocorreu na Bahia de 1798, ao contrário das outras situações de contestação política na América portuguesa, é que o projeto que lhe era subjacente não tocou somente na condição, ou no instrumento, da integração subordinada das colônias no império luso. Dessa feita, ao contrário do que se deu nas Minas Gerais (1789), a sedição avançou sobre a sua decorrência. </p><p>(JANCSÓ, I.; PIMENTA, J. P. Peças de um mosaico. In: MOTA, C. G. Org. Viagem incompleta: a experiência brasileira 1500-2000. São Paulo: Senac, 2000)</p><p>A diferença entre as sedições abordadas no texto encontrava-se na pretensão de eliminar a hierarquia militar.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -310,7 +310,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "A bomba reduz neutros e neutrinos, e abana-se com o leque da reação em cadeia (ANDRADE, C. D. Poesia completa e prosa. Rio de Janeiro: Aguilar, 1973 (fragmento). Nesse fragmento de poema, o autor refere-se à bomba atômica de urânio. Essa reação é dita “em cadeia” porque na fissão do <sup>235</sup>U ocorre uma liberação de prótons, que bombardearão outros núcleos.", 
+    texto: "A bomba reduz neutros e neutrinos, e abana-se com o leque da reação em cadeia (ANDRADE, C. D. Poesia completa e prosa. Rio de Janeiro: Aguilar, 1973. Fragmento.) Nesse fragmento de poema, o autor refere-se à bomba atômica de urânio. Essa reação é dita “em cadeia” porque na fissão do <sup>235</sup>U ocorre uma liberação de prótons, que bombardearão outros núcleos.", 
     resposta: false,
     dificuldade: "fácil"
   },
@@ -355,7 +355,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Química Verde pode ser definida como a criação, o desenvolvimento e a aplicação de produtos e processos químicos para reduzir ou eliminar o uso e a geração de substâncias nocivas à saúde humana e ao ambiente. Sabe-se que algumas fontes energéticas desenvolvidas pelo homem exercem, ou têm potencial para exercer, em algum nível, impactos ambientais negativo.</p><p>(CORRÊA, A. G.; ZUIN, V. G. (Orgs.). Química Verde: fundamentos e aplicações. São Carlos: EdUFSCar, 2009.)</p><p>À luz da Química Verde, métodos devem ser desenvolvidos para eliminar ou reduzir a poluição do ar causada especialmente pelas termelétricas.</p>",
+    texto: "<p>Química Verde pode ser definida como a criação, o desenvolvimento e a aplicação de produtos e processos químicos para reduzir ou eliminar o uso e a geração de substâncias nocivas à saúde humana e ao ambiente. Sabe-se que algumas fontes energéticas desenvolvidas pelo homem exercem, ou têm potencial para exercer, em algum nível, impactos ambientais negativo.</p><p>(CORRÊA, A. G.; ZUIN, V. G. (Orgs.). Química Verde: fundamentos e aplicações. São Carlos: EdUFSCar, 2009)</p><p>À luz da Química Verde, métodos devem ser desenvolvidos para eliminar ou reduzir a poluição do ar causada especialmente pelas termelétricas.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -380,7 +380,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Quando é meio-dia nos Estados Unidos, o Sol, todo mundo sabe, está se deitando na França. Bastar ir à França num minuto para assistir ao pôr do sol.</p><p>(SAINT-EXUPÉRY, A. O Pequeno Príncipe. Rio de Janeiro: Agir, 1996.)</p><p>A diferença espacial citada é causada pelo movimento em torno de seu próprio eixo.</p>",
+    texto: "<p>Quando é meio-dia nos Estados Unidos, o Sol, todo mundo sabe, está se deitando na França. Bastar ir à França num minuto para assistir ao pôr do sol.</p><p>(SAINT-EXUPÉRY, A. O Pequeno Príncipe. Rio de Janeiro: Agir, 1996)</p><p>A diferença espacial citada é causada pelo movimento em torno de seu próprio eixo.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -550,7 +550,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p><b>Ser cronista</b></p><p>Sei que não sou, mas tenho meditado ligeiramente no assunto. Crônica é um relato? É uma conversa? É um resumo de um estado de espírito? Não sei, pois antes de começar a escrever para o Jornal do Brasil, eu só tinha escrito romances e contos. E também sem perceber, à medida que escrevia para aqui, ia me tornando pessoal demais, correndo o risco de em breve publicar minha vida passada e presente, o que não pretendo. Outra coisa notei: basta eu saber que estou escrevendo para o jornal, isto é, para algo aberto facilmente por todo o mundo, e não para um livro, que só é aberto por quem realmente quer, para que, sem mesmo sentir, o modo de escrever se transforme. Não é que me desagrade mudar, pelo contrário. Mas queria que fossem mudanças mais profundas e interiores que não viessem a se refletir no escrever. Mas mudar só porque isso é uma coluna ou uma crônica? Ser mais leve só porque o leitor assim o quer? Divertir? Fazer passar uns minutos de leitura? E outra coisa: nos meus livros quero profundamente a comunicação profunda comigo e com o leitor. Aqui no jornal apenas falo com o leitor e agrada-me que ele fique agradado. Vou dizer a verdade: não estou contente.</p><p>(LISPECTOR, C. In: A descoberta do mundo. Rio de Janeiro: Rocco, 1999).</p><p>No texto, ao refletir sobre a atividade de cronista, a autora questiona características do gênero crônica, como: público leitor exclusivo.</p>",
+    texto: "<p><b>Ser cronista</b></p><p>Sei que não sou, mas tenho meditado ligeiramente no assunto. Crônica é um relato? É uma conversa? É um resumo de um estado de espírito? Não sei, pois antes de começar a escrever para o Jornal do Brasil, eu só tinha escrito romances e contos. E também sem perceber, à medida que escrevia para aqui, ia me tornando pessoal demais, correndo o risco de em breve publicar minha vida passada e presente, o que não pretendo. Outra coisa notei: basta eu saber que estou escrevendo para o jornal, isto é, para algo aberto facilmente por todo o mundo, e não para um livro, que só é aberto por quem realmente quer, para que, sem mesmo sentir, o modo de escrever se transforme. Não é que me desagrade mudar, pelo contrário. Mas queria que fossem mudanças mais profundas e interiores que não viessem a se refletir no escrever. Mas mudar só porque isso é uma coluna ou uma crônica? Ser mais leve só porque o leitor assim o quer? Divertir? Fazer passar uns minutos de leitura? E outra coisa: nos meus livros quero profundamente a comunicação profunda comigo e com o leitor. Aqui no jornal apenas falo com o leitor e agrada-me que ele fique agradado. Vou dizer a verdade: não estou contente.</p><p>(LISPECTOR, C. In: A descoberta do mundo. Rio de Janeiro: Rocco, 1999)</p><p>No texto, ao refletir sobre a atividade de cronista, a autora questiona características do gênero crônica, como: público leitor exclusivo.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -610,7 +610,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Empédocles estabelece quatro elementos corporais — fogo, ar, água e terra —, que são eternos e que mudam aumentando e diminuindo mediante mistura e separação; mas os princípios propriamente ditos, pelos quais aqueles são movidos, são o Amor e o Ódio. Pois é preciso que os elementos permaneçam alternadamente em movimento, sendo ora misturados pelo Amor, ora separados pelo Ódio.</p><p>(SIMPLÍCIO. Física, 25, 21. In: Os pré-socráticos. São Paulo: Nova Cultural, 1996)</p><p>O texto propõe uma reflexão sobre o entendimento de Empédocles acerca da arché, uma preocupação típica do pensamento pré-socrático, porque evoca a discussão cosmogônica.</p>",      
+    texto: "<p>Empédocles estabelece quatro elementos corporais — fogo, ar, água e terra —, que são eternos e que mudam aumentando e diminuindo mediante mistura e separação; mas os princípios propriamente ditos, pelos quais aqueles são movidos, são o Amor e o Ódio. Pois é preciso que os elementos permaneçam alternadamente em movimento, sendo ora misturados pelo Amor, ora separados pelo Ódio.</p><p>(SIMPLÍCIO. Física, 25, 21. In: Os pré-socráticos. São Paulo: Nova Cultural, 1996)</p><p>O texto propõe uma reflexão sobre o entendimento de Empédocles acerca da <i>arché</i>, uma preocupação típica do pensamento pré-socrático, porque evoca a discussão cosmogônica.</p>",      
     resposta: true,
     dificuldade: "fácil"
   },
@@ -650,7 +650,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Oradores do Brooklin, bairro de São Paulo, perdem o sono com um som alto, constante e estridente. O barulho é causado por anfíbios anuros trazidos do Caribe, da espécie Eleutherodactylus jahnstonei, que têm tamanho um pouco maior que o de um grão de feijão e que encontraram na capital um ambiente favorável. Cientistas foram até o local e encontraram esses animais nos jardins das casas. (Pererecas-assobiadoras tiram o sono de moradores do Brooklin. Disponível em: http://g1.globo.com. Acesso em: 26 mar. 2015. Adaptado).<p>Ao emitirem o som estridente, esses anfíbios: indicam que estão fora de seu hábitat natural.</p>", 
+    texto: "Oradores do Brooklin, bairro de São Paulo, perdem o sono com um som alto, constante e estridente. O barulho é causado por anfíbios anuros trazidos do Caribe, da espécie Eleutherodactylus jahnstonei, que têm tamanho um pouco maior que o de um grão de feijão e que encontraram na capital um ambiente favorável. Cientistas foram até o local e encontraram esses animais nos jardins das casas. (Pererecas-assobiadoras tiram o sono de moradores do Brooklin. Disponível em: http://g1.globo.com. Acesso em: 26 mar. 2015. Adaptado)<p>Ao emitirem o som estridente, esses anfíbios: indicam que estão fora de seu hábitat natural.</p>", 
     resposta: false,
     dificuldade: "fácil"
   },
@@ -660,12 +660,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "O biogás é uma alternativa energética muito importante, pois, além de reduzir a dependência por combustíveis fósseis, sua obtenção pode ser realizada a partir de resíduos da produção agroindustrial. Considere que o biogás produzido em um empreendimento de suinocultura contém 70% em volume de metano (massa molar 16 g/mol; volume molar 22 L/mol). Ele será utilizado para geração de energia em substituição ao etanol (massa molar 46 g/mol) em um gerador no qual 1 m3 de biogás de origem suína substitui 0,59 L de etanol anidro (densidade 0,78 g/mL). Nessas condições, a massa de metano necessária para substituir 10 mol de etanol na produção de energia é mais próxima de 510 g.",      
+    texto: "O biogás é uma alternativa energética muito importante, pois, além de reduzir a dependência por combustíveis fósseis, sua obtenção pode ser realizada a partir de resíduos da produção agroindustrial. Considere que o biogás produzido em um empreendimento de suinocultura contém 70% em volume de metano (massa molar 16 g/mol; volume molar 22 L/mol). Ele será utilizado para geração de energia em substituição ao etanol (massa molar 46 g/mol) em um gerador no qual 1 m3 de biogás de origem suína substitui 0,59 L de etanol anidro - densidade 0,78 g/mL. Nessas condições, a massa de metano necessária para substituir 10 mol de etanol na produção de energia é mais próxima de 510 g.",      
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "A bauxita contém alumina (Al2O3), que é a matéria-prima para produção do alumínio (Al). De forma geral, são necessários 50 kg de bauxita para produzir 10 kg de alumínio. O Brasil fechou 2020 como um dos principais líderes mundiais em reciclagem de latas de alumínio. De acordo com levantamento da Associação Brasileira dos Fabricantes de Latas de Alumínio (Abralatas), o país obteve um índice de reciclagem de 97,4%, de um total de 4,0 × 105 toneladas de latas vendidas. Considere que a lata é constituída de alumínio puro. (Disponível em: https://agenciabrasil.ebc.com.br. Acesso em: 30 nov. 2021. Adaptado)<p>Levando em conta apenas a reciclagem de latas. O valor mais próximo da massa de bauxita, em tonelada, que deixou de ser extraída da natureza em 2020 no Brasil é de 1,9 × 106 ton.</p>",      
+    texto: "A bauxita contém alumina Al<sub>2</sub>O<sub>3</sub>, que é a matéria-prima para produção do alumínio - Al. De forma geral, são necessários 50 kg de bauxita para produzir 10 kg de alumínio. O Brasil fechou 2020 como um dos principais líderes mundiais em reciclagem de latas de alumínio. De acordo com levantamento da Associação Brasileira dos Fabricantes de Latas de Alumínio (Abralatas), o país obteve um índice de reciclagem de 97,4%, de um total de 4,0 × 105 toneladas de latas vendidas. Considere que a lata é constituída de alumínio puro. (Disponível em: https://agenciabrasil.ebc.com.br. Acesso em: 30 nov. 2021. Adaptado)<p>Levando em conta apenas a reciclagem de latas. O valor mais próximo da massa de bauxita, em tonelada, que deixou de ser extraída da natureza em 2020 no Brasil é de 1,9 × 106 ton.</p>",      
     resposta: true,     
     dificuldade: "fácil"
   },
@@ -685,7 +685,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Desde os primórdios da formação da crosta terrestre até os dias de hoje, as rochas formadas vêm sendo continuamente destruídas. Os produtos resultantes da destruição das rochas são transportados pela água, vento e gelo a toda superfície terrestre, acionados pelo calor e pela gravidade. Cessada a energia transportadora, são depositados nas regiões mais baixas da crosta, podendo formar pacotes rochosos.</p><p>(LEINZ, V. Geologia geral. São Paulo: Editora Nacional, 1989.)</p><p>As transformações na superfície terrestre, conforme descritas no texto, compõem o seguinte processo geomorfológico: vulcanismo.</p>", 
+    texto: "<p>Desde os primórdios da formação da crosta terrestre até os dias de hoje, as rochas formadas vêm sendo continuamente destruídas. Os produtos resultantes da destruição das rochas são transportados pela água, vento e gelo a toda superfície terrestre, acionados pelo calor e pela gravidade. Cessada a energia transportadora, são depositados nas regiões mais baixas da crosta, podendo formar pacotes rochosos.</p><p>(LEINZ, V. Geologia geral. São Paulo: Editora Nacional, 1989)</p><p>As transformações na superfície terrestre, conforme descritas no texto, compõem o seguinte processo geomorfológico: vulcanismo.</p>", 
     resposta: false,
     dificuldade: "fácil"
   },
@@ -710,7 +710,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Mulheres naturalistas raramente figuraram na corrida por conhecer terras exóticas. No século XIX, mulheres como Lady Charlotte Canning eventualmente coletavam espécies botânicas, mas quase sempre no papel de esposas coloniais, viajando para locais onde seus maridos as levavam e não em busca de seus próprios projetos científicos.</p><p>(SOMBROEK, M. M. Em busca pelo campo — mulheres em expedições científicas no Brasil em meados do século XIX. Cadernos Pagu, n. 48, 2016.)</p><p>No contexto do século XIX, a relação das mulheres com o campo científico, descrita no texto, é representativa da superação do pensamento patriarcal.</p>", 
+    texto: "<p>Mulheres naturalistas raramente figuraram na corrida por conhecer terras exóticas. No século XIX, mulheres como Lady Charlotte Canning eventualmente coletavam espécies botânicas, mas quase sempre no papel de esposas coloniais, viajando para locais onde seus maridos as levavam e não em busca de seus próprios projetos científicos.</p><p>(SOMBROEK, M. M. Em busca pelo campo — mulheres em expedições científicas no Brasil em meados do século XIX. Cadernos Pagu, n. 48, 2016)</p><p>No contexto do século XIX, a relação das mulheres com o campo científico, descrita no texto, é representativa da superação do pensamento patriarcal.</p>", 
     resposta: false,
     dificuldade: "fácil"
   },
@@ -770,7 +770,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "O sashimi (filé de peixe cru) de baiacu é uma iguaria muito apreciada no Japão. Entretanto, sua ingestão pode causar a morte por parada respiratória, pois esse peixe contém uma potente neurotoxina termoestável, a tetrodotoxina, que é produzida e armazenada nas gônadas e vísceras. A ação que poderia evitar essa intoxicação é criar os peixes em cativeiro.",
+    texto: "O sashimi - filé de peixe cru - de baiacu é uma iguaria muito apreciada no Japão. Entretanto, sua ingestão pode causar a morte por parada respiratória, pois esse peixe contém uma potente neurotoxina termoestável, a tetrodotoxina, que é produzida e armazenada nas gônadas e vísceras. A ação que poderia evitar essa intoxicação é criar os peixes em cativeiro.",
     resposta: false,
     dificuldade: "fácil" 
   },
@@ -840,7 +840,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>No Brasil, a origem do funk e do hip-hop remonta aos anos 1970, quando da proliferação dos chamados “bailes black” nas periferias dos grandes centros urbanos. Embalados pela black music americana, milhares de jovens	encontravam	nos	bailes de	final	de semana	uma	alternativa de lazer antes inexistente. Em cidades como o Rio de Janeiro ou São Paulo, formavam-se equipes de som que promoviam bailes onde foi se disseminando um estilo que buscava a valorização da cultura negra, tanto na música como nas roupas e nos penteados. No Rio de Janeiroficou	conhecido como “Black Rio”. A indústria fonográfica	descobriu	o	filão	e, lançando	discos de	“equipe” com as músicas de sucesso nos bailes, difundia a moda pelo restante do país.</p><p>(DAYRELL, J. A música entra em cena: o rap e o funk na socialização da juventude. Belo Horizonte: UFMG, 2005.)</p><p>A presença da cultura hip-hop no Brasil caracteriza-se como uma forma de: reprodução da cultura musical norte-americana.</p>",
+    texto: "<p>No Brasil, a origem do funk e do hip-hop remonta aos anos 1970, quando da proliferação dos chamados “bailes black” nas periferias dos grandes centros urbanos. Embalados pela black music americana, milhares de jovens	encontravam	nos	bailes de	final	de semana	uma	alternativa de lazer antes inexistente. Em cidades como o Rio de Janeiro ou São Paulo, formavam-se equipes de som que promoviam bailes onde foi se disseminando um estilo que buscava a valorização da cultura negra, tanto na música como nas roupas e nos penteados. No Rio de Janeiroficou	conhecido como “Black Rio”. A indústria fonográfica	descobriu	o	filão	e, lançando	discos de	“equipe” com as músicas de sucesso nos bailes, difundia a moda pelo restante do país.</p><p>(DAYRELL, J. A música entra em cena: o rap e o funk na socialização da juventude. Belo Horizonte: UFMG, 2005)</p><p>A presença da cultura hip-hop no Brasil caracteriza-se como uma forma de: reprodução da cultura musical norte-americana.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -920,7 +920,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "O desenvolvimento da biotecnologia e da clonagem gênica em procariotos fez com que a produção de proteínas se tornasse mais intensa, rápida e econômica. Para a produção de hormônios, enzimas e proteínas de resistência a drogas, uma variação da técnica de reação em cadeia pela polimerase (PCR, na sigla em inglês) utiliza a enzima transcriptase reversa (RT-PCR), que sintetiza moléculas de DNA complementares a partir de fitas de RNA. Nesse contexto, essa técnica é importante para detectar genes expressos.",    
+    texto: "O desenvolvimento da biotecnologia e da clonagem gênica em procariotos fez com que a produção de proteínas se tornasse mais intensa, rápida e econômica. Para a produção de hormônios, enzimas e proteínas de resistência a drogas, uma variação da técnica de reação em cadeia pela polimerase (PCR, na sigla em inglês) utiliza a enzima transcriptase reversa - RT-PCR, que sintetiza moléculas de DNA complementares a partir de fitas de RNA. Nesse contexto, essa técnica é importante para detectar genes expressos.",    
     resposta: true,
     dificuldade: "fácil"
   },
@@ -945,7 +945,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<P>Ser ou não ser — eis a questão.</p><p>Morrer — dormir — Dormir! Talvez sonhar. Aí está o obstáculo!</p><p>Os sonhos que hão de vir no sono da morte</p><p>Quando tivermos escapado ao tumulto vital</p><p>Nos obrigam a hesitar: e é essa a reflexão</p><p>Que dá à desventura uma vida tão longa.</p> (SHAKESPEARE, W. Hamlet. Porto Alegre: L&PM, 2007.)<p>Este solilóquio pode ser considerado um precursor do existencialismo ao enfatizar a tensão entre: consciência de si e angústia humana.</p>",
+    texto: "<P>Ser ou não ser — eis a questão.</p><p>Morrer — dormir — Dormir! Talvez sonhar. Aí está o obstáculo!</p><p>Os sonhos que hão de vir no sono da morte</p><p>Quando tivermos escapado ao tumulto vital</p><p>Nos obrigam a hesitar: e é essa a reflexão</p><p>Que dá à desventura uma vida tão longa.</p> (SHAKESPEARE, W. Hamlet. Porto Alegre: L&PM, 2007)<p>Este solilóquio pode ser considerado um precursor do existencialismo ao enfatizar a tensão entre: consciência de si e angústia humana.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -970,7 +970,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "O descarte do óleo de cozinha usado no ralo da pia pode contribuir para a poluição das águas e do solo. O seu reaproveitamento na fabricação de sabão é um modelo ideal de descarte, mas uma alternativa simples para reduzir esse impacto. Para fazer o sabão são necessários, além do próprio óleo, água e soda cáustica. <p>(LOBO, I. Sabão feito com óleo de cozinha. Disponível em: http://pga.pgr.mpf.gov.br. Acesso em: 29 fev. 2012. Adaptado).</p> Com base no texto, a reação química ocorrida no reaproveitamento do óleo vegetal é denominada: saponificação.",
+    texto: "O descarte do óleo de cozinha usado no ralo da pia pode contribuir para a poluição das águas e do solo. O seu reaproveitamento na fabricação de sabão é um modelo ideal de descarte, mas uma alternativa simples para reduzir esse impacto. Para fazer o sabão são necessários, além do próprio óleo, água e soda cáustica. <p>(LOBO, I. Sabão feito com óleo de cozinha. Disponível em: http://pga.pgr.mpf.gov.br. Acesso em: 29 fev. 2012. Adaptado)</p> Com base no texto, a reação química ocorrida no reaproveitamento do óleo vegetal é denominada: saponificação.",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -985,12 +985,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A curcumina, uma das substâncias que conferem a cor alaranjada ao açafrão, pode auxiliar no combate à dengue quando adicionada à água de criadouros do mosquito transmissor. Essa substância acumula-se no intestino do inseto e interfere na digestão, reduzindo as espécies reativas de oxigênio que danificam de forma permanente o tecido do tubo digestório.</p> <p>(TOLEDO, K. Corante extraído do açafrão pode ser útil no combate à dengue. Disponível em: http://agencia.fapesp.br. Acesso em: 25 abr. 2015. Adaptado).</p></p>A forma de combate relatada tem como atividade o: impedimento do desenvolvimento da larva.",
+    texto: "<p>A curcumina, uma das substâncias que conferem a cor alaranjada ao açafrão, pode auxiliar no combate à dengue quando adicionada à água de criadouros do mosquito transmissor. Essa substância acumula-se no intestino do inseto e interfere na digestão, reduzindo as espécies reativas de oxigênio que danificam de forma permanente o tecido do tubo digestório.</p> <p>(TOLEDO, K. Corante extraído do açafrão pode ser útil no combate à dengue. Disponível em: http://agencia.fapesp.br. Acesso em: 25 abr. 2015. Adaptado)</p></p>A forma de combate relatada tem como atividade o: impedimento do desenvolvimento da larva.",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "Organismos autótrofos e heterótrofos realizam processos complementares que associam os ciclos do carbono e do oxigênio. O carbono fixado pela energia luminosa ou a partir de compostos inorgânicos é eventualmente degradado pelos organismos, resultando em fontes de carbono como metano ou gás carbônico. Ainda, outros compostos orgânicos são metabolizados pelos seres, com menor rendimento energético, produzindo compostos secundários (subprodutos) que podem funcionar como combustíveis ambientais. O processo metabólico associado à produção de combustíveis ambientais é: fermentação.",
+    texto: "Organismos autótrofos e heterótrofos realizam processos complementares que associam os ciclos do carbono e do oxigênio. O carbono fixado pela energia luminosa ou a partir de compostos inorgânicos é eventualmente degradado pelos organismos, resultando em fontes de carbono como metano ou gás carbônico. Ainda, outros compostos orgânicos são metabolizados pelos seres, com menor rendimento energético, produzindo compostos secundários - subprodutos - que podem funcionar como combustíveis ambientais. O processo metabólico associado à produção de combustíveis ambientais é: fermentação.",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1015,7 +1015,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>O meu medo é entrar na faculdade e tirar zero eu que nunca fui bom de matemática fraco no inglês eu que nunca gostei de química geografia e português o que é que eu faço agora hein mãe não sei. [...]</p> <p>O meu medo é a vida piorar e eu não conseguir arranjar emprego nem de faxineiro nem de porteiro nem de ajudante de pedreiro e o pessoal dizer que o governo já fez o que pôde já pôde o que fez já deu a sua cota de participação hein mãe não sei.</p> <p>O meu medo é que mesmo com diploma debaixo do braço andando por aí desiludido e desempregado o policial me olhe de cara feia e eu acabe fazendo uma burrice sei lá uma besteira será que eu vou ter direito a uma cela especial hein mãe não sei.</p><p>(FREIRE, M. <b>Contos negreiros.</b> Rio de Janeiro: Record, 2005.)</p><p>Nesse texto, a reiteração dos medos e das angústias do narrador exprime inseguranças sobre o futuro familiar.</p>",
+    texto:"<p>O meu medo é entrar na faculdade e tirar zero eu que nunca fui bom de matemática fraco no inglês eu que nunca gostei de química geografia e português o que é que eu faço agora hein mãe não sei. [...]</p> <p>O meu medo é a vida piorar e eu não conseguir arranjar emprego nem de faxineiro nem de porteiro nem de ajudante de pedreiro e o pessoal dizer que o governo já fez o que pôde já pôde o que fez já deu a sua cota de participação hein mãe não sei.</p> <p>O meu medo é que mesmo com diploma debaixo do braço andando por aí desiludido e desempregado o policial me olhe de cara feia e eu acabe fazendo uma burrice sei lá uma besteira será que eu vou ter direito a uma cela especial hein mãe não sei.</p><p>(FREIRE, M. <b>Contos negreiros.</b> Rio de Janeiro: Record, 2005)</p><p>Nesse texto, a reiteração dos medos e das angústias do narrador exprime inseguranças sobre o futuro familiar.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1080,7 +1080,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>Em 1872, Robert Angus Smith criou o termo “chuva ácida”, descrevendo precipitações ácidas em Manchester após a Revolução Industrial. Trata-se do acúmulo demasiado de dióxido de carbono e enxofre na atmosfera que, ao reagirem com compostos dessa camada, formam gotículas de chuva ácida e partículas de aerossóis. A chuva ácida não necessariamente ocorre no local poluidor, pois tais poluentes, ao serem lançados na atmosfera, são levados pelos ventos, podendo provocar a reação em regiões distantes. A água de forma pura apresenta pH 7, e, ao contatar agentes poluidores, reage modificando seu pH para 5,6 e até menos que isso, o que provoca reações, deixando consequências. Disponível em: http://www.brasilescola.com. Acesso em: 18 maio 2010 (adaptado).</p> <p>O texto aponta para um fenômeno atmosférico causador de graves problemas ao meio ambiente: a chuva ácida (pluviosidade com pH baixo). Esse fenômeno tem como consequência: a diminuição do aquecimento global, já que esse tipo de chuva retira poluentes da atmosfera.</p>",
+    texto:"<p>Em 1872, Robert Angus Smith criou o termo “chuva ácida”, descrevendo precipitações ácidas em Manchester após a Revolução Industrial. Trata-se do acúmulo demasiado de dióxido de carbono e enxofre na atmosfera que, ao reagirem com compostos dessa camada, formam gotículas de chuva ácida e partículas de aerossóis. A chuva ácida não necessariamente ocorre no local poluidor, pois tais poluentes, ao serem lançados na atmosfera, são levados pelos ventos, podendo provocar a reação em regiões distantes. A água de forma pura apresenta pH 7, e, ao contatar agentes poluidores, reage modificando seu pH para 5,6 e até menos que isso, o que provoca reações, deixando consequências. Disponível em: http://www.brasilescola.com. Acesso em: 18 maio 2010 (adaptado).</p> <p>O texto aponta para um fenômeno atmosférico causador de graves problemas ao meio ambiente: a chuva ácida - pluviosidade com pH baixo. Esse fenômeno tem como consequência: a diminuição do aquecimento global, já que esse tipo de chuva retira poluentes da atmosfera.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1100,7 +1100,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>O esporte de alta competição da atualidade produziu uma questão ainda sem resposta: Qual é o limite do corpo humano? O maratonista original, o grego da lenda, morreu de fadiga por ter corrido 42 quilômetros. O americano Dean Karnazes, cruzando sozinho as planícies da Califórnia, conseguiu correr dez vezes mais em 75 horas. Um professor de Educação Física, ao discutir com a turma o texto sobre a capacidade do maratonista americano, desenhou na lousa uma pista reta de 60 centímetros, que representaria o percurso referido. (Disponível em: http://veja.abril.com.br. Acesso em: 25 jun. 2011. Adaptado).</p> <p>Se o percurso de Dean Karnazes fosse também em uma pista reta. A escala entre a pista feita pelo professor e a percorrida pelo atleta: 1:700.</p>",
+    texto:"<p>O esporte de alta competição da atualidade produziu uma questão ainda sem resposta: Qual é o limite do corpo humano? O maratonista original, o grego da lenda, morreu de fadiga por ter corrido 42 quilômetros. O americano Dean Karnazes, cruzando sozinho as planícies da Califórnia, conseguiu correr dez vezes mais em 75 horas. Um professor de Educação Física, ao discutir com a turma o texto sobre a capacidade do maratonista americano, desenhou na lousa uma pista reta de 60 centímetros, que representaria o percurso referido. (Disponível em: http://veja.abril.com.br. Acesso em: 25 jun. 2011. Adaptado)</p> <p>Se o percurso de Dean Karnazes fosse também em uma pista reta. A escala entre a pista feita pelo professor e a percorrida pelo atleta: 1:700.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1115,7 +1115,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>O nome do inseto pirilampo (vaga-lume) tem uma interessante certidão de nascimento. De repente, no fim do século XVII, os poetas de Lisboa repararam que não podiam cantar o inseto luminoso, apesar de ele ser um manancial de metáforas, pois possuía um nome “indecoroso” que não podia ser “usado em papéis sérios”: caga-lume. Foi então que o dicionarista Raphael Bluteau inventou a nova palavra, pirilampo, a partir do grego pyr, significando ‘fogo’, e lampas, ‘candeia’.</p><p>(FERREIRA, M. B. Caminhos do português: exposição comemorativa do Ano Europeu das Línguas. Portugal: Biblioteca Nacional, 2001. Adaptado).</p><p>O texto descreve a mudança ocorrida na nomeação do inseto, por questões de tabu linguístico. Esse tabu diz respeito à: produção imprópria de poetas portugueses.</p>",
+    texto:"<p>O nome do inseto pirilampo - vaga-lume - tem uma interessante certidão de nascimento. De repente, no fim do século XVII, os poetas de Lisboa repararam que não podiam cantar o inseto luminoso, apesar de ele ser um manancial de metáforas, pois possuía um nome “indecoroso” que não podia ser “usado em papéis sérios”: caga-lume. Foi então que o dicionarista Raphael Bluteau inventou a nova palavra, pirilampo, a partir do grego pyr, significando ‘fogo’, e lampas, ‘candeia’.</p><p>(FERREIRA, M. B. Caminhos do português: exposição comemorativa do Ano Europeu das Línguas. Portugal: Biblioteca Nacional, 2001. Adaptado).</p><p>O texto descreve a mudança ocorrida na nomeação do inseto, por questões de tabu linguístico. Esse tabu diz respeito à: produção imprópria de poetas portugueses.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1170,7 +1170,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>Instituições acadêmicas e de pesquisa no mundo estão inserindo genes em genomas de plantas que possam codificar produtos de interesse farmacológico. No Brasil, está sendo desenvolvida uma variedade de soja com um viricida ou microbicida capaz de prevenir a contaminação pelo vírus causador da aids. Essa leguminosa está sendo induzida a produzir a enzima cianovirina-N, que tem eficiência comprovada contra o vírus.</p><p>(OLIVEIRA, M. Remédio na planta. Pesquisa Fapesp, n. 206, abr. 2013.)</p><p>A técnica para gerar essa leguminosa é um exemplo de: melhoramento genético.</p>",
+    texto:"<p>Instituições acadêmicas e de pesquisa no mundo estão inserindo genes em genomas de plantas que possam codificar produtos de interesse farmacológico. No Brasil, está sendo desenvolvida uma variedade de soja com um viricida ou microbicida capaz de prevenir a contaminação pelo vírus causador da aids. Essa leguminosa está sendo induzida a produzir a enzima cianovirina-N, que tem eficiência comprovada contra o vírus.</p><p>(OLIVEIRA, M. Remédio na planta. Pesquisa Fapesp, n. 206, abr. 2013)</p><p>A técnica para gerar essa leguminosa é um exemplo de: melhoramento genético.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1250,7 +1250,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>Desde que tenhamos compreendido o significado da palavra “Deus”, sabemos, de imediato, que Deus existe. Com efeito, essa palavra designa uma coisa de tal ordem que não podemos conceber nada que lhe seja maior. Ora, o que existe na realidade e no pensamento é maior do que o que existe apenas no pensamento. Donde se segue que o objeto designado pela palavra “Deus”, que existe no pensamento, desde que se entenda essa palavra, também existe na realidade. Por conseguinte, a existência de Deus é evidente.</p><p>(TOMÁS DE AQUINO. Suma teológica. Rio de Janeiro: Loyola, 2002.)</p><p>O texto apresenta uma elaboração teórica de Tomás de Aquino caracterizada por: sustentar racionalmente doutrina alicerçada na fé.</p>",
+    texto:"<p>Desde que tenhamos compreendido o significado da palavra “Deus”, sabemos, de imediato, que Deus existe. Com efeito, essa palavra designa uma coisa de tal ordem que não podemos conceber nada que lhe seja maior. Ora, o que existe na realidade e no pensamento é maior do que o que existe apenas no pensamento. Donde se segue que o objeto designado pela palavra “Deus”, que existe no pensamento, desde que se entenda essa palavra, também existe na realidade. Por conseguinte, a existência de Deus é evidente.</p><p>(TOMÁS DE AQUINO. Suma teológica. Rio de Janeiro: Loyola, 2002)</p><p>O texto apresenta uma elaboração teórica de Tomás de Aquino caracterizada por: sustentar racionalmente doutrina alicerçada na fé.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1265,7 +1265,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>A poetisa Emília Freitas subiu a um palanque, nervosa, pedindo desculpas por não possuir títulos nem conhecimentos, mas orgulhosa ofereceu a sua pena que “sem ser hábil, é, em compensação, guiada pelo poder da vontade”. Maria Tomásia pronunciava orações que levantavam os ouvintes. A escritora Francisca Clotilde arrebatava, declamando seus poemas. Aquelas “angélicas senhoras”, “heroínas da caridade”, levantavam dinheiro para comprar liberdades e usavam de seu entusiasmo a fim de convencer os donos de escravos a fazerem alforrias gratuitamente.</p><p>(MIRANDA, A. Disponível em: www.opovoonline.com.br. Acesso em: 10 jun. 2015.)</p><p>As práticas culturais narradas remetem, historicamente, ao movimento: abolicionista.</p>",
+    texto:"<p>A poetisa Emília Freitas subiu a um palanque, nervosa, pedindo desculpas por não possuir títulos nem conhecimentos, mas orgulhosa ofereceu a sua pena que “sem ser hábil, é, em compensação, guiada pelo poder da vontade”. Maria Tomásia pronunciava orações que levantavam os ouvintes. A escritora Francisca Clotilde arrebatava, declamando seus poemas. Aquelas “angélicas senhoras”, “heroínas da caridade”, levantavam dinheiro para comprar liberdades e usavam de seu entusiasmo a fim de convencer os donos de escravos a fazerem alforrias gratuitamente.</p><p>(MIRANDA, A. Disponível em: www.opovoonline.com.br. Acesso em: 10 jun. 2015)</p><p>As práticas culturais narradas remetem, historicamente, ao movimento: abolicionista.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1275,7 +1275,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p><img src="canjica.png"></p><p>Revista Língua Portuguesa, n. 31, maio 2008 (adaptado)</p><p>Esse texto, que apresenta um prato da culinária brasileira, evidencia: modos de preparo de um mesmo alimento.</p>`,
+    texto: `<p><img src="canjica.png"></p><p>Revista Língua Portuguesa, n. 31, maio 2008. Adaptado)</p><p>Esse texto, que apresenta um prato da culinária brasileira, evidencia: modos de preparo de um mesmo alimento.</p>`,
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1300,7 +1300,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>As montadoras de automóveis estão em uma corrida rumo a um futuro eletrificado, e rádios AM estão ficando pelo caminho. O problema, dizem os especialistas, é que os motores dos veículos elétricos geram frequências eletromagnéticas do mesmo comprimento de onda que os sinais das rádios AM. “Você tem dois sinais que colidem um com o outro e se cancelam”, disse o diretor de inovação de motores e tecnologia de uma fabricante de autopeças. Disponível em: www1.folha.uol.com.br. Acesso em: 20 nov. 2018 (adaptado).</p> <p>O problema mencionado refere-se ao seguinte fenômeno ondulatório: ressonância.</p>",
+    texto: "<p>As montadoras de automóveis estão em uma corrida rumo a um futuro eletrificado, e rádios AM estão ficando pelo caminho. O problema, dizem os especialistas, é que os motores dos veículos elétricos geram frequências eletromagnéticas do mesmo comprimento de onda que os sinais das rádios AM. “Você tem dois sinais que colidem um com o outro e se cancelam”, disse o diretor de inovação de motores e tecnologia de uma fabricante de autopeças. Disponível em: www1.folha.uol.com.br. Acesso em: 20 nov. 2018. Adaptado)</p> <p>O problema mencionado refere-se ao seguinte fenômeno ondulatório: ressonância.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1310,12 +1310,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Um matemático brasileiro recebeu, em 2014, a Medalha Fields, premiação popularmente conhecida como o “Nobel da Matemática”. Ele é o primeiro ganhador da América Latina. Como parte da premiação, ele ainda recebeu cerca de R$ 31,3 mil pela conquista.</p><p>Disponível em: www1.folha.uol.com.br. Acesso em: 5 nov. 2014 (adaptado).</p> <p>O valor, em real, representado pelo algarismo 1 no valor da premiação recebida pelo matemático brasileiro: 1000.</p>",
+    texto: "<p>Um matemático brasileiro recebeu, em 2014, a Medalha Fields, premiação popularmente conhecida como o “Nobel da Matemática”. Ele é o primeiro ganhador da América Latina. Como parte da premiação, ele ainda recebeu cerca de R$ 31,3 mil pela conquista.</p><p>Disponível em: www1.folha.uol.com.br. Acesso em: 5 nov. 2014. adaptado)</p> <p>O valor, em real, representado pelo algarismo 1 no valor da premiação recebida pelo matemático brasileiro: 1000.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O índice de massa corporal (IMC) é uma medida internacional usada para determinar se uma pessoa está com a massa corporal ideal. No cálculo do IMC, são utilizadas a massa corporal da pessoa, em quilograma, e a sua altura, em metro. O valor do IMC é dado pela razão entre a massa do indivíduo pelo quadrado de sua altura. A unidade de medida do IMC é: kg/m<sup>2<sup>.</p>", 
+    texto: "<p>O índice de massa corporal - IMC, é uma medida internacional usada para determinar se uma pessoa está com a massa corporal ideal. No cálculo do IMC, são utilizadas a massa corporal da pessoa, em quilograma, e a sua altura, em metro. O valor do IMC é dado pela razão entre a massa do indivíduo pelo quadrado de sua altura. A unidade de medida do IMC é: kg/m<sup>2<sup>.</p>", 
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1370,7 +1370,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p><b>TEXTO I</p></b><p>E pois que em outra cousa nesta parte me não posso vingar do demônio, admoesto da parte da cruz de Cristo Jesus a todos que este lugar lerem, que deem a esta terra o nome que com tanta solenidade lhe foi posto, sob pena de a mesma cruz que nos há de ser mostrada no dia final, os acusar de mais devotos do pau-brasil que dela.</p><p>(BARROS, J. In: SOUZA, L. M. Inferno atlântico: demonologia e colonização: séculos XVI-XVIII. São Paulo: Cia. das Letras, 1993.)</p><p><b>TEXTO II</p></b><p>E deste modo se hão os povoadores, os quais, por mais arraigados que na terra estejam e mais ricos que sejam, tudo pretendem levar a Portugal, e, se as fazendas e bens que possuem souberam falar, também lhes houveram de ensinar a dizer como os papagaios, aos quais a primeira coisa que ensinam é: papagaio real para Portugal, porque tudo querem para lá.</p><p>(SALVADOR, F. V. In: SOUZA, L. M. (Org.). História da vida privada no Brasil: cotidiano e vida privada na América portuguesa. São Paulo: Cia. das Letras, 1997.)</p><p>As críticas desses cronistas ao processo de colonização portuguesa na América estavam relacionadas à: expropriação de riquezas locais.</p>",
+    texto: "<p><b>TEXTO I</p></b><p>E pois que em outra cousa nesta parte me não posso vingar do demônio, admoesto da parte da cruz de Cristo Jesus a todos que este lugar lerem, que deem a esta terra o nome que com tanta solenidade lhe foi posto, sob pena de a mesma cruz que nos há de ser mostrada no dia final, os acusar de mais devotos do pau-brasil que dela.</p><p>(BARROS, J. In: SOUZA, L. M. Inferno atlântico: demonologia e colonização: séculos XVI-XVIII. São Paulo: Cia. das Letras, 1993.)</p><p><b>TEXTO II</p></b><p>E deste modo se hão os povoadores, os quais, por mais arraigados que na terra estejam e mais ricos que sejam, tudo pretendem levar a Portugal, e, se as fazendas e bens que possuem souberam falar, também lhes houveram de ensinar a dizer como os papagaios, aos quais a primeira coisa que ensinam é: papagaio real para Portugal, porque tudo querem para lá.</p><p>(SALVADOR, F. V. In: SOUZA, L. M. (Org.). História da vida privada no Brasil: cotidiano e vida privada na América portuguesa. São Paulo: Cia. das Letras, 1997)</p><p>As críticas desses cronistas ao processo de colonização portuguesa na América estavam relacionadas à: expropriação de riquezas locais.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1380,12 +1380,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A rebelião luso-brasileira em Pernambuco começou a ser urdida em 1644 e explodiu em 13 de junho de 1645, dia de Santo Antônio. Uma das primeiras medidas de João Fernandes foi decretar nulas as dívidas que os rebeldes tinham com os holandeses. Houve grande adesão da “nobreza da terra”, entusiasmada com esta proclamação heroica.</p><p>(VAINFAS, R. Guerra declarada e paz fingida na restauração portuguesa. Tempo, n. 27, 2009.)</p> <p>O desencadeamento dessa revolta na América portuguesa seiscentista foi o resultado do: interesse econômico dos senhores de engenho.</p>",
+    texto: "<p>A rebelião luso-brasileira em Pernambuco começou a ser urdida em 1644 e explodiu em 13 de junho de 1645, dia de Santo Antônio. Uma das primeiras medidas de João Fernandes foi decretar nulas as dívidas que os rebeldes tinham com os holandeses. Houve grande adesão da “nobreza da terra”, entusiasmada com esta proclamação heroica.</p><p>(VAINFAS, R. Guerra declarada e paz fingida na restauração portuguesa. Tempo, n. 27, 2009)</p> <p>O desencadeamento dessa revolta na América portuguesa seiscentista foi o resultado do: interesse econômico dos senhores de engenho.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A situação demográfica de Israel é muito particular. Desde 1967, a esquerda sionista afirma que Israel deveria se desfazer rapidamente da Cisjordânia e da Faixa de Gaza, argumentando a partir de uma lógica demográfica aparentemente inexorável. Devido à taxa de nascimento árabe ser muito mais elevada, a anexação dos territórios palestinos, formal ou informal, acarretaria dentro de uma ou duas gerações uma maioria árabe “entre o rio e o mar”.</p><p>(DEMANT, P. Israel: a crise próxima. História, n. 2, jul.-dez. 2014.)</p> <p>A preocupação apresentada no texto revela um aspecto da condução política desse Estado identificado à: busca da preeminência étnica sobre o espaço nacional.</p>",
+    texto: "<p>A situação demográfica de Israel é muito particular. Desde 1967, a esquerda sionista afirma que Israel deveria se desfazer rapidamente da Cisjordânia e da Faixa de Gaza, argumentando a partir de uma lógica demográfica aparentemente inexorável. Devido à taxa de nascimento árabe ser muito mais elevada, a anexação dos territórios palestinos, formal ou informal, acarretaria dentro de uma ou duas gerações uma maioria árabe “entre o rio e o mar”.</p><p>(DEMANT, P. Israel: a crise próxima. História, n. 2, jul.-dez. 2014.)</p><p>A preocupação apresentada no texto revela um aspecto da condução política desse Estado identificado à: busca da preeminência étnica sobre o espaço nacional.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1460,7 +1460,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A sociedade como um sistema justo de cooperação social consiste em uma das ideias familiares fundamentais, que dá estrutura e organização à justiça como equidade. A cooperação social guia-se por regras e procedimentos publicamente reconhecidos e aceitos por aqueles que cooperam como sendo apropriados para regular a sua conduta. Diz-se que a cooperação é justa porque seus termos são tais que todos os participantes podem razoavelmente aceitar, desde que todos os demais também o aceitem. </p><p>(FERES JR., J.; POGREBINSCHI, T. Teoria política contemporânea: uma introdução. Rio de Janeiro: Elsevier, 2010.)</p><p>No contexto do pensamento político, a ideia apresentada mostra-se consoante o: entendimento do contratualismo moderno.</p>",
+    texto: "<p>A sociedade como um sistema justo de cooperação social consiste em uma das ideias familiares fundamentais, que dá estrutura e organização à justiça como equidade. A cooperação social guia-se por regras e procedimentos publicamente reconhecidos e aceitos por aqueles que cooperam como sendo apropriados para regular a sua conduta. Diz-se que a cooperação é justa porque seus termos são tais que todos os participantes podem razoavelmente aceitar, desde que todos os demais também o aceitem. </p><p>(FERES JR., J.; POGREBINSCHI, T. Teoria política contemporânea: uma introdução. Rio de Janeiro: Elsevier, 2010)</p><p>No contexto do pensamento político, a ideia apresentada mostra-se consoante o: entendimento do contratualismo moderno.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1470,7 +1470,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Montaigne deu o nome para um novo gênero literário; foi dos primeiros a instituir na literatura moderna um espaço privado, o espaço do “eu”, do texto íntimo. Ele cria um novo processo de escrita filosófica, no qual hesitações, autocríticas, correções entram no próprio texto. </p><p>(COELHO, M. Montaigne. São Paulo: Publifolha, 2001. Adaptado)</p><p>O novo gênero de escrita aludido no texto é o: ensaio.</p>",
+    texto: "<p>Montaigne deu o nome para um novo gênero literário; foi dos primeiros a instituir na literatura moderna um espaço privado, o espaço do “eu”, do texto íntimo. Ele cria um novo processo de escrita filosófica, no qual hesitações, autocríticas, correções entram no próprio texto.</p><p>(COELHO, M. Montaigne. São Paulo: Publifolha, 2001. Adaptado)</p><p>O novo gênero de escrita aludido no texto é o: ensaio.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1485,7 +1485,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Adão, ainda que supuséssemos que suas faculdades racionais fossem inteiramente perfeitas desde o início, não poderia ter inferido da fluidez e transparência da água que ela o sufocaria, nem da luminosidade e calor do fogo que este poderia consumi-lo. Nenhum objeto jamais revela, pelas qualidades que aparecem aos sentidos, nem as causas que o produziram, nem os efeitos que dele provirão; e tampouco nossa razão é capaz de extrair, sem auxílio da experiência, qualquer conclusão referente à existência efetiva de coisas ou questões de fato.</p> <p>(HUME, D. Uma investigação sobre o entendimento humano. São Paulo: Unesp, 2003.)</p>Segundo David Hume, a origem do conhecimento humano é: a vivência dos fenômenos do mundo.</p>",
+    texto: "<p>Adão, ainda que supuséssemos que suas faculdades racionais fossem inteiramente perfeitas desde o início, não poderia ter inferido da fluidez e transparência da água que ela o sufocaria, nem da luminosidade e calor do fogo que este poderia consumi-lo. Nenhum objeto jamais revela, pelas qualidades que aparecem aos sentidos, nem as causas que o produziram, nem os efeitos que dele provirão; e tampouco nossa razão é capaz de extrair, sem auxílio da experiência, qualquer conclusão referente à existência efetiva de coisas ou questões de fato.</p> <p>(HUME, D. Uma investigação sobre o entendimento humano. São Paulo: Unesp, 2003)</p>Segundo David Hume, a origem do conhecimento humano é: a vivência dos fenômenos do mundo.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1595,7 +1595,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p><b>De quem é esta língua?</p></b>cUma pequena editora brasileira, a Urutau, acaba de lançar em Lisboa uma “antologia antirracista de poetas estrangeiros em Portugal”, com o título Volta para a tua terra.</p> </p>O livro denuncia as diversas formas de racismo a que os imigrantes estão sujeitos. Alguns dos poetas brasileiros antologiados queixam-se do desdém com que um grande número de portugueses acolhe o português brasileiro.É uma queixa frequente.</p> </p>“Aqui em Portugal eles dizem / — eles dizem — / que nosso português é errado, que nós não falamos português”, escreve a poetisa paulista Maria Giulia Pinheiro, para concluir: “Se a sua linguagem, a lusitana, / ainda conserva a palavra da opressão / ela não é a mais bonita do mundo./ Ela é uma das mais violentas”.</p></p>(AGUALUSA, J. E. Disponível em: https://oglobo.globo.com. Acesso em: 22 nov. 2021. Adaptado)</p><p>O texto de Agualusa tematiza o preconceito em relação ao português brasileiro. Com base no trecho citado pelo  autor, infere-se que esse preconceito se deve: ao intercâmbio cultural que ocorre entre os povos dos diferentes países de língua portuguesa.</p>",
+    texto: "<p><b>De quem é esta língua?</p></b>cUma pequena editora brasileira, a Urutau, acaba de lançar em Lisboa uma “antologia antirracista de poetas estrangeiros em Portugal”, com o título Volta para a tua terra.</p> </p>O livro denuncia as diversas formas de racismo a que os imigrantes estão sujeitos. Alguns dos poetas brasileiros antologiados queixam-se do desdém com que um grande número de portugueses acolhe o português brasileiro.É uma queixa frequente.</p> </p>“Aqui em Portugal eles dizem / — eles dizem — / que nosso português é errado, que nós não falamos português”, escreve a poetisa paulista Maria Giulia Pinheiro, para concluir: “Se a sua linguagem, a lusitana, / ainda conserva a palavra da opressão / ela não é a mais bonita do mundo./ Ela é uma das mais violentas”.</p></p>(AGUALUSA, J. E. Disponível em: https://oglobo.globo.com. Acesso em: 22 nov. 2021. Adaptado)</p><p>O texto de Agualusa tematiza o preconceito em relação ao português brasileiro. Com base no trecho citado pelo autor, infere-se que esse preconceito se deve: ao intercâmbio cultural que ocorre entre os povos dos diferentes países de língua portuguesa.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1645,7 +1645,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>A figura ilustra esquematicamente um processo de remediação de solos contaminados com tricloroeteno (TCE), um agente desengraxante. Em razão de vazamentos de tanques de estocagem ou de manejo inapropriado de resíduos industriais, ele se encontra presente em águas subterrâneas, nas quais forma uma fase líquida densa não aquosa (DNAPL) que se deposita no fundo do aquífero. Essa tecnologia de descontaminação emprega o íon persulfato (SO), que é convertido no radical •SO por minerais que contêm Fe(III). O esquema representa de forma simplificada o mecanismo de ação química sobre o TCE e a formação dos produtos de degradação.</p><p><img src="oxirreducao.png"></p><p>(BERTAGI, L. T.; BASÍLIO, A. O.; PERALTA-ZAMORA, P. Aplicações ambientais de persulfato: remediação de águas subterrâneas e solos contaminados. Química Nova, n. 9, 2021. Adaptado).</p><p>Esse procedimento de remediação de águas subterrâneas baseia-se em reações de: oxirredução.</p>`,
+    texto: `<p>A figura ilustra esquematicamente um processo de remediação de solos contaminados com tricloroeteno (TCE), um agente desengraxante. Em razão de vazamentos de tanques de estocagem ou de manejo inapropriado de resíduos industriais, ele se encontra presente em águas subterrâneas, nas quais forma uma fase líquida densa não aquosa (DNAPL) que se deposita no fundo do aquífero. Essa tecnologia de descontaminação emprega o íon persulfato (SO), que é convertido no radical •SO por minerais que contêm Fe(III). O esquema representa de forma simplificada o mecanismo de ação química sobre o TCE e a formação dos produtos de degradação.</p><p><img src="oxirreducao.png"></p><p>(BERTAGI, L. T.; BASÍLIO, A. O.; PERALTA-ZAMORA, P. Aplicações ambientais de persulfato: remediação de águas subterrâneas e solos contaminados. Química Nova, n. 9, 2021. Adaptado)</p><p>Esse procedimento de remediação de águas subterrâneas baseia-se em reações de: oxirredução.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
