@@ -290,7 +290,7 @@ const perguntasPremium = [
     dificuldade: "média"
   },
   {
-    texto: "Algumas raças de cães domésticos não conseguem copular entre si devido à grande diferença em seus tamanhos corporais. Ainda assim, tal dificuldade reprodutiva não ocasiona a formação de novas espécies (especiação). Essa especiação não ocorre devido à manutenção do fluxo gênico entre as raças.",    
+    texto: "Algumas raças de cães domésticos não conseguem copular entre si devido à grande diferença em seus tamanhos corporais. Ainda assim, tal dificuldade reprodutiva não ocasiona a formação de novas espécies - especiação. Essa especiação não ocorre devido à manutenção do fluxo gênico entre as raças.",    
     resposta: true,
     dificuldade: "fácil"
   },
