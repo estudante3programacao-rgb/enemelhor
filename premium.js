@@ -1385,7 +1385,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A situação demográfica de Israel é muito particular. Desde 1967, a esquerda sionista afirma que Israel deveria se desfazer rapidamente da Cisjordânia e da Faixa de Gaza, argumentando a partir de uma lógica demográfica aparentemente inexorável. Devido à taxa de nascimento árabe ser muito mais elevada, a anexação dos territórios palestinos, formal ou informal, acarretaria dentro de uma ou duas gerações uma maioria árabe “entre o rio e o mar”.</p><p>(DEMANT, P. Israel: a crise próxima. História, n. 2, jul.-dez. 2014.)</p><p>A preocupação apresentada no texto revela um aspecto da condução política desse Estado identificado à: busca da preeminência étnica sobre o espaço nacional.</p>",
+    texto: "<p>A situação demográfica de Israel é muito particular. Desde 1967, a esquerda sionista afirma que Israel deveria se desfazer rapidamente da Cisjordânia e da Faixa de Gaza, argumentando a partir de uma lógica demográfica aparentemente inexorável. Devido à taxa de nascimento árabe ser muito mais elevada, a anexação dos territórios palestinos, formal ou informal, acarretaria dentro de uma ou duas gerações uma maioria árabe “entre o rio e o mar”.</p><p>(DEMANT, P. Israel: a crise próxima. História, n. 2, jul.-dez. 2014)</p><p>A preocupação apresentada no texto revela um aspecto da condução política desse Estado identificado à: busca da preeminência étnica sobre o espaço nacional.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
