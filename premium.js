@@ -270,7 +270,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Os movimentos de massa constituem-se no deslocamento de material (solo e rocha) vertente abaixo pela influência da gravidade. As condições que favorecem os movimentos de massa dependem principalmente da estrutura geológica, da declividade da vertente, do regime de chuvas, da perda de vegetação e da atividade antrópica.</p><p>(BIGARELLA, J. J. Estrutura e origem das paisagens tropicais e subtropicais. Florianópolis: UFSC, 2003. Adaptado)</p><p>Em relação ao processo descrito, sua ocorrência é minimizada em locais onde há drenagem eficiente.</p>", 
+    texto: "<p>Os movimentos de massa constituem-se no deslocamento de material - solo e rocha - vertente abaixo pela influência da gravidade. As condições que favorecem os movimentos de massa dependem principalmente da estrutura geológica, da declividade da vertente, do regime de chuvas, da perda de vegetação e da atividade antrópica.</p><p>(BIGARELLA, J. J. Estrutura e origem das paisagens tropicais e subtropicais. Florianópolis: UFSC, 2003. Adaptado)</p><p>Em relação ao processo descrito, sua ocorrência é minimizada em locais onde há drenagem eficiente.</p>", 
     resposta: true,
     dificuldade: "fácil"
   },
