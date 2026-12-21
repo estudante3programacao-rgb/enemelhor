@@ -1310,7 +1310,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Um matemático brasileiro recebeu, em 2014, a Medalha Fields, premiação popularmente conhecida como o “Nobel da Matemática”. Ele é o primeiro ganhador da América Latina. Como parte da premiação, ele ainda recebeu cerca de R$ 31,3 mil pela conquista.</p><p>Disponível em: www1.folha.uol.com.br. Acesso em: 5 nov. 2014. adaptado)</p> <p>O valor, em real, representado pelo algarismo 1 no valor da premiação recebida pelo matemático brasileiro: 1000.</p>",
+    texto: "<p>Um matemático brasileiro recebeu, em 2014, a Medalha Fields, premiação popularmente conhecida como o “Nobel da Matemática”. Ele é o primeiro ganhador da América Latina. Como parte da premiação, ele ainda recebeu cerca de R$ 31,3 mil pela conquista.</p><p>(Disponível em: www1.folha.uol.com.br. Acesso em: 5 nov. 2014. adaptado)</p> <p>O valor, em real, representado pelo algarismo 1 no valor da premiação recebida pelo matemático brasileiro: 1000.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
