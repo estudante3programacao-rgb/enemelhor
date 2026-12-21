@@ -1500,7 +1500,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O potencial brasileiro para transformar lixo em energia permanece subutilizado — apenas pequena parte dos resíduos brasileiros é utilizada para gerar energia. Contudo, bons exemplos são os aterros sanitários, que utilizam a principal fonte de energia ali produzida. Alguns aterros vendem créditos de carbono com base no Mecanismo de Desenvolvimento Limpo (MDL), do Protocolo de Kyoto.</p><p>Essa fonte de energia subutilizada, citada no texto, é o: gás metano, obtido pela atividade de bactérias anaeróbias na decomposição da matéria orgânica.</p>",
+    texto: "<p>O potencial brasileiro para transformar lixo em energia permanece subutilizado — apenas pequena parte dos resíduos brasileiros é utilizada para gerar energia. Contudo, bons exemplos são os aterros sanitários, que utilizam a principal fonte de energia ali produzida. Alguns aterros vendem créditos de carbono com base no Mecanismo de Desenvolvimento Limpo - MDL, do Protocolo de Kyoto.</p><p>Essa fonte de energia subutilizada, citada no texto, é o: gás metano, obtido pela atividade de bactérias anaeróbias na decomposição da matéria orgânica.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
