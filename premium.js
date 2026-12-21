@@ -115,7 +115,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Nas últimas décadas vários países, inclusive o Brasil, têm testemunhado uma grande proliferação de bactérias patogênicas, envolvidas em uma variedade de doenças e que apresentam resistência a múltiplos antibióticos. Atualmente têm se destacado as superbactérias que acumularam vários genes determinantes de resistência, a ponto de se tornarem resistentes a praticamente todos os antimicrobianos.</p><p>(ERREIRA, F. A.; CRUZ, R. S.; FIGUEIREDO, A. M. S. O problema da resistência a antibióticos. Ciência Hoje, v.48, n.287, 2011. Adaptado)</p><p>Essa resistência tem ocorrido porque os antibióticos são utilizados pela população de maneira indiscriminada.</p>",
+    texto: "<p>Nas últimas décadas vários países, inclusive o Brasil, têm testemunhado uma grande proliferação de bactérias patogênicas, envolvidas em uma variedade de doenças e que apresentam resistência a múltiplos antibióticos. Atualmente têm se destacado as superbactérias que acumularam vários genes determinantes de resistência, a ponto de se tornarem resistentes a praticamente todos os antimicrobianos.</p><p>(FERREIRA, F. A.; CRUZ, R. S.; FIGUEIREDO, A. M. S. O problema da resistência a antibióticos. Ciência Hoje, v.48, n.287, 2011. Adaptado)</p><p>Essa resistência tem ocorrido porque os antibióticos são utilizados pela população de maneira indiscriminada.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
