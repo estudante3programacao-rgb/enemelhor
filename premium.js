@@ -345,7 +345,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Empresa vai fornecer 230 turbinas para o segundo complexo de energia à base de ventos, no sudeste da Bahia. O Complexo Eólico Alto Sertão, em 2014, terá capacidade para gerar 375 MW (megawatts), total suficiente para abastecer uma cidade de 3 milhões de habitantes.</p><p>(MATOS, C. GE busca bons ventos e fecha contrato de R$ 820 mi na Bahia. Folha de S. Paulo, 2 dez. 2012)</p><p>A opção tecnológica retratada na notícia proporciona a seguinte consequência para o sistema energético brasileiro: redução da utilização elétrica.</p>",
+    texto: "<p>Empresa vai fornecer 230 turbinas para o segundo complexo de energia à base de ventos, no sudeste da Bahia. O Complexo Eólico Alto Sertão, em 2014, terá capacidade para gerar 375 MW - megawatts, total suficiente para abastecer uma cidade de 3 milhões de habitantes.</p><p>(MATOS, C. GE busca bons ventos e fecha contrato de R$ 820 mi na Bahia. Folha de S. Paulo, 2 dez. 2012)</p><p>A opção tecnológica retratada na notícia proporciona a seguinte consequência para o sistema energético brasileiro: redução da utilização elétrica.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
