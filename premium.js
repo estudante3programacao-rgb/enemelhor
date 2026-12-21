@@ -1430,7 +1430,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Será que as coisas lhe pareceriam diferentes se, de fato, todas elas existissem apenas na sua mente — se tudo o que você julgasse ser o mundo externo real fosse apenas um sonho ou alucinação gigante, de que você jamais fosse despertar? Se assim fosse, então é claro que você nunca poderia despertar, como faz quando sonha, pois significaria que não há mundo “real” no qual despertar. Logo, não seria exatamente igual a um sonho ou alucinação normal.</p><p>(NAGEL, T. Uma breve introdução à filosofia. São Paulo: Martins Fontes, 2011.)</p><p>O texto confere visibilidade a uma doutrina filosófica contemporânea conhecida como: falsificacionismo, que estabelece ciclos de problemas para refutar uma conjectura.</p>",
+    texto: "<p>Será que as coisas lhe pareceriam diferentes se, de fato, todas elas existissem apenas na sua mente — se tudo o que você julgasse ser o mundo externo real fosse apenas um sonho ou alucinação gigante, de que você jamais fosse despertar? Se assim fosse, então é claro que você nunca poderia despertar, como faz quando sonha, pois significaria que não há mundo “real” no qual despertar. Logo, não seria exatamente igual a um sonho ou alucinação normal.</p><p>(NAGEL, T. Uma breve introdução à filosofia. São Paulo: Martins Fontes, 2011)</p><p>O texto confere visibilidade a uma doutrina filosófica contemporânea conhecida como: falsificacionismo, que estabelece ciclos de problemas para refutar uma conjectura.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
