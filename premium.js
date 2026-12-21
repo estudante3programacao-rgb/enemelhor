@@ -55,7 +55,7 @@ const perguntasPremium = [
     dificuldade: "media"
   },
   {
-    texto: "<p>Art. 231. São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens.</p><p>(BRASIL. Constituição da República Federativa do Brasil de 1988.)</p><p>A persistência das reivindicações relativas à aplicação desse preceito normativo tem em vista a vinculação histórica e fundamental entre progresso e educação ambiental.</p>",
+    texto: "<p>Art. 231. São reconhecidos aos índios sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las, proteger e fazer respeitar todos os seus bens.</p><p>(BRASIL. Constituição da República Federativa do Brasil de 1988)</p><p>A persistência das reivindicações relativas à aplicação desse preceito normativo tem em vista a vinculação histórica e fundamental entre progresso e educação ambiental.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
