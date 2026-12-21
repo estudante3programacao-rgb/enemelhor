@@ -2554,7 +2554,7 @@ function carregarPergunta() {
     const atual = perguntasPremium[indicePremium];
 
     // perguntaPremiumEl.textContent = atual.texto;
-    //perguntaPremiumEl.innerHTML = atual.texto;
+    perguntaPremiumEl.innerHTML = atual.texto;
     let partes = separarReferenciasPremium(atual.texto);
 
     let enunciado = partes.enunciado;
