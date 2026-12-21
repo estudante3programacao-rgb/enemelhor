@@ -30,7 +30,7 @@ const perguntasPremium = [
     dificuldade:  "media"
   },
   {
-    texto: "<p>A partir da segunda metade do século XVIII, o número de escravos recém-chegados cresce no Rio e se estabiliza na Bahia. Nenhum lugar servia tão bem à recepção de escravos quanto o Rio de Janeiro.</p><p>(FRANÇA, R. O tamanho real da escravidão. O Globo, 5 abr. 2015. Adaptado).</p><p>Na matéria, o jornalista informa uma mudança na dinâmica do tráfico atlântico que está relacionada à atividade de extração de metais preciosos.</p>", 
+    texto: "<p>A partir da segunda metade do século XVIII, o número de escravos recém-chegados cresce no Rio e se estabiliza na Bahia. Nenhum lugar servia tão bem à recepção de escravos quanto o Rio de Janeiro.</p><p>(FRANÇA, R. O tamanho real da escravidão. O Globo, 5 abr. 2015. Adaptado)</p><p>Na matéria, o jornalista informa uma mudança na dinâmica do tráfico atlântico que está relacionada à atividade de extração de metais preciosos.</p>", 
     resposta: true,
     dificuldade:  "media"
   },
