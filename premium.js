@@ -275,7 +275,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A crescente intelectualização e racionalização não indicam um conhecimento maior e geral das condições sob as quais vivemos. Significa a crença em que, se quiséssemos, poderíamos ter esse conhecimento a qualquer momento. Não há forças misteriosas incalculáveis; podemos dominar todas as coisas pelo cálculo.</p><p>(WEBER, M. A ciência como vocação. In: GERTH, H.; MILLS, W. (Org.). Max Weber: ensaios de sociologia. Rio de Janeiro: Zahar, 1979. Adaptado)</p><p>Tal como apresentada no texto, a proposição de Max Weber a respeito do processo de desencantamento do mundo evidencia o fim do monoteísmo como condição para a consolidação da ciência.</p>", 
+    texto: "<p>A crescente intelectualização e racionalização não indicam um conhecimento maior e geral das condições sob as quais vivemos. Significa a crença em que, se quiséssemos, poderíamos ter esse conhecimento a qualquer momento. Não há forças misteriosas incalculáveis; podemos dominar todas as coisas pelo cálculo.</p><p>(WEBER, M. A ciência como vocação. In: GERTH, H.; MILLS, W. - Org. Max Weber: ensaios de sociologia. Rio de Janeiro: Zahar, 1979. Adaptado)</p><p>Tal como apresentada no texto, a proposição de Max Weber a respeito do processo de desencantamento do mundo evidencia o fim do monoteísmo como condição para a consolidação da ciência.</p>", 
     resposta: false,
     dificuldade: "fácil"
   },
