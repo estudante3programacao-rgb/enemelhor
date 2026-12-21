@@ -1275,7 +1275,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p><img src="canjica.png"></p><p>Revista Língua Portuguesa, n. 31, maio 2008. Adaptado)</p><p>Esse texto, que apresenta um prato da culinária brasileira, evidencia: modos de preparo de um mesmo alimento.</p>`,
+    texto: `<p><img src="canjica.png"></p><p>(Revista Língua Portuguesa, n. 31, maio 2008. Adaptado)</p><p>Esse texto, que apresenta um prato da culinária brasileira, evidencia: modos de preparo de um mesmo alimento.</p>`,
     resposta: false,
     dificuldade: "fácil"
   },
