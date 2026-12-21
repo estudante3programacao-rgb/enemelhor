@@ -1925,7 +1925,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Plantas apresentam substâncias utilizadas para diversos fins. A morfina, por exemplo, extraída da flor da papoula, é utilizada como medicamento para aliviar dores intensas. Já a coniina é um dos componentes da cicuta, considerada uma planta venenosa. Suas estruturas moleculares são apresentadas na figura.</p><p><img src="aminas.png"></p><p>O grupo funcional comum a esses fitoquímicos é a: amina. </p>`,
+    texto: "<p> O ciclo biogeoquímico do carbono compreende diversos compartimentos, entre os quais a Terra, a atmosfera e os oceanos, e diversos processos que permitem a transferência de compostos entre esses reservatórios. Os estoques de carbono armazenados na forma de recursos não renováveis, por exemplo, o petróleo, são limitados, sendo de grande relevância que se perceba a importância da substituição de combustíveis fósseis por combustíveis de fontes renováveis. A utilização de combustíveis fósseis interfere no ciclo do carbono, pois provoca: aumento na quantidade de carbono presente na atmosfera. </p>",
     resposta: true,
     dificuldade: "fácil"
   },
