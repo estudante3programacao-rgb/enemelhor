@@ -5,7 +5,7 @@ const perguntasPremium = [
     dificuldade: "facil"
   },
   {
-    texto: "<p>Os povos indígenas têm o direito de manter, controlar, proteger e desenvolver seu patrimônio cultural, seus conhecimentos do passado, suas expressões culturais e as manifestações de suas ciências, tecnologias e culturas, compreendidos os recursos humanos e genéticos, as sementes, os medicamentos, o conhecimento das propriedades da fauna e da flora, as transmissões orais, as literaturas, os desenhos, os esportes, os jogos e as artes visuais e interpretativas.</p><p>(Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas. 107ª Sessão Plenária, 13 de setembro de 2007.)</p><p>Os direitos reconhecidos no texto representam a complexidade dos saberes tradicionais.</p>",
+    texto: "<p>Os povos indígenas têm o direito de manter, controlar, proteger e desenvolver seu patrimônio cultural, seus conhecimentos do passado, suas expressões culturais e as manifestações de suas ciências, tecnologias e culturas, compreendidos os recursos humanos e genéticos, as sementes, os medicamentos, o conhecimento das propriedades da fauna e da flora, as transmissões orais, as literaturas, os desenhos, os esportes, os jogos e as artes visuais e interpretativas.</p><p>(Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas. 107ª Sessão Plenária, 13 de setembro de 2007)</p><p>Os direitos reconhecidos no texto representam a complexidade dos saberes tradicionais.</p>",
     resposta: true,
     dificuldade: "facil"
   },
@@ -85,7 +85,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A rede é, antes de tudo, um instrumento de comunicação entre pessoas, um laço virtual em que as comunidades auxiliam seus membros a aprender o que querem saber. Os dados não representam senão a matéria-prima de um processo intelectual e social vivo, altamente elaborado. Enfim, toda inteligência coletiva do mundo jamais dispensará a inteligência pessoal, o esforço individual e o tempo necessário para aprender, pesquisar, avaliar e integrar-se a diversas comunidades, sejam elas virtuais ou não. A rede jamais pensará em seu lugar, fique tranquilo.</p><p>(LÉVY, P. A máquina universo: criação, cognição e cultura informática. Porto Alegre: Artmed, 1998.)</p><p>No contexto das novas tecnologias de informação e comunicação, a circulação de saberes depende da contribuição dos usuários.</p>", 
+    texto: "<p>A rede é, antes de tudo, um instrumento de comunicação entre pessoas, um laço virtual em que as comunidades auxiliam seus membros a aprender o que querem saber. Os dados não representam senão a matéria-prima de um processo intelectual e social vivo, altamente elaborado. Enfim, toda inteligência coletiva do mundo jamais dispensará a inteligência pessoal, o esforço individual e o tempo necessário para aprender, pesquisar, avaliar e integrar-se a diversas comunidades, sejam elas virtuais ou não. A rede jamais pensará em seu lugar, fique tranquilo.</p><p>(LÉVY, P. A máquina universo: criação, cognição e cultura informática. Porto Alegre: Artmed, 1998)</p><p>No contexto das novas tecnologias de informação e comunicação, a circulação de saberes depende da contribuição dos usuários.</p>", 
     resposta: true,
     dificuldade: "fácil"
   },
@@ -125,12 +125,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Mas seu olhar verde, inconfundível, impressionante, iluminava com sua luz misteriosa as sombrias arcadas superciliares, que pareciam queimadas por ela, dizia logo a sua origem cruzada e decantada através das misérias e dos orgulhos de homens de aventura, contadores de histórias fantásticas, e de mulheres caladas e sofredoras, que acompanhavam os maridos e amantes através das matas intermináveis, expostas às febres, às feras, às cobras do sertão indecifrável, ameaçador e sem fim, que elas percorriam com a ambição única de um “pouso” onde pudessem viver, por alguns dias, a vida ilusória de família e de lar, sempre no encalço dos homens, enfebrados pela procura do ouro e do diamante.</p><p>(PENNA, C. Fronteira. Rio de Janeiro: Tecnoprint, s/d.)</p><p>Ao descrever os olhos de Maria Santa, o narrador estabelece correlações que refletem a relação conflituosa das mulheres e seus maridos.</p>",
+    texto: "<p>Mas seu olhar verde, inconfundível, impressionante, iluminava com sua luz misteriosa as sombrias arcadas superciliares, que pareciam queimadas por ela, dizia logo a sua origem cruzada e decantada através das misérias e dos orgulhos de homens de aventura, contadores de histórias fantásticas, e de mulheres caladas e sofredoras, que acompanhavam os maridos e amantes através das matas intermináveis, expostas às febres, às feras, às cobras do sertão indecifrável, ameaçador e sem fim, que elas percorriam com a ambição única de um “pouso” onde pudessem viver, por alguns dias, a vida ilusória de família e de lar, sempre no encalço dos homens, enfebrados pela procura do ouro e do diamante.</p><p>(PENNA, C. Fronteira. Rio de Janeiro: Tecnoprint, s/d)</p><p>Ao descrever os olhos de Maria Santa, o narrador estabelece correlações que refletem a relação conflituosa das mulheres e seus maridos.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Firmo, o vaqueiro. No dia seguinte, à hora em que saía o gado, estava eu debruçado à varanda quando vi o cafuzo que preparava o animal viajeiro: — Raimundinho, como vai ele?...De longe apontou a palhoça. — Sim. O braço caiu-lhe, olhou-me algum tempo comovido;  depois, saltando para o animal, levou o polegar à boca  fazendo estalar a unha nos dentes: “Às quatro horas  da manhã... Atirei um verso e disse, para bulir com ele:  Pega, velho! Não respondeu. Tio Firmo, mesmo velho e  doente, não era homem para deixar um verso no chão...  Fui ver, coitado!... estava morto”. E deu de esporas para  que eu não lhe visse as lágrimas.</p><p>(NETTO, C. In: MARCHEZAN, L. G. (Org.). O conto regionalista. São Paulo: Martins Fontes, 2009.)</p><p>A passagem registra um momento em que a expressividade lírica é reforçada pela afetividade demonstrada ao noticiar a morte do cantador.</p>",
+    texto: "<p>Firmo, o vaqueiro. No dia seguinte, à hora em que saía o gado, estava eu debruçado à varanda quando vi o cafuzo que preparava o animal viajeiro: — Raimundinho, como vai ele?...De longe apontou a palhoça. — Sim. O braço caiu-lhe, olhou-me algum tempo comovido;  depois, saltando para o animal, levou o polegar à boca  fazendo estalar a unha nos dentes: “Às quatro horas  da manhã... Atirei um verso e disse, para bulir com ele:  Pega, velho! Não respondeu. Tio Firmo, mesmo velho e  doente, não era homem para deixar um verso no chão...  Fui ver, coitado!... estava morto”. E deu de esporas para  que eu não lhe visse as lágrimas.</p><p>(NETTO, C. In: MARCHEZAN, L. G. (Org.). O conto regionalista. São Paulo: Martins Fontes, 2009)</p><p>A passagem registra um momento em que a expressividade lírica é reforçada pela afetividade demonstrada ao noticiar a morte do cantador.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -200,12 +200,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Corredores ecológicos visam mitigar os efeitos da fragmentação dos ecossistemas promovendo a ligação entre diferentes áreas, com o objetivo de proporcionar o deslocamento de animais, a dispersão de sementes e o aumento da cobertura vegetal. São instituídos com base em informações como estudos sobre o deslocamento de espécies, sua área de vida (área necessária para o suprimento de suas necessidades vitais e reprodutivas) e a distribuição de suas populações. (Disponível em: www.mma.gov.br. Acesso em: 30 nov. 2017. Adaptado). <p>Nessa estratégia, a recuperação da biodiversidade é efetiva porque propicia o fluxo gênico.</p>",
+    texto: "Corredores ecológicos visam mitigar os efeitos da fragmentação dos ecossistemas promovendo a ligação entre diferentes áreas, com o objetivo de proporcionar o deslocamento de animais, a dispersão de sementes e o aumento da cobertura vegetal. São instituídos com base em informações como estudos sobre o deslocamento de espécies, sua área de vida (área necessária para o suprimento de suas necessidades vitais e reprodutivas) e a distribuição de suas populações. (Disponível em: www.mma.gov.br. Acesso em: 30 nov. 2017. Adaptado)<p>Nessa estratégia, a recuperação da biodiversidade é efetiva porque propicia o fluxo gênico.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>No ciclo celular atuam moléculas reguladoras. Dentre elas, a proteína p53 é ativada em resposta a mutações no DNA, evitando a progressão do ciclo até que os danos sejam reparados, ou induzindo a célula à autodestruição.</p><p>(ALBERTS, B. <i>et al.</i> Fundamentos da biologia celular. Porto Alegre: Artmed, 2011. Adaptado).</p><p>A ausência dessa proteína poderá favorecer a redução da síntese de DNA, acelerando o ciclo celular.</p>",
+    texto: "<p>No ciclo celular atuam moléculas reguladoras. Dentre elas, a proteína p53 é ativada em resposta a mutações no DNA, evitando a progressão do ciclo até que os danos sejam reparados, ou induzindo a célula à autodestruição.</p><p>(ALBERTS, B. <i>et al.</i> Fundamentos da biologia celular. Porto Alegre: Artmed, 2011. Adaptado)</p><p>A ausência dessa proteína poderá favorecer a redução da síntese de DNA, acelerando o ciclo celular.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
