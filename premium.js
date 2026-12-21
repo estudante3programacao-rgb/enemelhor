@@ -2498,12 +2498,7 @@ const perguntasPremium = [
     texto: "<p>Eu sentia falta do futuro. É claro que eu sabia, muito mesmo antes da recorrência dele, que nunca envelheceria. Era muito provável que eu nunca mais fosse ver o oceano de uma altura de trinta mil pés de novo, uma distância tão grande que não dá nem para distinguir as ondas, nem nenhum barco, de um jeito que faz o oceano parecer um enorme e infinito monólito. Eu poderia imaginá-lo. Eu poderia me lembrar dele. Mas não poderia vê-lo de novo, e me ocorreu que a ambição voraz dos seres humanos nunca é saciada quando os sonhos são realizados, porque há sempre a sensação de que tudo poderia ter sido feito melhor e ser feito outra vez.</p><p>(GREEN, J. A culpa é das estrelas. Rio de Janeiro: Intrínseca, 2012)</p><p>O texto apresenta uma reflexão da personagem acerca de um problema característico da filosofia contemporânea, que trata da(s): finitude humana.</p>",
     resposta: true,
     dificuldade: "fácil"
-  },
-  {
-    texto: "<p>Há experiências de lutas sociais de reapropriação cultural da natureza que são movimentos emblemáticos, como a dos seringueiros no Brasil, que da luta sindical para a comercialização da borracha cheg aram a inventar o conceito de reserva extrativista e estão avançando para um novo modo de produção, uma nova racionalidade produtiva, mostrando que é possível viver bem, e não apenas sobreviver, em harmonia com a natureza que habitam. O novo planeta que podemos imaginar é feito desses territórios produtivos que não são apenas economias de autossubsistência mas economias que potencializam a produtividade ecológica de seus territórios.</p><p>(LEFF, E. Discursos sustentáveis. São Paulo: Cortez, 2010. Adaptado)</p><p>O texto expõe a possibilidade de uma nova racionalidade produtiva por meio de uma gestão territorial que se baseia na: integração de mercados regidos por pressões regionais.</p>",
-    resposta: false,
-    dificuldade: "fácil"
-  }
+  }  
 ]; 
 
 let indicePremium = 0;
