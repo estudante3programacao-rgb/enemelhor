@@ -1525,7 +1525,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A utilização de tecnologia nuclear é um tema bastante controverso, por causa do risco de acidentes graves, como aqueles ocorridos em Chernobyl (1986), em Goiânia (1987) e em Fukushima (2011). Apesar de muitas desvantagens, como a geração de resíduos tóxicos, a descontaminação ambiental dispendiosa em caso de acidentes e a utilização em armas nucleares, a geração de energia nuclear apresenta vantagens em comparação a outras fontes de energia.</p><p>A geração dessa energia tem como característica: produzir calor sem o consumo de combustíveis fósseis.</p>",
+    texto: "<p>A utilização de tecnologia nuclear é um tema bastante controverso, por causa do risco de acidentes graves, como aqueles ocorridos em Chernobyl - 1986, em Goiânia -1987 e em Fukushima - 2011. Apesar de muitas desvantagens, como a geração de resíduos tóxicos, a descontaminação ambiental dispendiosa em caso de acidentes e a utilização em armas nucleares, a geração de energia nuclear apresenta vantagens em comparação a outras fontes de energia.</p><p>A geração dessa energia tem como característica: produzir calor sem o consumo de combustíveis fósseis.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
