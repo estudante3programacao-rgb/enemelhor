@@ -1160,7 +1160,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>As grandes empresas seriam, certamente, representação de um exercício de poder, ante o grau de autonomia de ação de que dispõem. O que se pretende salientar é a ideia de enclave: plantas industriais que estabelecem relações escassas com o entorno, mas exercem grande influência na economia local.</p><p> (LIMONAD, E. Estado do Rio de Janeiro: o urbano metropolitano. Hipóteses e questões. GeoUERJ, n. 21, 2010.)</p><p> O tipo de ação tomada por empresas referente à forma de territorialização da produção industrial apresentada no texto é: importação de mão de obra especializada.</p>",
+    texto:"<p>As grandes empresas seriam, certamente, representação de um exercício de poder, ante o grau de autonomia de ação de que dispõem. O que se pretende salientar é a ideia de enclave: plantas industriais que estabelecem relações escassas com o entorno, mas exercem grande influência na economia local.</p><p> (LIMONAD, E. Estado do Rio de Janeiro: o urbano metropolitano. Hipóteses e questões. GeoUERJ, n. 21, 2010)</p><p> O tipo de ação tomada por empresas referente à forma de territorialização da produção industrial apresentada no texto é: importação de mão de obra especializada.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
