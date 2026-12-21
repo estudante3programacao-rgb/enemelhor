@@ -1820,7 +1820,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Os botos-cinza (<i>Sotalia guianensis</i>), mamíferos da família dos golfinhos, são excelentes indicadores da poluição das áreas em que vivem, pois passam toda a sua vida — cerca de 30 anos — na mesma região. Além disso, a espécie acumula mais contaminantes em seu organismo, como o mercúrio, do que outros animais da sua cadeia alimentar.</p><p>MARCOLINO, B. Sentinelas do mar. Disponível em: http://cienciahoje.uol.com.br. Acesso em: 1 ago. 2012. Adaptado)</p><p>Os botos-cinza acumulam maior concentração dessas substâncias porque eles estão no topo da cadeia alimentar.",
+    texto: "<p>Os botos-cinza - <i>Sotalia guianensis</i>, mamíferos da família dos golfinhos, são excelentes indicadores da poluição das áreas em que vivem, pois passam toda a sua vida — cerca de 30 anos — na mesma região. Além disso, a espécie acumula mais contaminantes em seu organismo, como o mercúrio, do que outros animais da sua cadeia alimentar.</p><p>MARCOLINO, B. Sentinelas do mar. Disponível em: http://cienciahoje.uol.com.br. Acesso em: 1 ago. 2012. Adaptado)</p><p>Os botos-cinza acumulam maior concentração dessas substâncias porque eles estão no topo da cadeia alimentar.",
     resposta: true,
     dificuldade: "fácil"
   },
