@@ -385,7 +385,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Uma norma só deve pretender validez quando todos os que possam ser concernidos por ela cheguem (ou possam chegar), enquanto participantes de um discurso prático, a um acordo quanto à validade dessa norma.</p><p>(HABERMAS, J. Consciência moral e agir comunicativo. Rio de Janeiro: Tempo Brasileiro, 1989)</p><p>Segundo Habermas, a validez de uma norma deve ser estabelecida pelo poder político, que se concentra no sistema partidário.</p>",
+    texto: "<p>Uma norma só deve pretender validez quando todos os que possam ser concernidos por ela cheguem - ou possam chegar, enquanto participantes de um discurso prático, a um acordo quanto à validade dessa norma.</p><p>(HABERMAS, J. Consciência moral e agir comunicativo. Rio de Janeiro: Tempo Brasileiro, 1989)</p><p>Segundo Habermas, a validez de uma norma deve ser estabelecida pelo poder político, que se concentra no sistema partidário.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
