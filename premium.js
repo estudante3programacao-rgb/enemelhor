@@ -2460,7 +2460,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Resumamos os principais caracteres de um rizoma: diferentemente das árvores ou de suas raízes, o rizoma conecta um ponto qualquer com outro ponto qualquer e cada um de seus traços não remete necessariamente a traços de mesma natureza. Contra os sistemas centrados (e mesmo policentrados), de comunicação hierárquica e ligações preestabelecidas, o rizoma é um sistema a-centrado não hierárquico e não significante, sem general, sem memória organizadora ou autômato central, unicamente definido por uma circulação de estados.</p><p>(DELEUZE, G.; GUATTARI, F. Mil platôs.São Paulo: Editora 34, 1995. Adaptado)</p><p> O elemento da cultura contemporânea se relaciona às características do conceito de rizoma, conforme descrito no texto, é: pluralidade de interações.</p>",
+    texto: "<p>Resumamos os principais caracteres de um rizoma: diferentemente das árvores ou de suas raízes, o rizoma conecta um ponto qualquer com outro ponto qualquer e cada um de seus traços não remete necessariamente a traços de mesma natureza. Contra os sistemas centrados - e mesmo policentrados, de comunicação hierárquica e ligações preestabelecidas, o rizoma é um sistema a-centrado não hierárquico e não significante, sem general, sem memória organizadora ou autômato central, unicamente definido por uma circulação de estados.</p><p>(DELEUZE, G.; GUATTARI, F. Mil platôs.São Paulo: Editora 34, 1995. Adaptado)</p><p> O elemento da cultura contemporânea se relaciona às características do conceito de rizoma, conforme descrito no texto, é: pluralidade de interações.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
