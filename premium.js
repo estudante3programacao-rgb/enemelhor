@@ -2554,7 +2554,34 @@ function carregarPergunta() {
     const atual = perguntasPremium[indicePremium];
 
     // perguntaPremiumEl.textContent = atual.texto;
-    perguntaPremiumEl.innerHTML = atual.texto;
+    //perguntaPremiumEl.innerHTML = atual.texto;
+    let partes = separarReferenciasPremium(atual.texto);
+
+    let enunciado = partes.enunciado;
+    let referencias = partes.referencias;
+
+    // Exibe o enunciado
+    perguntaPremiumEl.textContent = enunciado;
+
+    // Insere e estiliza as referências bibliográficas
+    referencias.forEach(ref => {
+
+        let span = document.createElement("span");
+
+        span.textContent = ref;
+
+        // CSS aplicado diretamente pelo JavaScript
+        span.style.display = "block";
+        span.style.width = "100%";
+        span.style.textAlign = "right";
+        span.style.fontSize = "0.70rem";
+        span.style.color = "#888";
+        span.style.marginTop = "12px";
+        span.style.fontWeight = "normal";
+
+        perguntaPremiumEl.appendChild(span);
+    });
+    
     numeroQuestaoPremiumEl.textContent = indicePremium + 1;
 
     resultadoPremiumEl.textContent = "";
