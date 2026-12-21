@@ -2554,14 +2554,15 @@ function carregarPergunta() {
     const atual = perguntasPremium[indicePremium];
 
     // perguntaPremiumEl.textContent = atual.texto;
-    perguntaPremiumEl.innerHTML = atual.texto;
+    perguntaPremiumEl.innerHTML = atual.text;
     let partes = separarReferenciasPremium(atual.texto);
 
     let enunciado = partes.enunciado;
     let referencias = partes.referencias;
 
     // Exibe o enunciado
-    perguntaPremiumEl.textContent = enunciado;
+    //perguntaPremiumEl.textContent = enunciado;
+    perguntaPremiumEl.innerHTML = enunciado;
 
     // Insere e estiliza as referências bibliográficas
     referencias.forEach(ref => {
