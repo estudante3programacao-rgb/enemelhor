@@ -2510,6 +2510,10 @@ let indicePremium = 0;
 let pontosPremium = 0;
 let nivelPremium = 0;
 
+// Controle de referências bibliográficas
+let enunciadoPremium = "";
+let referenciasPremium = [];
+
 const perguntaPremiumEl = document.getElementById("perguntaPremium");
 const resultadoPremiumEl = document.getElementById("resultadoPremium");
 const pontosPremiumEl = document.getElementById("pontosPremium");
@@ -2591,6 +2595,27 @@ function carregarPergunta() {
 
   const percentual = (indicePremium / total) * 100;
   progressoPremiumEl.style.width = Math.min(percentual, 100) + "%";
+}
+
+function separarReferenciasPremium(texto) {
+
+    const partes = texto.split(/(\([^()]*\))/g);
+
+    let enunciado = "";
+    let referencias = [];
+
+    partes.forEach(parte => {
+        if (/^\([^()]*\)$/.test(parte)) {
+            referencias.push(parte);
+        } else {
+            enunciado += parte;
+        }
+    });
+
+    return {
+        enunciado: enunciado.trim(),
+        referencias: referencias
+    };
 }
 
 function verificarNivelPremium() {
