@@ -855,7 +855,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "FABIANA, <i>arrepelando-se de raiva</i> — Hum! Ora, eis aí está para	que	se casou meu filho, e trouxe a mulher para minha casa. É isto constantemente. Não sabe o senhor meu filho que quem casa quer casa... Já	não	posso, não posso, não posso! <i>(Batendo com o pé).</i> Um dia arrebento, e então veremos! <p>(PENA, M. Quem casa quer casa. www.dominiopublico.gov.br. Acesso em: 7 dez. 2012)</p><p>As rubricas em itálico, como as trazidas no trecho de Martins Pena, em uma atuação teatral, constituem: possibilidade, porque o texto pode ser mudado, assim como outros elementos.</p>",
+    texto: "FABIANA, <i>arrepelando-se de raiva</i> — Hum! Ora, eis aí está para	que	se casou meu filho, e trouxe a mulher para minha casa. É isto constantemente. Não sabe o senhor meu filho que quem casa quer casa... Já	não	posso, não posso, não posso! <i>- Batendo com o pé.</i> Um dia arrebento, e então veremos! <p>(PENA, M. Quem casa quer casa. www.dominiopublico.gov.br. Acesso em: 7 dez. 2012)</p><p>As rubricas em itálico, como as trazidas no trecho de Martins Pena, em uma atuação teatral, constituem: possibilidade, porque o texto pode ser mudado, assim como outros elementos.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
