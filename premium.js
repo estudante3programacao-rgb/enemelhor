@@ -1580,7 +1580,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O conceito de democracia, no pensamento de Habermas, é construído a partir de uma dimensão procedimental, calcada no discurso e na deliberação. A legitimidade democrática exige que o processo de tomada de decisões políticas ocorra a partir de uma ampla discussão pública, para somente então decidir. Assim, o caráter deliberativo corresponde a um processo coletivo de ponderação e análise, permeado pelo discurso, que antecede a decisão. </p><p>(VITALE, D. Jürgen Habermas, modernidade e democracia deliberativa. Cadernos do CRH -UFBA, v. 19, 2006. Adaptado)</p><p>O conceito de democracia proposto por Jürgen Habermas pode favorecer processos de inclusão social. De acordo com o texto, é uma condição para que isso aconteça o: controle do poder político por cidadãos mais esclarecidos.</p>",
+    texto: "<p>O conceito de democracia, no pensamento de Habermas, é construído a partir de uma dimensão procedimental, calcada no discurso e na deliberação. A legitimidade democrática exige que o processo de tomada de decisões políticas ocorra a partir de uma ampla discussão pública, para somente então decidir. Assim, o caráter deliberativo corresponde a um processo coletivo de ponderação e análise, permeado pelo discurso, que antecede a decisão. </p><p>(VITALE, D. Jürgen Habermas, modernidade e democracia deliberativa. Cadernos do CRH - UFBA, v. 19, 2006. Adaptado)</p><p>O conceito de democracia proposto por Jürgen Habermas pode favorecer processos de inclusão social. De acordo com o texto, é uma condição para que isso aconteça o: controle do poder político por cidadãos mais esclarecidos.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
