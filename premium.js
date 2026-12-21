@@ -1865,7 +1865,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Para realizar o desentupimento de tubulações de esgotos residenciais, é utilizada uma mistura sólida comercial que contém hidróxido de sódio (NaOH) e outra espécie química pulverizada. Quando é adicionada água a essa mistura, ocorre uma reação que libera gás hidrogênio e energia na forma de calor, aumentando a eficiência do processo de desentupimento. Considere os potenciais padrão de redução (E) da água e de outras espécies em meio básico, expressos no quadro.</p><p><img src="semirreacao.png"></p><p>A outra espécie que está presente na composição da mistura sólida comercial para aumentar sua eficiência: Fe(OH)2 e Al.</p>`,
+    texto: `<p>Para realizar o desentupimento de tubulações de esgotos residenciais, é utilizada uma mistura sólida comercial que contém hidróxido de sódio - NaOH e outra espécie química pulverizada. Quando é adicionada água a essa mistura, ocorre uma reação que libera gás hidrogênio e energia na forma de calor, aumentando a eficiência do processo de desentupimento. Considere os potenciais padrão de redução - E da água e de outras espécies em meio básico, expressos no quadro.</p><p><img src="semirreacao.png"></p><p>A outra espécie que está presente na composição da mistura sólida comercial para aumentar sua eficiência: FeOH2 e Al.</p>`,
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1875,7 +1875,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Plantas e algas realizam fotossíntese oxigênica para síntese de matéria orgânica e, para isso, utilizam trifosfato de adenosina (ATP) e nicotinamida adenina dinucleotídeo fosfato reduzido (NADPH). Já algumas bactérias fotossintetizantes não apresentam cloroplasto e clorofila, mas um pigmento denominado bacterioclorofila. Esses procariotos realizam a fotossíntese anoxigênica, um processo de síntese de matéria orgânica utilizando o gás carbônico (CO<sub>2</sub>) e o gás sulfídrico (H<sub>2</sub>S).</p><p>Na fotossíntese oxigênica, o composto desempenha função análoga à do H<sub>2</sub>S é: clorofila.</p>",
+    texto: "<p>Plantas e algas realizam fotossíntese oxigênica para síntese de matéria orgânica e, para isso, utilizam trifosfato de adenosina - ATP e nicotinamida adenina dinucleotídeo fosfato reduzido - NADPH. Já algumas bactérias fotossintetizantes não apresentam cloroplasto e clorofila, mas um pigmento denominado bacterioclorofila. Esses procariotos realizam a fotossíntese anoxigênica, um processo de síntese de matéria orgânica utilizando o gás carbônico  - CO<sub>2</sub> e o gás sulfídrico H<sub>2</sub>S.</p><p>Na fotossíntese oxigênica, o composto desempenha função análoga à do H<sub>2</sub>S é: clorofila.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
