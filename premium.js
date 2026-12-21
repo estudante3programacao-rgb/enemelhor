@@ -1230,7 +1230,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>A trajetória de Liesel Meminger é contada por uma narradora mórbida, surpreendentemente simpática. Ao perceber que a pequena ladra de livros lhe escapa, a Morte afeiçoa-se à menina e rastreia suas pegadas de 1939 a 1943. Traços de uma sobrevivente: a mãe comunista, perseguida pelo nazismo, envia Liesel e o irmão para o subúrbio pobre de uma cidade alemã, onde um casal se dispõe a adotá-los por dinheiro. O garoto morre no trajeto e é enterrado por um coveiro que deixa cair um livro na neve. É o primeiro de uma série que a menina vai surrupiar ao longo dos anos. O único vínculo com a família é esta obra, que ela ainda não sabe ler.</p> <p>A vida ao redor é a pseudorrealidade criada em torno do culto a Hitler na Segunda Guerra. Ela assiste à eufórica celebração do aniversário do Führer pela vizinhança. A Morte, perplexa diante da violência humana, dá um tom leve e divertido à narrativa deste duro confronto entre a infância perdida e a crueldade do mundo adulto, um sucesso absoluto – e raro – de crítica e público. Disponível em: www.odevoradordelivros.com. Acesso em: 24 jun. 2014.</p><p>Os gêneros textuais podem ser caracterizados, dentre outros fatores, por seus objetivos. Esse fragmento é um(a): resenha, pois apresenta uma produção intelectual de forma crítica.</p>",
+    texto:"<p>A trajetória de Liesel Meminger é contada por uma narradora mórbida, surpreendentemente simpática. Ao perceber que a pequena ladra de livros lhe escapa, a Morte afeiçoa-se à menina e rastreia suas pegadas de 1939 a 1943. Traços de uma sobrevivente: a mãe comunista, perseguida pelo nazismo, envia Liesel e o irmão para o subúrbio pobre de uma cidade alemã, onde um casal se dispõe a adotá-los por dinheiro. O garoto morre no trajeto e é enterrado por um coveiro que deixa cair um livro na neve. É o primeiro de uma série que a menina vai surrupiar ao longo dos anos. O único vínculo com a família é esta obra, que ela ainda não sabe ler.</p> <p>A vida ao redor é a pseudorrealidade criada em torno do culto a Hitler na Segunda Guerra. Ela assiste à eufórica celebração do aniversário do Führer pela vizinhança. A Morte, perplexa diante da violência humana, dá um tom leve e divertido à narrativa deste duro confronto entre a infância perdida e a crueldade do mundo adulto, um sucesso absoluto – e raro – de crítica e público. Disponível em: www.odevoradordelivros.com. Acesso em: 24 jun. 2014.</p><p>Os gêneros textuais podem ser caracterizados, dentre outros fatores, por seus objetivos. Esse fragmento é uma: resenha, pois apresenta uma produção intelectual de forma crítica.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1240,7 +1240,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto:"<p>A existência em Jerusalém de um hospital voltado para o alojamento e o cuidado dos peregrinos, assim como daqueles entre eles que estavam cansados ou doentes, fortaleceu o elo entre a obra de assistência e de caridade e a Terra Santa. Ao fazer, em 1113, do Hospital de Jerusalém um estabelecimento central da ordem, Pascoal II estimulava a filiação dos hospitalários do Ocidente a ele, sobretudo daqueles que estavam ligados à peregrinação na Terra Santa ou em outro lugar. A militarização do Hospital de Jerusalém não diminuiu a vocação caritativa primitiva, mas a fortaleceu.<p>(DEMURGER, A. Os Cavaleiros de Cristo. Rio de Janeiro: Jorge Zahar, 2002. Adaptado)</p> <p>O acontecimento descrito vincula-se ao fenômeno ocidental do(a): surgimento do monasticismo guerreiro, ocasionado pelas cruzadas.</p>",
+    texto:"<p>A existência em Jerusalém de um hospital voltado para o alojamento e o cuidado dos peregrinos, assim como daqueles entre eles que estavam cansados ou doentes, fortaleceu o elo entre a obra de assistência e de caridade e a Terra Santa. Ao fazer, em 1113, do Hospital de Jerusalém um estabelecimento central da ordem, Pascoal II estimulava a filiação dos hospitalários do Ocidente a ele, sobretudo daqueles que estavam ligados à peregrinação na Terra Santa ou em outro lugar. A militarização do Hospital de Jerusalém não diminuiu a vocação caritativa primitiva, mas a fortaleceu.<p>(DEMURGER, A. Os Cavaleiros de Cristo. Rio de Janeiro: Jorge Zahar, 2002. Adaptado)</p> <p>O acontecimento descrito vincula-se ao fenômeno ocidental do: surgimento do monasticismo guerreiro, ocasionado pelas cruzadas.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1415,7 +1415,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Atualmente os jovens estão imersos numa sociedade permeada pela tecnologia. Nesse contexto, os jogos digitais são artefatos muito empregados. Videogames ativos ou exergames foram introduzidos como forma de permitir que o corpo controlasse tais jogos. Como resultado, passaram a ser vistos como uma ferramenta auxiliar na adoção de um estilo de vida menos sedentário, com efeitos positivos sobre a saúde. Tem-se defendido que os exergames podem contribuir para a prática regular de atividade física moderada, bem como promover a interação entre jogadores, reduzindo o sentimento de isolamento social. Por outro lado, argumenta-se que os exergames não podem substituir a experiência real das práticas corporais, pois não motivam a longo prazo a prática permanente de atividades físicas.</p><p>(FINCO, M. D.; REATEGUI, E. B.; ZARO, M. A. Laboratório de exergames: um espaço complementar para as aulas de educação física. Movimento, n. 3, 2015. Adaptado)</p> <p>Pela sua interatividade, os exergames apresentam-se como possibilidade para estimular o(a): exercitação física, promovendo a saúde.</p>",
+    texto: "<p>Atualmente os jovens estão imersos numa sociedade permeada pela tecnologia. Nesse contexto, os jogos digitais são artefatos muito empregados. Videogames ativos ou exergames foram introduzidos como forma de permitir que o corpo controlasse tais jogos. Como resultado, passaram a ser vistos como uma ferramenta auxiliar na adoção de um estilo de vida menos sedentário, com efeitos positivos sobre a saúde. Tem-se defendido que os exergames podem contribuir para a prática regular de atividade física moderada, bem como promover a interação entre jogadores, reduzindo o sentimento de isolamento social. Por outro lado, argumenta-se que os exergames não podem substituir a experiência real das práticas corporais, pois não motivam a longo prazo a prática permanente de atividades físicas.</p><p>(FINCO, M. D.; REATEGUI, E. B.; ZARO, M. A. Laboratório de exergames: um espaço complementar para as aulas de educação física. Movimento, n. 3, 2015. Adaptado)</p> <p>Pela sua interatividade, os exergames apresentam-se como possibilidade para estimular a: exercitação física, promovendo a saúde.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1565,7 +1565,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A configuração do espaço urbano da região do Entorno do Distrito Federal assemelha-se às demais aglomerações urbanas e regiões metropolitanas do país, onde é facilmente identificável a constituição de um centro dinâmico e desenvolvido, onde se concentram as oportunidades de trabalho e os principais serviços, e a constituição de uma região periférica concentradora de população de baixa renda, com acesso restrito às principais atividades com capacidade de acumulação e produtividade, e aos serviços sociais e infraestrutura básica.</p><p>(CAIADO, M. C. A migração intrametropolitana e o processo de estruturação do espaço urbano da Região Integrada de Desenvolvimento do Distrito Federal e Entorno. In: HOGAN, D. J. <i>et al.</i> (Org.). Migração e ambiente nas aglomerações urbanas. Campinas: Nepo/Unicamp, 2002)</p><p>A organização interna do aglomerado urbano descrito é resultado da ocorrência do processo de: segregação socioespacial.</p>",
+    texto: "<p>A configuração do espaço urbano da região do Entorno do Distrito Federal assemelha-se às demais aglomerações urbanas e regiões metropolitanas do país, onde é facilmente identificável a constituição de um centro dinâmico e desenvolvido, onde se concentram as oportunidades de trabalho e os principais serviços, e a constituição de uma região periférica concentradora de população de baixa renda, com acesso restrito às principais atividades com capacidade de acumulação e produtividade, e aos serviços sociais e infraestrutura básica.</p><p>(CAIADO, M. C. A migração intrametropolitana e o processo de estruturação do espaço urbano da Região Integrada de Desenvolvimento do Distrito Federal e Entorno. In: HOGAN, D. J. <i>et al.</i> Org. Migração e ambiente nas aglomerações urbanas. Campinas: Nepo/Unicamp, 2002)</p><p>A organização interna do aglomerado urbano descrito é resultado da ocorrência do processo de: segregação socioespacial.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1605,7 +1605,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O acesso às Práticas Corporais/Atividades Físicas (PC/AF) é desigual no Brasil, à semelhança de outros indicadores sociais e de saúde. Em geral, PC/AF prazerosas, diversificadas, mais afeitas ao período de lazer estão concentradas nas populações mais abastadas. As atividades físicas de deslocamento, trajetos a pé ou de bicicleta para estudar ou trabalhar, por exemplo, são mais frequentes na classe social menos favorecida. Aqui, há uma relação inversa e perversa entre variáveis socioeconômicas de acesso às PC/AF. As maiores prevalências de inatividade física foram em mulheres, pessoas com 60 anos ou mais, negros, pessoas com autoavaliação de saúde ruim ou muito ruim, com renda familiar de até quatro salários mínimos por pessoa, pessoas que desconhecem programas públicos dePC/AFe residentes em áreas sem locais públicos para a prática.</p><p>(KNUTH, A. G.; ANTUNES, P. C. Saúde e Sociedade, n. 2, 2021. Adaptado)</p><p>O fator central que impacta a realização de práticas corporais/atividades físicas no tempo de lazer no Brasil é a: desigualdade entre classes sociais.</p>",
+    texto: "<p>O acesso às Práticas Corporais/Atividades Físicas - PC/AF - é desigual no Brasil, à semelhança de outros indicadores sociais e de saúde. Em geral, PC/AF prazerosas, diversificadas, mais afeitas ao período de lazer estão concentradas nas populações mais abastadas. As atividades físicas de deslocamento, trajetos a pé ou de bicicleta para estudar ou trabalhar, por exemplo, são mais frequentes na classe social menos favorecida. Aqui, há uma relação inversa e perversa entre variáveis socioeconômicas de acesso às PC/AF. As maiores prevalências de inatividade física foram em mulheres, pessoas com 60 anos ou mais, negros, pessoas com autoavaliação de saúde ruim ou muito ruim, com renda familiar de até quatro salários mínimos por pessoa, pessoas que desconhecem programas públicos dePC/AFe residentes em áreas sem locais públicos para a prática.</p><p>(KNUTH, A. G.; ANTUNES, P. C. Saúde e Sociedade, n. 2, 2021. Adaptado)</p><p>O fator central que impacta a realização de práticas corporais/atividades físicas no tempo de lazer no Brasil é a: desigualdade entre classes sociais.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1660,7 +1660,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Um grupo de alunos realizou um experimento para observar algumas propriedades dos ácidos, adicionando um pedaço de mármore (CaCO<sub>3</sub>) a uma solução aquosa de ácido clorídrico (HCl), observando a liberação de um gás e o aumento da temperatura.</p><p><img src="gasdioxido.png"></p><p>O gás obtido no experimento é o: CO<sub>2</sub>.</p>`,
+    texto: `<p>Um grupo de alunos realizou um experimento para observar algumas propriedades dos ácidos, adicionando um pedaço de mármore (CaCO<sub>3</sub>) a uma solução aquosa de ácido clorídrico - HCl, observando a liberação de um gás e o aumento da temperatura.</p><p><img src="gasdioxido.png"></p><p>O gás obtido no experimento é o: CO<sub>2</sub>.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1730,7 +1730,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A quantidade de CO<sub>2</sub> na atmosfera da Terra aumentou em 50%, e a temperatura está agora cerca de 1,2 °C mais quente em comparação ao século XIX. O ritmo de aumento da temperatura precisa diminuir se quisermos evitar as piores consequências das mudanças climáticas. Cientistas afirmam que o aquecimento global precisa ser mantido em 1,5 °C até o ano 2100. No entanto, a menos que outras ações sejam tomadas, o planeta ainda pode aquecer mais de 2 °C até o final deste século. Na prática, os países precisam enfrentar as mudanças climáticas com ações mitigadoras, que reduzam tanto as emissões quanto os níveis de CO<sub>2</sub> na atmosfera.</p><p>(Um guia rápido para entender as mudanças climáticas. Disponível em: www.bbc.com. Acesso em: 6 dez. 2021. Adaptado).</p><p>A ação mitigadora auxilia na remoção desse gás presente na atmosfera, reduzindo seus níveis consiste em: plantar mais árvores.</p>",
+    texto: "<p>A quantidade de CO<sub>2</sub> na atmosfera da Terra aumentou em 50%, e a temperatura está agora cerca de 1,2 °C mais quente em comparação ao século XIX. O ritmo de aumento da temperatura precisa diminuir se quisermos evitar as piores consequências das mudanças climáticas. Cientistas afirmam que o aquecimento global precisa ser mantido em 1,5 °C até o ano 2100. No entanto, a menos que outras ações sejam tomadas, o planeta ainda pode aquecer mais de 2 °C até o final deste século. Na prática, os países precisam enfrentar as mudanças climáticas com ações mitigadoras, que reduzam tanto as emissões quanto os níveis de CO<sub>2</sub> na atmosfera.</p><p>(Um guia rápido para entender as mudanças climáticas. Disponível em: www.bbc.com. Acesso em: 6 dez. 2021. Adaptado)</p><p>A ação mitigadora auxilia na remoção desse gás presente na atmosfera, reduzindo seus níveis consiste em: plantar mais árvores.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1750,7 +1750,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A colisão entre uma placa continental e uma oceânica provocará a subducção desta última sob a placa continental, que, a exemplo dos arcos e ilhas, produzirá um arco magmático na borda do continente, composto por rochas vulcânicas acompanhado de deformações e metamorfismo tanto de rochas preexistentes como de parte das rochas formadas no processo.</p><p>(TEIXEIRA, W. <i>et al.</i> (Org.). Decifrando a Terra. São Paulo: Oficina de Textos, 2000.</p><p>Afeição fisiográfica é gerada pelo processo tectônico apresentado é: dobramentos modernos.</p>", 
+    texto: "<p>A colisão entre uma placa continental e uma oceânica provocará a subducção desta última sob a placa continental, que, a exemplo dos arcos e ilhas, produzirá um arco magmático na borda do continente, composto por rochas vulcânicas acompanhado de deformações e metamorfismo tanto de rochas preexistentes como de parte das rochas formadas no processo.</p><p>(TEIXEIRA, W. <i>et al.</i> Org. Decifrando a Terra. São Paulo: Oficina de Textos, 2000)</p><p>Afeição fisiográfica é gerada pelo processo tectônico apresentado é: dobramentos modernos.</p>", 
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1760,7 +1760,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },  
   {
-    texto: "<p>Um dos resquícios franceses na dança são os comandos proferidos pelo marcador da quadrilha. Seu papel é anunciar os próximos passos da coreografia. O abrasileiramento de termos franceses deu origem, por exemplo, ao saruê (<i>soirée</i> — reunião social noturna, ordem para todos se juntarem no centro do salão), anarriê (<i>en arrière</i> — para trás) e anavã (<i>en avant</i> — para frente).</p><p>(Disponível em: www.ebc.com.br. Acesso em: 6 jul. 2015.)</p><p>A característica apresentada dessa manifestação popular resulta do seguinte processo socio-histórico: apropriação de práticas estrangeiras.</p>",
+    texto: "<p>Um dos resquícios franceses na dança são os comandos proferidos pelo marcador da quadrilha. Seu papel é anunciar os próximos passos da coreografia. O abrasileiramento de termos franceses deu origem, por exemplo, ao saruê (<i>soirée</i> — reunião social noturna, ordem para todos se juntarem no centro do salão), anarriê (<i>en arrière</i> — para trás) e anavã (<i>en avant</i> — para frente).</p><p>(Disponível em: www.ebc.com.br. Acesso em: 6 jul. 2015)</p><p>A característica apresentada dessa manifestação popular resulta do seguinte processo socio-histórico: apropriação de práticas estrangeiras.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1800,7 +1800,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Pesquisadores criaram um tipo de plaqueta artificial, feita com um polímero gelatinoso coberto de anticorpos, que promete agilizar o processo de coagulação quando injetada no corpo. Se houver sangramento, esses anticorpos fazem com que a plaqueta mude sua forma e se transforme em uma espécie de rede que gruda nas lesões dos vasos sanguíneos e da pele</p><p>(MOUTINHO, S. Coagulação acelerada. Disponível em: http://cienciahoje.uol.com.br. Acesso em: 19 fev. 2013. Adaptado).</p><p>A doença cujos pacientes teriam melhora de seu estado de saúde com o uso desse material é: Doença de Chagas.</p>",
+    texto: "<p>Pesquisadores criaram um tipo de plaqueta artificial, feita com um polímero gelatinoso coberto de anticorpos, que promete agilizar o processo de coagulação quando injetada no corpo. Se houver sangramento, esses anticorpos fazem com que a plaqueta mude sua forma e se transforme em uma espécie de rede que gruda nas lesões dos vasos sanguíneos e da pele</p><p>(MOUTINHO, S. Coagulação acelerada. Disponível em: http://cienciahoje.uol.com.br. Acesso em: 19 fev. 2013. Adaptado)</p><p>A doença cujos pacientes teriam melhora de seu estado de saúde com o uso desse material é: Doença de Chagas.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1815,12 +1815,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O fenômeno da piracema (subida do rio) é um importante mecanismo que influencia a reprodução de algumas espécies de peixes, pois induz o processo que estimula a queima de gordura e ativa mecanismos hormonais complexos, preparando-os para a reprodução. Intervenções antrópicas nos ambientes aquáticos, como a construção de barragens, interferem na reprodução desses animais.</p><p>(MALTA, P. Impacto ambiental das barragens hidrelétricas. Disponível em: http://futurambiental.com. Acesso em: 10 maio 2013. Adaptado)</p><p>Essa intervenção antrópica prejudica a piracema porque reduz o: percurso da migração.</p>",
+    texto: "<p>O fenômeno da piracema - subida do rio - é um importante mecanismo que influencia a reprodução de algumas espécies de peixes, pois induz o processo que estimula a queima de gordura e ativa mecanismos hormonais complexos, preparando-os para a reprodução. Intervenções antrópicas nos ambientes aquáticos, como a construção de barragens, interferem na reprodução desses animais.</p><p>(MALTA, P. Impacto ambiental das barragens hidrelétricas. Disponível em: http://futurambiental.com. Acesso em: 10 maio 2013. Adaptado)</p><p>Essa intervenção antrópica prejudica a piracema porque reduz o: percurso da migração.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Os botos-cinza (<i>Sotalia guianensis</i>), mamíferos da família dos golfinhos, são excelentes indicadores da poluição das áreas em que vivem, pois passam toda a sua vida — cerca de 30 anos — na mesma região. Além disso, a espécie acumula mais contaminantes em seu organismo, como o mercúrio, do que outros animais da sua cadeia alimentar.</p><p>MARCOLINO, B. Sentinelas do mar. Disponível em: http://cienciahoje.uol.com.br. Acesso em: 1 ago. 2012. Adaptado).</p><p>Os botos-cinza acumulam maior concentração dessas substâncias porque eles estão no topo da cadeia alimentar.",
+    texto: "<p>Os botos-cinza (<i>Sotalia guianensis</i>), mamíferos da família dos golfinhos, são excelentes indicadores da poluição das áreas em que vivem, pois passam toda a sua vida — cerca de 30 anos — na mesma região. Além disso, a espécie acumula mais contaminantes em seu organismo, como o mercúrio, do que outros animais da sua cadeia alimentar.</p><p>MARCOLINO, B. Sentinelas do mar. Disponível em: http://cienciahoje.uol.com.br. Acesso em: 1 ago. 2012. Adaptado)</p><p>Os botos-cinza acumulam maior concentração dessas substâncias porque eles estão no topo da cadeia alimentar.",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1830,7 +1830,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A Mata Atlântica caracteriza-se por uma grande diversidade de epífitas, como as bromélias. Essas plantas estão adaptadas a esse ecossistema e conseguem captar luz, água e nutrientes mesmo vivendo sobre as árvores.</p><p>(Disponível em: www.ib.usp.br. Acesso em: 23 fev. 2013. Adaptado).</p><p>Essas espécies captam água da: seiva bruta das plantas hospedeiras.</p>",
+    texto: "<p>A Mata Atlântica caracteriza-se por uma grande diversidade de epífitas, como as bromélias. Essas plantas estão adaptadas a esse ecossistema e conseguem captar luz, água e nutrientes mesmo vivendo sobre as árvores.</p><p>(Disponível em: www.ib.usp.br. Acesso em: 23 fev. 2013. Adaptado)</p><p>Essas espécies captam água da: seiva bruta das plantas hospedeiras.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -1855,7 +1855,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Policarpo Quaresma, cidadão brasileiro, funcionário público, certo de que a língua portuguesa é emprestada  ao Brasil; certo também de que, por esse fato, o falar e o escrever em geral, sobretudo no campo das letras, se veem na humilhante contingência de sofrer continuamente censuras ásperas dos proprietários da  língua; sabendo, além, que, dentro do nosso país, os autores e os escritores, com especialidade os gramáticos, não se entendem no tocante à correção gramatical, vendo-se, diariamente, surgir azedas polêmicas entre os mais profundos estudiosos do nosso idioma — usando do direito que lhe confere a Constituição, vem pedir que o Congresso Nacional decrete o tupi-guarani como língua  oficial e nacional do povo brasileiro.</p><p>(BARRETO, L. Triste fim de Policarpo Quaresma. Disponível em: www.dominiopublico.gov.br. Acesso em: 26 jun. 2012.)</p><p>Nessa petição da pitoresca personagem do romance de  Lima Barreto, o uso da norma-padrão justifica-se pela: situação social de enunciação representada.</p>",
+    texto: "<p>Policarpo Quaresma, cidadão brasileiro, funcionário público, certo de que a língua portuguesa é emprestada  ao Brasil; certo também de que, por esse fato, o falar e o escrever em geral, sobretudo no campo das letras, se veem na humilhante contingência de sofrer continuamente censuras ásperas dos proprietários da  língua; sabendo, além, que, dentro do nosso país, os autores e os escritores, com especialidade os gramáticos, não se entendem no tocante à correção gramatical, vendo-se, diariamente, surgir azedas polêmicas entre os mais profundos estudiosos do nosso idioma — usando do direito que lhe confere a Constituição, vem pedir que o Congresso Nacional decrete o tupi-guarani como língua  oficial e nacional do povo brasileiro.</p><p>(BARRETO, L. Triste fim de Policarpo Quaresma. Disponível em: www.dominiopublico.gov.br. Acesso em: 26 jun. 2012)</p><p>Nessa petição da pitoresca personagem do romance de  Lima Barreto, o uso da norma-padrão justifica-se pela: situação social de enunciação representada.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1880,7 +1880,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Pesquisadores dos Estados Unidos desenvolveram uma nova técnica, que utiliza raios de luz infravermelha (invisíveis a olho nu) para destruir tumores. Primeiramente, o paciente recebe uma injeção com versões modificadas de anticorpos que têm a capacidade de “grudar” apenas nas células cancerosas. Sozinhos, eles não fazem nada contra o tumor. Entretanto, esses anticorpos estão ligados a uma molécula, denominada IR700, que funcionará como uma “microbomba”, que irá destruir o câncer. Em seguida, o paciente recebe raios infravermelhos. Esses raios penetramno corpo e chegam até a molécula IR700, que é ativada e libera uma substância que ataca a célula cancerosa.</p><p>(Disponível em: http://super.abril.com.br. Acesso em: 13 dez. 2012. Adaptado).</p><p>Com base nas etapas de desenvolvimento, o nome apropriado para a técnica descrita é: fotoimunoterapia.</p> ",
+    texto: "<p>Pesquisadores dos Estados Unidos desenvolveram uma nova técnica, que utiliza raios de luz infravermelha (invisíveis a olho nu) para destruir tumores. Primeiramente, o paciente recebe uma injeção com versões modificadas de anticorpos que têm a capacidade de “grudar” apenas nas células cancerosas. Sozinhos, eles não fazem nada contra o tumor. Entretanto, esses anticorpos estão ligados a uma molécula, denominada IR700, que funcionará como uma “microbomba”, que irá destruir o câncer. Em seguida, o paciente recebe raios infravermelhos. Esses raios penetramno corpo e chegam até a molécula IR700, que é ativada e libera uma substância que ataca a célula cancerosa.</p><p>(Disponível em: http://super.abril.com.br. Acesso em: 13 dez. 2012. Adaptado)</p><p>Com base nas etapas de desenvolvimento, o nome apropriado para a técnica descrita é: fotoimunoterapia.</p> ",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1915,7 +1915,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O Brasil vive uma crise hídrica que também tem trazido consequências na área de energia. Um estudante do ensino médio resolveu dar sua contribuição de economia, usando para isso conceitos que ele aprendeu  nas aulas de física. Ele convence sua mãe a tomar banho com a chave do chuveiro na posição verão e diminuir o tempo de banho para 5 minutos, em vez de 15 minutos. Sua alegação baseou-se no seguinte argumento: se a chave do chuveiro estiver na posição inverno (potência de 6 000 W), o gasto será muito maior do que com a chave na posição verão (potência de 3 600 W).</p><p>A economia por banho, em kWh, apresentada pelo estudante para sua mãe foi de: 1,2 kWh.</p>",
+    texto: "<p>O Brasil vive uma crise hídrica que também tem trazido consequências na área de energia. Um estudante do ensino médio resolveu dar sua contribuição de economia, usando para isso conceitos que ele aprendeu  nas aulas de física. Ele convence sua mãe a tomar banho com a chave do chuveiro na posição verão e diminuir o tempo de banho para 5 minutos, em vez de 15 minutos. Sua alegação baseou-se no seguinte argumento: se a chave do chuveiro estiver na posição inverno (potência de 6 000 W), o gasto será muito maior do que com a chave na posição verão - potência de 3 600 W.</p><p>A economia por banho, em kWh, apresentada pelo estudante para sua mãe foi de: 1,2 kWh.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1980,7 +1980,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Os incas desenvolveram uma maneira de registrar quantidades e representar números utilizando um sistema de numeração decimal posicional: um conjunto de cordas com nós denominado <i>quipus.</i> O <i>quipus</i> era feito de uma corda matriz, ou principal (mais grossa que as demais), na qual eram penduradas outras cordas, mais finas, de diferentes tamanhos e cores (cordas pendentes). De acordo com a sua posição, os nós significavam unidades, dezenas, centenas e milhares. Na Figura 1, o <i>quipus</i> representa o número decimal 2453. Para representar o “zero” em qualquer posição, não se coloca nenhum nó.<p><img src="incas.png"></p></p>(Disponível em: www.culturaperuana.com.br. Acesso em: 13 dez. 2012.)</p><p>O número da representação do <i>quipus</i> da Figura 2, em base decimal, é: 3064.</p>`,
+    texto: `<p>Os incas desenvolveram uma maneira de registrar quantidades e representar números utilizando um sistema de numeração decimal posicional: um conjunto de cordas com nós denominado <i>quipus.</i> O <i>quipus</i> era feito de uma corda matriz, ou principal (mais grossa que as demais), na qual eram penduradas outras cordas, mais finas, de diferentes tamanhos e cores (cordas pendentes). De acordo com a sua posição, os nós significavam unidades, dezenas, centenas e milhares. Na Figura 1, o <i>quipus</i> representa o número decimal 2453. Para representar o “zero” em qualquer posição, não se coloca nenhum nó.<p><img src="incas.png"></p></p>(Disponível em: www.culturaperuana.com.br. Acesso em: 13 dez. 2012)</p><p>O número da representação do <i>quipus</i> da Figura 2, em base decimal, é: 3064.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2035,7 +2035,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Uma população (momento A) sofre isolamento em duas subpopulações (momento B) por um fator de isolamento (I). Passado um tempo, essas subpopulações apresentam características fenotípicas e genotípicas que as distinguem (momento C), representadas na figura pelas tonalidades de cor. O posterior desaparecimento do fator de isolamento I pode levar, no momento D, às situações D1 e D2.</p><p><img src="isolamento.png"></p><p>A representação indica que, no momento D, na situação: D1 ocorrem duas populações separadas por isolamento reprodutivo.</p>`,
+    texto: `<p>Uma população  - momento A - sofre isolamento em duas subpopulações  - momento B - por um fator de isolamento - I. Passado um tempo, essas subpopulações apresentam características fenotípicas e genotípicas que as distinguem (momento C), representadas na figura pelas tonalidades de cor. O posterior desaparecimento do fator de isolamento I pode levar, no momento D, às situações D1 e D2.</p><p><img src="isolamento.png"></p><p>A representação indica que, no momento D, na situação: D1 ocorrem duas populações separadas por isolamento reprodutivo.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2050,7 +2050,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>As cangas são ambientes resultantes da atuação, ao longo de milhões de anos, de chuvas, enxurradas, calor e ventos em rochas ricas em ferro. São compostas por até 90% de óxidos de ferro e contêm solos muito ácidos, rasos, com reduzidos índices de fertilidade e temperaturas que atingem quase 70 °C na superfície. Ao contrário do que se imagina, esse tipo de ambiente abriga comunidades de plantas e animais com elevado número de espécies e distribuição restrita.</p><p>(CARMO, F. F. <i>et al.</i> Ilhas de ferro estratégicas para a conservação. Disponível em: http://cienciahoje.org.br. Acesso em: 2 dez. 2018. Adaptado).</p><p>A seleção adaptativa nesses ambientes favorece a ocorrência de espécies: endêmicas.</p>",
+    texto: "<p>As cangas são ambientes resultantes da atuação, ao longo de milhões de anos, de chuvas, enxurradas, calor e ventos em rochas ricas em ferro. São compostas por até 90% de óxidos de ferro e contêm solos muito ácidos, rasos, com reduzidos índices de fertilidade e temperaturas que atingem quase 70 °C na superfície. Ao contrário do que se imagina, esse tipo de ambiente abriga comunidades de plantas e animais com elevado número de espécies e distribuição restrita.</p><p>(CARMO, F. F. <i>et al.</i> Ilhas de ferro estratégicas para a conservação. Disponível em: http://cienciahoje.org.br. Acesso em: 2 dez. 2018. Adaptado)</p><p>A seleção adaptativa nesses ambientes favorece a ocorrência de espécies: endêmicas.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2070,7 +2070,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Os direitos do homem constituem uma classe variável, como a história destes últimos séculos demonstra suficientemente. O elenco dos direitos do homem se modificou, e continua a se modificar, com a mudança das condições históricas, ou seja, dos carecimentos e dos interesses, das classes no poder, dos meios disponíveis para a realização dos mesmos, das transformações técnicas. Direitos que foram declarados absolutos no final do século XVIII foram submetidos a radicais limitações nas declarações contemporâneas; direitos que as declarações do século XVIII nem sequer mencionavam, como os direitos sociais, são agora proclamados com grande ostentação nas recentes declarações.</p><p>(BOBBIO, N. A era dos direitos. Rio de Janeiro: Elsevier, 2004.)</p><p>Os argumentos apresentados no texto sustentam que os direitos humanos são variáveis porque os considera como: convenções coletivas.</p>",
+    texto: "<p>Os direitos do homem constituem uma classe variável, como a história destes últimos séculos demonstra suficientemente. O elenco dos direitos do homem se modificou, e continua a se modificar, com a mudança das condições históricas, ou seja, dos carecimentos e dos interesses, das classes no poder, dos meios disponíveis para a realização dos mesmos, das transformações técnicas. Direitos que foram declarados absolutos no final do século XVIII foram submetidos a radicais limitações nas declarações contemporâneas; direitos que as declarações do século XVIII nem sequer mencionavam, como os direitos sociais, são agora proclamados com grande ostentação nas recentes declarações.</p><p>(BOBBIO, N. A era dos direitos. Rio de Janeiro: Elsevier, 2004)</p><p>Os argumentos apresentados no texto sustentam que os direitos humanos são variáveis porque os considera como: convenções coletivas.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2080,12 +2080,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Entre esses preconceitos estava o canibalismo. A prática não era, porém, uma mentira, uma invenção europeia, mas um ritual controlado por regras. Entre os tupis, por exemplo, os guerreiros se sentiam honrados quando morriam em um banquete canibal. Para os europeus, no entanto, comer carne humana era abominável, pois nem mesmo os leões ingeriam seus semelhantes. Portanto, para os conquistadores, o canibalismo era sinônimo de barbarismo e da incapacidade de se autogovernar.</p><p>(RAMINELLI, R. Canibalismo para alemão ver. In: FIGUEIREDO, L. (Org.). História do Brasil para ocupados. Rio de Janeiro: Casa da Palavra, 2013. Adaptado).</p><p>No texto, europeus e ameríndios atribuíram à prática relatada, respectivamente, o significado de: selvageria — empoderamento.</p>",
+    texto: "<p>Entre esses preconceitos estava o canibalismo. A prática não era, porém, uma mentira, uma invenção europeia, mas um ritual controlado por regras. Entre os tupis, por exemplo, os guerreiros se sentiam honrados quando morriam em um banquete canibal. Para os europeus, no entanto, comer carne humana era abominável, pois nem mesmo os leões ingeriam seus semelhantes. Portanto, para os conquistadores, o canibalismo era sinônimo de barbarismo e da incapacidade de se autogovernar.</p><p>(RAMINELLI, R. Canibalismo para alemão ver. In: FIGUEIREDO, L. (Org.). História do Brasil para ocupados. Rio de Janeiro: Casa da Palavra, 2013. Adaptado)</p><p>No texto, europeus e ameríndios atribuíram à prática relatada, respectivamente, o significado de: selvageria — empoderamento.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A difusão pelos cônegos do ideal apostólico, bem como a influência dos eremitas e dos pregadores errantes que na sua esteira propagavam temas evangélicos, contribuíram para fazer nascer, entre os fiéis, o desejo de se erguerem ao nível espiritual do clero e de obterem a sua salvação, sem que para isso tivessem de renunciar ao seu estado. Pela primeira vez, a Igreja entreabria as portas da graça em benefício da totalidade dos fiéis, colocando, como única condição, a sua partida para o Oriente, a fim de aí lutarem contra os inimigos de Cristo.</p><p>(VAUCHEZ, A. A espiritualidade da Idade Média Ocidental, séc. VIII-XIII. Lisboa: Estampa, 1995.)</p><p>Conforme o texto, no imaginário dos fiéis cristãos do período medieval, a salvação era alcançada por meio das: ações voluntárias.</p>",
+    texto: "<p>A difusão pelos cônegos do ideal apostólico, bem como a influência dos eremitas e dos pregadores errantes que na sua esteira propagavam temas evangélicos, contribuíram para fazer nascer, entre os fiéis, o desejo de se erguerem ao nível espiritual do clero e de obterem a sua salvação, sem que para isso tivessem de renunciar ao seu estado. Pela primeira vez, a Igreja entreabria as portas da graça em benefício da totalidade dos fiéis, colocando, como única condição, a sua partida para o Oriente, a fim de aí lutarem contra os inimigos de Cristo.</p><p>(VAUCHEZ, A. A espiritualidade da Idade Média Ocidental, séc. VIII-XIII. Lisboa: Estampa, 1995)</p><p>Conforme o texto, no imaginário dos fiéis cristãos do período medieval, a salvação era alcançada por meio das: ações voluntárias.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2095,7 +2095,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p><b>O que eu queria ter sido</b></p><p>Um nome para o que sou, importa muito pouco. Importa o que eu gostaria de ser. O que eu gostaria de ser era uma lutadora. Quero dizer, uma pessoa que luta pelo bem dos outros. Isso desde pequena eu quis. Por que foi o destino me levando a escrever o que já escrevi, em vez de também desenvolver em mim a qualidade de lutadora que eu tinha? Em pequena, minha família por brincadeira chamava-me de “a protetora dos animais”. Porque bastava acusarem uma pessoa para eu imediatamente defendê-la. E eu sentia o drama social com tanta intensidade que vivia de coração perplexo diante das grandes injustiças a que são submetidas as chamadas classes menos privilegiadas.</p><p>(LISPECTOR, C. Aprendendo a viver. Rio de Janeiro: Rocco Digital, 2013.)</p><p>A reflexão contida no texto faz referência aos pressupostos de uma doutrina ética representada pelo: estado eudaimônico e pensamento altruístico</p>",
+    texto: "<p><b>O que eu queria ter sido</b></p><p>Um nome para o que sou, importa muito pouco. Importa o que eu gostaria de ser. O que eu gostaria de ser era uma lutadora. Quero dizer, uma pessoa que luta pelo bem dos outros. Isso desde pequena eu quis. Por que foi o destino me levando a escrever o que já escrevi, em vez de também desenvolver em mim a qualidade de lutadora que eu tinha? Em pequena, minha família por brincadeira chamava-me de “a protetora dos animais”. Porque bastava acusarem uma pessoa para eu imediatamente defendê-la. E eu sentia o drama social com tanta intensidade que vivia de coração perplexo diante das grandes injustiças a que são submetidas as chamadas classes menos privilegiadas.</p><p>(LISPECTOR, C. Aprendendo a viver. Rio de Janeiro: Rocco Digital, 2013)</p><p>A reflexão contida no texto faz referência aos pressupostos de uma doutrina ética representada pelo: estado eudaimônico e pensamento altruístico</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2140,7 +2140,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A pegada ecológica gigante que estamos a deixar no planeta está a transformá-lo de tal forma que os especialistas consideram que já entramos numa nova época geológica, o Antropoceno. E muitos defendem que, se não travarmos a crise ambiental, mais rapidamente transformaremos a Terra em Vênus do que iremos a Marte. A expressão “Antropoceno” é atribuída ao químico e prêmio Nobel Paul Crutzen, que a propôs durante uma conferência em 2000, ao mesmo tempo que anunciou o fim do Holoceno — a época geológica em que os seres humanos se encontram há cerca de 12 mil anos, segundo a União Internacional das Ciências Geológicas (UICG), a entidade que define as unidades de tempo geológicas.</p><p>(SILVA, R. D. Antropoceno: e se formos os últimos seres vivos a alterar a Terra? Disponível em: www.publico.pt. Acesso em: 5 dez. 2017. Adaptado).</p><p>A concepção apresentada considera a existência de uma nova época geológica concebida a partir da capacidade de influência humana nos processos: exógenos.</p>",
+    texto: "<p>A pegada ecológica gigante que estamos a deixar no planeta está a transformá-lo de tal forma que os especialistas consideram que já entramos numa nova época geológica, o Antropoceno. E muitos defendem que, se não travarmos a crise ambiental, mais rapidamente transformaremos a Terra em Vênus do que iremos a Marte. A expressão “Antropoceno” é atribuída ao químico e prêmio Nobel Paul Crutzen, que a propôs durante uma conferência em 2000, ao mesmo tempo que anunciou o fim do Holoceno — a época geológica em que os seres humanos se encontram há cerca de 12 mil anos, segundo a União Internacional das Ciências Geológicas (UICG), a entidade que define as unidades de tempo geológicas.</p><p>(SILVA, R. D. Antropoceno: e se formos os últimos seres vivos a alterar a Terra? Disponível em: www.publico.pt. Acesso em: 5 dez. 2017. Adaptado)</p><p>A concepção apresentada considera a existência de uma nova época geológica concebida a partir da capacidade de influência humana nos processos: exógenos.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2160,7 +2160,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Dificilmente passa-se uma noite sem que algum sitiante tenha seu celeiro ou sua pilha de cereais destruídos pelo fogo. Vários trabalhadores não diretamente envolvidos nos ataques pareciam apoiá-los, como se vê neste depoimento ao The Times: “deixa queimar, pena que não foi a casa”; “podemos nos aquecer agora”; “nós só queríamos algumas batatas, há um fogo ótimo para cozinhá-las”.</p><p>(HOBSBAWM, E.; RUDÉ, G. <b>Capitão Swing.</b> Rio de Janeiro: Francisco Alves, 1982. Adaptado).</p><p>A revolta descrita no texto, ocorrida na Inglaterra no século XIX, foi uma reação ao seguinte processo socioespacial: expropriação das terras comunais.</p>",
+    texto: "<p>Dificilmente passa-se uma noite sem que algum sitiante tenha seu celeiro ou sua pilha de cereais destruídos pelo fogo. Vários trabalhadores não diretamente envolvidos nos ataques pareciam apoiá-los, como se vê neste depoimento ao The Times: “deixa queimar, pena que não foi a casa”; “podemos nos aquecer agora”; “nós só queríamos algumas batatas, há um fogo ótimo para cozinhá-las”.</p><p>(HOBSBAWM, E.; RUDÉ, G. <b>Capitão Swing.</b> Rio de Janeiro: Francisco Alves, 1982. Adaptado)</p><p>A revolta descrita no texto, ocorrida na Inglaterra no século XIX, foi uma reação ao seguinte processo socioespacial: expropriação das terras comunais.</p>",   
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2185,7 +2185,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Conforme regulamento da Agência Nacional de Aviação Civil (Anac), o passageiro que embarcar em voo doméstico poderá transportar bagagem de mão, contudo a soma das dimensões da bagagem (altura + comprimento + largura) não pode ser superior a 115 cm.</p><p>A figura mostra a planificação de uma caixa que tem a forma de um paralelepípedo retângulo.</p><p>O maior valor possível para x, em centímetros, para que a caixa permaneça dentro dos padrões permitidos pela Anac é: 49.</p>",
+    texto: "<p>Conforme regulamento da Agência Nacional de Aviação Civil - Anac, o passageiro que embarcar em voo doméstico poderá transportar bagagem de mão, contudo a soma das dimensões da bagagem (altura + comprimento + largura) não pode ser superior a 115 cm.</p><p>A figura mostra a planificação de uma caixa que tem a forma de um paralelepípedo retângulo.</p><p>O maior valor possível para x, em centímetros, para que a caixa permaneça dentro dos padrões permitidos pela Anac é: 49.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2230,7 +2230,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>O aquecimento em fogões por indução utiliza bobinas para produzir um campo magnético variável.Essa bobina se localiza abaixo do vidro cerâmico sobre o qual a panela se apoia. O mecanismo aquece apenas a panela que se encontra na zona de cozimento, o que é uma das principais vantagens em relação ao uso do fogão a gás ou de resistência elétrica.</p><p><img src"inducaopanela.png"></p><p>(PEREIRA, A. B. et al. Fogões de indução: montagem e testes de um circuito disponível. Disponível em: https://publicacoes.fatecsertaozinho.edu.br. Acesso em: 21 maio 2025. Adaptado).</p><p>O uso do campo magnético variável tem a finalidade de: induzir corrente elétrica na parte inferior da panela, aquecendo-a por efeito Joule.</p>`,
+    texto: `<p>O aquecimento em fogões por indução utiliza bobinas para produzir um campo magnético variável.Essa bobina se localiza abaixo do vidro cerâmico sobre o qual a panela se apoia. O mecanismo aquece apenas a panela que se encontra na zona de cozimento, o que é uma das principais vantagens em relação ao uso do fogão a gás ou de resistência elétrica.</p><p><img src"inducaopanela.png"></p><p>(PEREIRA, A. B. et al. Fogões de indução: montagem e testes de um circuito disponível. Disponível em: https://publicacoes.fatecsertaozinho.edu.br. Acesso em: 21 maio 2025. Adaptado)</p><p>O uso do campo magnético variável tem a finalidade de: induzir corrente elétrica na parte inferior da panela, aquecendo-a por efeito Joule.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2305,17 +2305,17 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A mudança do clima nas cidades brasileiras é um desafio de adaptação e equidade. Inundações, alagamentos e ondas de calor são cada vez mais frequentes e intensas. Cidades precisam se adaptar com urgência, a começar pelas áreas e populações mais vulneráveis. Implementar soluções baseadas na natureza de forma sistêmica pode contribuir para a redução de desastres relacionados às mudanças do clima e ainda gerar múltiplos benefícios para a economia, o ambiente e as pessoas.</p><p>EVERS, H. et al. Soluções baseadas na natureza para adaptação em cidades. Disponível em: www.wribrasil.org.br. Acesso em: 19 out. 2023 (adaptado).</p><p>A medida atenua os problemas abordados no texto: incineração de resíduos sólidos.</p>",
+    texto: "<p>A mudança do clima nas cidades brasileiras é um desafio de adaptação e equidade. Inundações, alagamentos e ondas de calor são cada vez mais frequentes e intensas. Cidades precisam se adaptar com urgência, a começar pelas áreas e populações mais vulneráveis. Implementar soluções baseadas na natureza de forma sistêmica pode contribuir para a redução de desastres relacionados às mudanças do clima e ainda gerar múltiplos benefícios para a economia, o ambiente e as pessoas.</p><p>EVERS, H. et al. Soluções baseadas na natureza para adaptação em cidades. Disponível em: www.wribrasil.org.br. Acesso em: 19 out. 2023. Adaptado)</p><p>A medida atenua os problemas abordados no texto: incineração de resíduos sólidos.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O Conselho de Segurança da Organização das Nações Unidas (ONU) é, junto com a Assembleia-Geral, um dos principais órgãos de tomada de decisão dentro da entidade. O Conselho lida com questões de segurança e paz internacionais, além de recomendar a admissão de novos membros à Assembleia-Geral e aprovar mudanças na Carta das Nações Unidas. Cinco dos quinze membros são permanentes e podem vetar resoluções, o que ocorreu 261 vezes até 2020.</p><p>(GOMES, L.; PRETTO, N. O funcionamento do Conselho de Segurança das Nações Unidas. Disponível em: www.nexojornal.com.br. Acesso em: 10 nov. 2021. Adaptado)</p><p>A composição e o funcionamento do organismo internacional apresentados revelam a seguinte característica das relações internacionais entre os países-membros: Assimetria política.</p>",
+    texto: "<p>O Conselho de Segurança da Organização das Nações Unidas - ONU é, junto com a Assembleia-Geral, um dos principais órgãos de tomada de decisão dentro da entidade. O Conselho lida com questões de segurança e paz internacionais, além de recomendar a admissão de novos membros à Assembleia-Geral e aprovar mudanças na Carta das Nações Unidas. Cinco dos quinze membros são permanentes e podem vetar resoluções, o que ocorreu 261 vezes até 2020.</p><p>(GOMES, L.; PRETTO, N. O funcionamento do Conselho de Segurança das Nações Unidas. Disponível em: www.nexojornal.com.br. Acesso em: 10 nov. 2021. Adaptado)</p><p>A composição e o funcionamento do organismo internacional apresentados revelam a seguinte característica das relações internacionais entre os países-membros: Assimetria política.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A democracia responde a esta pergunta: quem deve exercer o poder público? A resposta é: o exercício do poder público corresponde à coletividade dos cidadãos. Contudo, nessa pergunta não se fala sobre qual extensão deva ter o poder público. Trata-se somente de determinar o sujeito a quem o mando compete. A democracia propõe que mandemos todos; quer dizer, que todos intervenham nos fatos sociais.</p><p>(ORTEGA Y GASSET, J. apud MAIA, E. C. Mario Vargas Llosa e o indivíduo para além da tribo. Disponível em: www.estadodaarte.estadao.com.br. Acesso em: 10 out. 2021. Adaptado).</p><p>O que sustenta o exercício do poder, conforme a configuração apresentada no texto escrito na década de 1920 é: soberania popular.</p>",
+    texto: "<p>A democracia responde a esta pergunta: quem deve exercer o poder público? A resposta é: o exercício do poder público corresponde à coletividade dos cidadãos. Contudo, nessa pergunta não se fala sobre qual extensão deva ter o poder público. Trata-se somente de determinar o sujeito a quem o mando compete. A democracia propõe que mandemos todos; quer dizer, que todos intervenham nos fatos sociais.</p><p>(ORTEGA Y GASSET, J. apud MAIA, E. C. Mario Vargas Llosa e o indivíduo para além da tribo. Disponível em: www.estadodaarte.estadao.com.br. Acesso em: 10 out. 2021. Adaptado)</p><p>O que sustenta o exercício do poder, conforme a configuração apresentada no texto escrito na década de 1920 é: soberania popular.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2330,12 +2330,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Texto I. PORTINARI, Candido. Palhacinhos na gangorra. Óleo sobre tela, 54 cm × 85 cm, 1957. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026. Texto II. PORTINARI, Candido. Futebol. Óleo sobre tela, 97 cm × 130 cm, 1935. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026. Palhacinhos na gangorra (1957) e Futebol (1935) são obras de Portinari que têm em comum a representação: de estéticas relacionadas ao contexto artístico-cultural impressionista.",
+    texto: "Texto I. PORTINARI, Candido. Palhacinhos na gangorra. Óleo sobre tela, 54 cm × 85 cm, 1957. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026. Texto II. PORTINARI, Candido. Futebol. Óleo sobre tela, 97 cm × 130 cm, 1935. Disponível em: www.portinari.org.br. Acesso em: 6 mar. 2026. Palhacinhos na gangorra - 1957 e Futebol - 1935 são obras de Portinari que têm em comum a representação: de estéticas relacionadas ao contexto artístico-cultural impressionista.",
     resposta: false,
     dificuldade: "fácil"
   },
   {
-    texto: "A inteligência artificial (IA) é cada vez mais usada na produção de textos. Mas isso também está se tornando um problema, especialmente em ambientes acadêmicos, em que autenticidade e originalidade são fatores essenciais. Assim, também cresce a demanda por detectores de textos gerados por IA, o que exige cuidados por professores, pesquisadores e editores. A função principal dos detectores de textos gerados por IA é analisar vários recursos linguísticos, como estrutura de frases, escolha de palavras e elementos estilísticos. Essas ferramentas geralmente empregam algoritmos de aprendizado de máquina treinados em grandes conjuntos de dados para reconhecer padrões típicos de textos produzidos por IA. A precisão desses detectores, no entanto, pode variar dependendo da complexidade do texto, da língua e da sofisticação da IA que o gerou. (PIMENTEL, André S. Disponível em: https://g1.globo.com. Acesso em: 24 set. 2025. Adaptado). De acordo com essa reportagem, uma tecnologia que identifica textos produzidos por inteligência artificial é caracterizada por reconhecer: padrões de escrita.",
+    texto: "A inteligência artificial - IA é cada vez mais usada na produção de textos. Mas isso também está se tornando um problema, especialmente em ambientes acadêmicos, em que autenticidade e originalidade são fatores essenciais. Assim, também cresce a demanda por detectores de textos gerados por IA, o que exige cuidados por professores, pesquisadores e editores. A função principal dos detectores de textos gerados por IA é analisar vários recursos linguísticos, como estrutura de frases, escolha de palavras e elementos estilísticos. Essas ferramentas geralmente empregam algoritmos de aprendizado de máquina treinados em grandes conjuntos de dados para reconhecer padrões típicos de textos produzidos por IA. A precisão desses detectores, no entanto, pode variar dependendo da complexidade do texto, da língua e da sofisticação da IA que o gerou. (PIMENTEL, André S. Disponível em: https://g1.globo.com. Acesso em: 24 set. 2025. Adaptado). De acordo com essa reportagem, uma tecnologia que identifica textos produzidos por inteligência artificial é caracterizada por reconhecer: padrões de escrita.",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2345,12 +2345,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Como um júri, a seleção natural atua nas possibilidades trazidas à sua presença.” (KARDONG, Kenneth V. Vertebrados: anatomia comparada, função e evolução. São Paulo: Roca, 2010. O trecho “possibilidades trazidas à sua presença”), na citação, refere-se: à variação dos indivíduos.", 
+    texto: `Como um júri, a seleção natural atua nas possibilidades trazidas à sua presença.” (KARDONG, Kenneth V. Vertebrados: anatomia comparada, função e evolução. São Paulo: Roca, 2010. O trecho “possibilidades trazidas à sua presença”, na citação, refere-se: à variação dos indivíduos.`, 
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "Em 2012, durante várias campanhas de combate à dengue, uma das ações de prevenção foi a eliminação de espécimes de plantas epífitas conhecidas como bromélias, por facilitarem o acúmulo de água parada em suas folhas sobrepostas. (Disponível em: www.ensp.fiocruz.br. Acesso em: 28 fev. 2012. Adaptado). A eliminação dessas plantas foi justificada para o combate à dengue porque: os mosquitos adultos das espécies vetoras se abrigam entre as suas folhas sobrepostas",
+    texto: "Em 2012, durante várias campanhas de combate à dengue, uma das ações de prevenção foi a eliminação de espécimes de plantas epífitas conhecidas como bromélias, por facilitarem o acúmulo de água parada em suas folhas sobrepostas. (Disponível em: www.ensp.fiocruz.br. Acesso em: 28 fev. 2012. Adaptado) A eliminação dessas plantas foi justificada para o combate à dengue porque: os mosquitos adultos das espécies vetoras se abrigam entre as suas folhas sobrepostas",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2400,7 +2400,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Moradores de Berlim protestaram contra a demolição de um trecho do muro que dividiu a cidade durante quase três décadas. Tratado como patrimônio cultural e histórico da cidade, o <i>East Side Gallery</i>, repleto de grafites emblemáticos, está na mira de uma construtora que pretende levantar um condomínio de luxo às margens do Rio Spree, que corta a cidade.</p><p>(ALMEIDA, R. Alemães impedem demolição de último trecho original do muro de Berlim. Disponível em: http://operamundi.uol.com.br. Acesso em: 2 fev. 2021. Adaptado).</p><p>A demolição do símbolo histórico mencionado representa uma: adesão à arquitetura neoclássica.</p>",
+    texto: "<p>Moradores de Berlim protestaram contra a demolição de um trecho do muro que dividiu a cidade durante quase três décadas. Tratado como patrimônio cultural e histórico da cidade, o <i>East Side Gallery</i>, repleto de grafites emblemáticos, está na mira de uma construtora que pretende levantar um condomínio de luxo às margens do Rio Spree, que corta a cidade.</p><p>(ALMEIDA, R. Alemães impedem demolição de último trecho original do muro de Berlim. Disponível em: http://operamundi.uol.com.br. Acesso em: 2 fev. 2021. Adaptado)</p><p>A demolição do símbolo histórico mencionado representa uma: adesão à arquitetura neoclássica.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2410,12 +2410,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Em decorrência da naturalização da inferioridade social da mulher e da concepção de justiça do Estado, baseada na igualdade abstratamente concebida, torna-se possível convencer o Estado burguês a conceber e implementar políticas públicas cujo conteúdo se define pela discriminação positiva de mulheres, embora isso aparentemente seja paradoxal.</p><p>(SAFFIOTI, H.; ALMEIDA, S. S. Violência de gênero, poder e impotência. Rio de Janeiro: Revinter, 1995. Adaptado).</p><p> O contexto atual, qual medida atende ao tipo de política pública abordada no texto é: criação de delegacia especializada.</p>",
+    texto: "<p>Em decorrência da naturalização da inferioridade social da mulher e da concepção de justiça do Estado, baseada na igualdade abstratamente concebida, torna-se possível convencer o Estado burguês a conceber e implementar políticas públicas cujo conteúdo se define pela discriminação positiva de mulheres, embora isso aparentemente seja paradoxal.</p><p>(SAFFIOTI, H.; ALMEIDA, S. S. Violência de gênero, poder e impotência. Rio de Janeiro: Revinter, 1995. Adaptado)</p><p> O contexto atual, qual medida atende ao tipo de política pública abordada no texto é: criação de delegacia especializada.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
    {
-    texto: "<p>Com o objetivo de auxiliar a prevenção e o combate a incêndios no Cerrado, o Centro de Sensoriamento Remoto da Universidade Federal de Minas Gerais (UFMG) desenvolveu um modelo computacional capaz de prever o comportamento do fogo. Essa tecnologia integra o projeto Monitoramento do Cerrado, do qual também participa o Instituto Nacional de Pesquisas Espaciais (Inpe). O instituto produz e processa dados de satélite sobre focos de calor para determinar a localização de incêndios no bioma. Esses focos são o ponto de ignição para o modelo desenvolvido na UFMG: com base em outros dados, como relevo, ventos, umidade e biomassa seca, a ferramenta estima as áreas com maior risco de incêndio e prevê a intensidade e a direção de propagação do fogo no Cerrado brasileiro</p><p>(LAGES, L. Tecnologia antiqueimada. Revista Minas Faz Ciência, n. 84, dez. 2020 – jan.-fev. 2021. Adaptado).</p><p>Em relação à causa ambiental, o uso da tecnologia mencionada indica a: influência da produção orgânica.</p>", 
+    texto: "<p>Com o objetivo de auxiliar a prevenção e o combate a incêndios no Cerrado, o Centro de Sensoriamento Remoto da Universidade Federal de Minas Gerais (UFMG) desenvolveu um modelo computacional capaz de prever o comportamento do fogo. Essa tecnologia integra o projeto Monitoramento do Cerrado, do qual também participa o Instituto Nacional de Pesquisas Espaciais (Inpe). O instituto produz e processa dados de satélite sobre focos de calor para determinar a localização de incêndios no bioma. Esses focos são o ponto de ignição para o modelo desenvolvido na UFMG: com base em outros dados, como relevo, ventos, umidade e biomassa seca, a ferramenta estima as áreas com maior risco de incêndio e prevê a intensidade e a direção de propagação do fogo no Cerrado brasileiro</p><p>(LAGES, L. Tecnologia antiqueimada. Revista Minas Faz Ciência, n. 84, dez. 2020 – jan.-fev. 2021. Adaptado)</p><p>Em relação à causa ambiental, o uso da tecnologia mencionada indica a: influência da produção orgânica.</p>", 
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2425,7 +2425,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A Roda dos Expostos de Salvador (Bahia) data de 1726 e foi uma das instituições implantadas com o objetivo de acolher e prover um encaminhamento para a criança recém-nascida abandonada. Essa assistência fundamenta va-se em práticas caritativas, paternalistas e imediatistas que visavam ao cuidado básico da criança e, especialmente, à salvação da sua alma, via batismo, devido à alta mortalidade.</p><p>(BORRIONE, R.; CHAVES, A. M. Análise documental e contexto de desenvolvimento. Disponível em: www.scielo.br. Acesso em: 15 ago. 2013)</p><p>A instituição apresentada no texto justificava-se pelo(a): reconhecimento de vínculos familiares.</p>",
+    texto: "<p>A Roda dos Expostos de Salvador - Bahia, data de 1726 e foi uma das instituições implantadas com o objetivo de acolher e prover um encaminhamento para a criança recém-nascida abandonada. Essa assistência fundamenta va-se em práticas caritativas, paternalistas e imediatistas que visavam ao cuidado básico da criança e, especialmente, à salvação da sua alma, via batismo, devido à alta mortalidade.</p><p>(BORRIONE, R.; CHAVES, A. M. Análise documental e contexto de desenvolvimento. Disponível em: www.scielo.br. Acesso em: 15 ago. 2013)</p><p>A instituição apresentada no texto justificava-se pelo(a): reconhecimento de vínculos familiares.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2440,12 +2440,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O rompimento da barragem de Fundão levou muito consigo. A lama soterrou sonhos e modificou de forma permanente centenas de vidas nascidas e criadas em Bento Rodrigues e Paracatu, em Mariana (MG). Mas não somente. Ao se estender ao longo do rio, outras famílias e histórias foram atingidas de formas diferentes. Ao fugirem dos rejeitos que rapidamente tomaram as localidades, deixaram para trás os resquícios da vida que tiveram até o 5 de novembro de 2015. Nada jamais seria igual</p><p>(SANTOS, P. Histórias soterradas. Curinga, n. 19, nov. 2016. Adaptado).</p><p>Conforme o texto, o evento gerou o seguinte impacto na relação entre as pessoas e o seu espaço vivido: fragilização de vínculos afetivos.</p>",
+    texto: "<p>O rompimento da barragem de Fundão levou muito consigo. A lama soterrou sonhos e modificou de forma permanente centenas de vidas nascidas e criadas em Bento Rodrigues e Paracatu, em Mariana (MG). Mas não somente. Ao se estender ao longo do rio, outras famílias e histórias foram atingidas de formas diferentes. Ao fugirem dos rejeitos que rapidamente tomaram as localidades, deixaram para trás os resquícios da vida que tiveram até o 5 de novembro de 2015. Nada jamais seria igual</p><p>(SANTOS, P. Histórias soterradas. Curinga, n. 19, nov. 2016. Adaptado)</p><p>Conforme o texto, o evento gerou o seguinte impacto na relação entre as pessoas e o seu espaço vivido: fragilização de vínculos afetivos.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A finalidade mais marcante em toda a história dos mapas, desde o seu início, teria sido a de estarem sempre voltados à prática, principalmente a serviço da dominação, do poder. Sempre registraram o que mais interessava a uma minoria, fato este que acabou estimulando o incessante aperfeiçoamento deles.</p><p>(MARTINELLI, M. Mapas da geografia e cartografia temática. São Paulo: Contexto, 2011. Adaptado).</p><p>No texto, a cartografia é apresentada como um instrumento usado essencialmente para a: revalorização de culturas reprimidas.</p>",
+    texto: "<p>A finalidade mais marcante em toda a história dos mapas, desde o seu início, teria sido a de estarem sempre voltados à prática, principalmente a serviço da dominação, do poder. Sempre registraram o que mais interessava a uma minoria, fato este que acabou estimulando o incessante aperfeiçoamento deles.</p><p>(MARTINELLI, M. Mapas da geografia e cartografia temática. São Paulo: Contexto, 2011. Adaptado)</p><p>No texto, a cartografia é apresentada como um instrumento usado essencialmente para a: revalorização de culturas reprimidas.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2470,7 +2470,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>As capas dos folhetos de cordel, já então ilustradas por postais fotográficos, desenhos ou fotogramas de filmes, demoravam mais de uma semana para serem transformadas em clichês em Recife ou Fortaleza, o que levou a que santeiros e artesãos locais fossem requisitados para cortar na umburana — madeira preferida para o taco xilográfico pela facilidade do talhe e abundância — princesas, dragões, cangaceiros.</p><p>(CARVALHO, G. Xilogravura: os percursos da criação popular. Revista do Instituto de Estudos Brasileiros, n. 39, 1986. Adaptado).</p><p>No início do século XX, a incorporação da técnica de produção descrita no texto promoveu uma renovação da: estética editorial.</p>", 
+    texto: "<p>As capas dos folhetos de cordel, já então ilustradas por postais fotográficos, desenhos ou fotogramas de filmes, demoravam mais de uma semana para serem transformadas em clichês em Recife ou Fortaleza, o que levou a que santeiros e artesãos locais fossem requisitados para cortar na umburana — madeira preferida para o taco xilográfico pela facilidade do talhe e abundância — princesas, dragões, cangaceiros.</p><p>(CARVALHO, G. Xilogravura: os percursos da criação popular. Revista do Instituto de Estudos Brasileiros, n. 39, 1986. Adaptado)</p><p>No início do século XX, a incorporação da técnica de produção descrita no texto promoveu uma renovação da: estética editorial.</p>", 
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2480,7 +2480,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A pessoa com deficiência de qualquer modalidade — seja visual, auditiva, física ou mental — encontra-se em uma posição de grande vulnerabilidade em relação às pessoas sem deficiência, sendo frequentemente marcante a assimetria das relações de poder na interação entre ambas. Tal assimetria de relação hierárquica é multiplicada conforme a severidade de cada caso, sendo ampliada se a pessoa com necessidades especiais pertencer a um outro grupo de risco, por exemplo, se for mulher ou criança></p><p>(PASIAN, M. S. A negligência parental e a relação com a deficiência: o que mostra a pesquisa nacional. Revista Educação Especial, n. 53, set.-dez. 2015. Adaptado).</p><p>A realidade abordada no texto indica a necessidade de se promover uma ética interpessoal centrada no:  cerceamento, arregimentação e controle de entidades.</p>",
+    texto: "<p>A pessoa com deficiência de qualquer modalidade — seja visual, auditiva, física ou mental — encontra-se em uma posição de grande vulnerabilidade em relação às pessoas sem deficiência, sendo frequentemente marcante a assimetria das relações de poder na interação entre ambas. Tal assimetria de relação hierárquica é multiplicada conforme a severidade de cada caso, sendo ampliada se a pessoa com necessidades especiais pertencer a um outro grupo de risco, por exemplo, se for mulher ou criança></p><p>(PASIAN, M. S. A negligência parental e a relação com a deficiência: o que mostra a pesquisa nacional. Revista Educação Especial, n. 53, set.-dez. 2015. Adaptado)</p><p>A realidade abordada no texto indica a necessidade de se promover uma ética interpessoal centrada no:  cerceamento, arregimentação e controle de entidades.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
