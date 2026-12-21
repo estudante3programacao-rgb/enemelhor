@@ -1945,7 +1945,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O concreto utilizado na construção civil é um material formado por cimento misturado a areia, a brita e a água. A areia é normalmente extraída de leitos de rios e a brita, oriunda da fragmentação de rochas. Impactos ambientais gerados no uso do concreto estão associados à extração de recursos minerais e ao descarte indiscriminado desse material. Na tentativa de reverter esse quadro, foi proposta a utilização de concreto reciclado moído em substituição ao particulado rochoso graúdo na fabricação de novo concreto, obtendo um material com as mesmas propriedades que o anterior.</p><p>O benefício ambiental gerado nessa proposta é a redução do(a): extração da brita.</p>", 
+    texto: "<p>O concreto utilizado na construção civil é um material formado por cimento misturado a areia, a brita e a água. A areia é normalmente extraída de leitos de rios e a brita, oriunda da fragmentação de rochas. Impactos ambientais gerados no uso do concreto estão associados à extração de recursos minerais e ao descarte indiscriminado desse material. Na tentativa de reverter esse quadro, foi proposta a utilização de concreto reciclado moído em substituição ao particulado rochoso graúdo na fabricação de novo concreto, obtendo um material com as mesmas propriedades que o anterior.</p><p>O benefício ambiental gerado nessa proposta é a redução da: extração da brita.</p>", 
     resposta: true,
     dificuldade: "fácil"
   },
@@ -1955,7 +1955,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Um alimento orgânico deve apresentar em sua embalagem o selo de uma instituição certificadora, garantindo ao consumidor que, além de ser um alimento isento de agrotóxicos, também é produzido com técnicas planejadas e controladas. A técnica de produção desses alimentos causa menor impacto aos recursos naturais, contribuindo para melhorar a qualidade de vida das pessoas.</p><p>Nesse sistema de produção de alimentos vegetais, o controle de insetos é manejado por meio do(a): utilização de predadores naturais.</p>",
+    texto: "<p>Um alimento orgânico deve apresentar em sua embalagem o selo de uma instituição certificadora, garantindo ao consumidor que, além de ser um alimento isento de agrotóxicos, também é produzido com técnicas planejadas e controladas. A técnica de produção desses alimentos causa menor impacto aos recursos naturais, contribuindo para melhorar a qualidade de vida das pessoas.</p><p>Nesse sistema de produção de alimentos vegetais, o controle de insetos é manejado por meio da: utilização de predadores naturais.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2000,7 +2000,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Os seus líderes terminaram presos e assassinados. A “marujada” rebelde foi inteiramente expulsa da esquadra. Num sentido histórico, porém, eles foram vitoriosos. A “chibata” e outros castigos físicos infamantes nunca mais foram oficialmente utilizados; a partir de então, os marinheiros – agora respeitados – teriam suas condições de vida melhoradas significativamente. Sem dúvida fizeram avançar a História.</p><p>(MAESTRI, M. 1910: a revolta dos marinheiros – uma saga negra. São Paulo: Global, 1982.)</p><p>A eclosão desse conflito foi resultado da tensão acumulada na Marinha do Brasil pelo(a): manutenção da mentalidade escravocrata da oficialidade após a queda do regime imperial.</p>",
+    texto: "<p>Os seus líderes terminaram presos e assassinados. A “marujada” rebelde foi inteiramente expulsa da esquadra. Num sentido histórico, porém, eles foram vitoriosos. A “chibata” e outros castigos físicos infamantes nunca mais foram oficialmente utilizados; a partir de então, os marinheiros – agora respeitados – teriam suas condições de vida melhoradas significativamente. Sem dúvida fizeram avançar a História.</p><p>(MAESTRI, M. 1910: a revolta dos marinheiros – uma saga negra. São Paulo: Global, 1982.)</p><p>A eclosão desse conflito foi resultado da tensão acumulada na Marinha do Brasil pela: manutenção da mentalidade escravocrata da oficialidade após a queda do regime imperial.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2020,7 +2020,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>No início da década de 1990, dois biólogos importantes, Redford e Robinson, produziram um modelo largamente aceito de “produção sustentável” que previa quantos indivíduos de cada espécie poderiam ser caçados de forma sustentável baseado nas suas taxas de reprodução. Os seringueiros do Alto Juruá tinham um modelo diferente: a quem lhes afirmava que estavam caçando acima do sustentável (dentro do modelo), eles diziam que não, que o nível da caça dependia da existência de áreas de refúgio em que ninguém caçava. Ora, esse acabou sendo o modelo batizado de “fonte-ralo” proposto dez anos após o primeiro por Novaro, Bodmer e o próprio Redford e que suplantou o modelo anterior.</p><p>(CUNHA, M. C. Revista USP, n. 75, set.-nov. 2007.)</p><p>No contexto da produção científica, a necessidade de reconstrução desse modelo, conforme exposto no texto, foi determinada pelo confronto com um(a): conhecimento empírico apropriado pelo senso comum.</p>",
+    texto: "<p>No início da década de 1990, dois biólogos importantes, Redford e Robinson, produziram um modelo largamente aceito de “produção sustentável” que previa quantos indivíduos de cada espécie poderiam ser caçados de forma sustentável baseado nas suas taxas de reprodução. Os seringueiros do Alto Juruá tinham um modelo diferente: a quem lhes afirmava que estavam caçando acima do sustentável (dentro do modelo), eles diziam que não, que o nível da caça dependia da existência de áreas de refúgio em que ninguém caçava. Ora, esse acabou sendo o modelo batizado de “fonte-ralo” proposto dez anos após o primeiro por Novaro, Bodmer e o próprio Redford e que suplantou o modelo anterior.</p><p>(CUNHA, M. C. Revista USP, n. 75, set.-nov. 2007.)</p><p>No contexto da produção científica, a necessidade de reconstrução desse modelo, conforme exposto no texto, foi determinada pelo confronto com um: conhecimento empírico apropriado pelo senso comum.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2100,7 +2100,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Uma definição possível para o conceito de arte afro-brasileira pode ser: produção plástica que é feita por negros, mestiços ou brancos a partir de suas experiências sociais com a cultura negra nacional. Exemplos clássicos dessa abordagem são Carybé (1911-1997), Mestre Didi (1917-2013) e Djanira da Motta e Silva (1914-1979), cujas obras emergem e ganham forma em razão do ambiente social no qual habitaram e viveram. Se Didi era um célebre representante da cultura religiosa nagô baiana e brasileira, iniciado desde o ventre no candomblé, Carybé era argentino e, naturalizado brasileiro, envolveu-se de tal modo com essa religião que alguns dos orixás dos quais conhecemos a imagem visual são produções suas.</p><p>(Disponível em: www.premiopipa.com. Acesso em: 13 nov. 2021. Adaptado)</p><p>Sob a perspectiva da multiculturalidade e de acordo com o texto, a produção artística afro-brasileira caracteriza-se pelo(a): estranhamento no modo de apropriação da cultura religiosa de matriz africana.</p>",
+    texto: "<p>Uma definição possível para o conceito de arte afro-brasileira pode ser: produção plástica que é feita por negros, mestiços ou brancos a partir de suas experiências sociais com a cultura negra nacional. Exemplos clássicos dessa abordagem são Carybé (1911-1997), Mestre Didi (1917-2013) e Djanira da Motta e Silva (1914-1979), cujas obras emergem e ganham forma em razão do ambiente social no qual habitaram e viveram. Se Didi era um célebre representante da cultura religiosa nagô baiana e brasileira, iniciado desde o ventre no candomblé, Carybé era argentino e, naturalizado brasileiro, envolveu-se de tal modo com essa religião que alguns dos orixás dos quais conhecemos a imagem visual são produções suas.</p><p>(Disponível em: www.premiopipa.com. Acesso em: 13 nov. 2021. Adaptado)</p><p>Sob a perspectiva da multiculturalidade e de acordo com o texto, a produção artística afro-brasileira caracteriza-se pela: estranhamento no modo de apropriação da cultura religiosa de matriz africana.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2145,7 +2145,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p><img src="albedo.png"></p><p>(Disponível em: www.ibge.gov.br. Acesso em: 11 dez. 2018. Adaptado)</p><p>A geração de imagens por meio da tecnologia ilustrada depende da variação do(a): profundidade do lençol freático.</p>`,
+    texto: `<p><img src="albedo.png"></p><p>(Disponível em: www.ibge.gov.br. Acesso em: 11 dez. 2018. Adaptado)</p><p>A geração de imagens por meio da tecnologia ilustrada depende da variação da: profundidade do lençol freático.</p>`,
     resposta: false,
     dificuldade: "fácil"
   },
@@ -2355,7 +2355,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Um jardineiro está irrigando as plantas de um jardim com uma mangueira. Ele estica completamente a mangueira para se aproximar de algumas flores mais afastadas, sem, no entanto, alcançá-las. Daí, ocorre-lhe que obstruir a extremidade da mangueira com o polegar faz com que o jato de água atinja uma distância maior, comparativamente com a situação sem essa ação, permitindo-lhe molhar aquelas flores mais afastadas. Essa alteração no alcance do jato de água deve-se ao aumento do(a): velocidade da água lançada.",
+    texto: "Um jardineiro está irrigando as plantas de um jardim com uma mangueira. Ele estica completamente a mangueira para se aproximar de algumas flores mais afastadas, sem, no entanto, alcançá-las. Daí, ocorre-lhe que obstruir a extremidade da mangueira com o polegar faz com que o jato de água atinja uma distância maior, comparativamente com a situação sem essa ação, permitindo-lhe molhar aquelas flores mais afastadas. Essa alteração no alcance do jato de água deve-se ao aumento da: velocidade da água lançada.",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2390,7 +2390,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Em toda a sua carreira política, Getúlio Vargas sempre contara com o seu talento pessoal de persuasão e poder de manipulação. Agora, porém, seus amigos começavam a perceber que ele parecia envelhecido e cansado. A principal figura da oposição, concordavam eles, era o belicoso jornalista Carlos Lacerda. Se ao menos pudessem “removê-lo” do cenário político, talvez Vargas se salvasse da situação. Esses seguidores decidiram tomar o assunto em suas próprias mãos com o atentado da Rua Tonelero.</p><p>(SKDIMORE, T. Brasil: de Getúlio a Castelo. Rio de Janeiro: Paz e Terra, 2003. Adaptado)</p><p>Nesse contexto, a ação dos aliados de Getúlio Vargas teve como consequência imediata o(a): intensificação dos ataques do grupo udenista. </p>",
+    texto: "<p>Em toda a sua carreira política, Getúlio Vargas sempre contara com o seu talento pessoal de persuasão e poder de manipulação. Agora, porém, seus amigos começavam a perceber que ele parecia envelhecido e cansado. A principal figura da oposição, concordavam eles, era o belicoso jornalista Carlos Lacerda. Se ao menos pudessem “removê-lo” do cenário político, talvez Vargas se salvasse da situação. Esses seguidores decidiram tomar o assunto em suas próprias mãos com o atentado da Rua Tonelero.</p><p>(SKDIMORE, T. Brasil: de Getúlio a Castelo. Rio de Janeiro: Paz e Terra, 2003. Adaptado)</p><p>Nesse contexto, a ação dos aliados de Getúlio Vargas teve como consequência imediata a: intensificação dos ataques do grupo udenista. </p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2425,7 +2425,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>A Roda dos Expostos de Salvador - Bahia, data de 1726 e foi uma das instituições implantadas com o objetivo de acolher e prover um encaminhamento para a criança recém-nascida abandonada. Essa assistência fundamenta va-se em práticas caritativas, paternalistas e imediatistas que visavam ao cuidado básico da criança e, especialmente, à salvação da sua alma, via batismo, devido à alta mortalidade.</p><p>(BORRIONE, R.; CHAVES, A. M. Análise documental e contexto de desenvolvimento. Disponível em: www.scielo.br. Acesso em: 15 ago. 2013)</p><p>A instituição apresentada no texto justificava-se pelo(a): reconhecimento de vínculos familiares.</p>",
+    texto: "<p>A Roda dos Expostos de Salvador - Bahia, data de 1726 e foi uma das instituições implantadas com o objetivo de acolher e prover um encaminhamento para a criança recém-nascida abandonada. Essa assistência fundamenta va-se em práticas caritativas, paternalistas e imediatistas que visavam ao cuidado básico da criança e, especialmente, à salvação da sua alma, via batismo, devido à alta mortalidade.</p><p>(BORRIONE, R.; CHAVES, A. M. Análise documental e contexto de desenvolvimento. Disponível em: www.scielo.br. Acesso em: 15 ago. 2013)</p><p>A instituição apresentada no texto justificava-se pela: reconhecimento de vínculos familiares.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
