@@ -225,7 +225,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>O que ocorreu na Bahia de 1798, ao contrário das outras situações de contestação política na América portuguesa, é que o projeto que lhe era subjacente não tocou somente na condição, ou no instrumento, da integração subordinada das colônias no império luso. Dessa feita, ao contrário do que se deu nas Minas Gerais (1789), a sedição avançou sobre a sua decorrência. </p><p>(JANCSÓ, I.; PIMENTA, J. P. Peças de um mosaico. In: MOTA, C. G. Org. Viagem incompleta: a experiência brasileira 1500-2000. São Paulo: Senac, 2000)</p><p>A diferença entre as sedições abordadas no texto encontrava-se na pretensão de eliminar a hierarquia militar.</p>",
+    texto: "<p>O que ocorreu na Bahia de 1798, ao contrário das outras situações de contestação política na América portuguesa, é que o projeto que lhe era subjacente não tocou somente na condição, ou no instrumento, da integração subordinada das colônias no império luso. Dessa feita, ao contrário do que se deu nas Minas Gerais - 1789, a sedição avançou sobre a sua decorrência. </p><p>(JANCSÓ, I.; PIMENTA, J. P. Peças de um mosaico. In: MOTA, C. G. Org. Viagem incompleta: a experiência brasileira 1500-2000. São Paulo: Senac, 2000)</p><p>A diferença entre as sedições abordadas no texto encontrava-se na pretensão de eliminar a hierarquia militar.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
