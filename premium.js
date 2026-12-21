@@ -200,7 +200,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "Corredores ecológicos visam mitigar os efeitos da fragmentação dos ecossistemas promovendo a ligação entre diferentes áreas, com o objetivo de proporcionar o deslocamento de animais, a dispersão de sementes e o aumento da cobertura vegetal. São instituídos com base em informações como estudos sobre o deslocamento de espécies, sua área de vida (área necessária para o suprimento de suas necessidades vitais e reprodutivas) e a distribuição de suas populações. (Disponível em: www.mma.gov.br. Acesso em: 30 nov. 2017. Adaptado)<p>Nessa estratégia, a recuperação da biodiversidade é efetiva porque propicia o fluxo gênico.</p>",
+    texto: "Corredores ecológicos visam mitigar os efeitos da fragmentação dos ecossistemas promovendo a ligação entre diferentes áreas, com o objetivo de proporcionar o deslocamento de animais, a dispersão de sementes e o aumento da cobertura vegetal. São instituídos com base em informações como estudos sobre o deslocamento de espécies, sua área de vida - área necessária para o suprimento de suas necessidades vitais e reprodutivas - e a distribuição de suas populações. (Disponível em: www.mma.gov.br. Acesso em: 30 nov. 2017. Adaptado)<p>Nessa estratégia, a recuperação da biodiversidade é efetiva porque propicia o fluxo gênico.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
