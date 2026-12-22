@@ -2015,7 +2015,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Um dos teóricos da democracia moderna, Hans Kelsen, considera elemento essencial da democracia real (não da democracia ideal, que não existe em lugar algum) o método da seleção dos líderes, ou seja, a eleição. Exemplar, neste sentido, é a afirmação de um juiz da Corte Suprema dos Estados Unidos, por ocasião de uma eleição de 1902: “A cabine eleitoral é o templo das instituições americanas, onde cada um de nós é um sacerdote, ao qual é confiada a guarda da arca da aliança e cada um oficia do seu próprio altar”.</p><p>(BOBBIO, N. Teoria geral da política. Rio de Janeiro: Elsevier, 2000. Adaptado)</p><p>As metáforas utilizadas no texto referem-se a uma concepção de democracia fundamentada na: centralidade do indivíduo na sociedade.</p>",
+    texto: "<p>Um dos teóricos da democracia moderna, Hans Kelsen, considera elemento essencial da democracia real - não da democracia ideal, que não existe em lugar algum, o método da seleção dos líderes, ou seja, a eleição. Exemplar, neste sentido, é a afirmação de um juiz da Corte Suprema dos Estados Unidos, por ocasião de uma eleição de 1902: “A cabine eleitoral é o templo das instituições americanas, onde cada um de nós é um sacerdote, ao qual é confiada a guarda da arca da aliança e cada um oficia do seu próprio altar”.</p><p>(BOBBIO, N. Teoria geral da política. Rio de Janeiro: Elsevier, 2000. Adaptado)</p><p>As metáforas utilizadas no texto referem-se a uma concepção de democracia fundamentada na: centralidade do indivíduo na sociedade.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
