@@ -716,7 +716,7 @@ h1 {
     display: block;
 }
 
-.premium-nickname {
+/* .premium-nickname {
     max-width: 600px;
     margin: 0 auto;
     background: rgba(255, 255, 255, 0.05);
@@ -724,7 +724,7 @@ h1 {
     padding: 2rem;
     border: 1px solid var(--vidro);
     border-radius: 16px;    
-}
+}*/
 
 .NomePremium {
     max-width: 600px;
