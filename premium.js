@@ -2120,7 +2120,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Um quebra-cabeça consiste em recobrir um quadrado com triângulos retângulos isósceles, como ilustra a figura.</p><p><img src="trianguloisosceles.png"></p><p>Uma artesã confecciona um quebra-cabeça como o descrito, de tal modo que a menor das peças é um triângulo retângulo isósceles cujos catetos medem 2 cm.</p><p>O quebra-cabeça, quando montado, resultará em um quadrado cuja medida do lado, em centímetro, é: 7 2.</p>`,
+    texto: `<p>Um quebra-cabeça consiste em recobrir um quadrado com triângulos retângulos isósceles, como ilustra a figura.</p><p style="text-align: center;"><img src="trianguloisosceles.png"></p><p>Uma artesã confecciona um quebra-cabeça como o descrito, de tal modo que a menor das peças é um triângulo retângulo isósceles cujos catetos medem 2 cm.</p><p>O quebra-cabeça, quando montado, resultará em um quadrado cuja medida do lado, em centímetro, é: 7 2.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
