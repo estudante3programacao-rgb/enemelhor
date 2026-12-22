@@ -1660,7 +1660,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Um grupo de alunos realizou um experimento para observar algumas propriedades dos ácidos, adicionando um pedaço de mármore - CaCO<sub>3</sub> a uma solução aquosa de ácido clorídrico - HCl, observando a liberação de um gás e o aumento da temperatura.</p><p><img src="gasdioxido.png"></p><p>O gás obtido no experimento é o: CO<sub>2</sub>.</p>`,
+    texto: `<p>Um grupo de alunos realizou um experimento para observar algumas propriedades dos ácidos, adicionando um pedaço de mármore - CaCO<sub>3</sub> a uma solução aquosa de ácido clorídrico - HCl, observando a liberação de um gás e o aumento da temperatura.</p><p style="text-align: center;"><img src="gasdioxido.png"></p><p>O gás obtido no experimento é o: CO<sub>2</sub>.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
