@@ -1705,7 +1705,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>A produção de vacinas exige uma sequência de procedimentos, além do cumprimento estrito de verificações de segurança. No esquema, estão demonstradas as etapas básicas realizadas para a fabricação de uma vacina utilizando a tecnologia tradicional e o efeito dela no organismo.</p><p><img src="vacinas.png"></p><p>O antígeno utilizado na vacina causa um efeito protetor contra o vírus porque: induz a produção de proteínas neutralizadoras.</p>`,
+    texto: `<p>A produção de vacinas exige uma sequência de procedimentos, além do cumprimento estrito de verificações de segurança. No esquema, estão demonstradas as etapas básicas realizadas para a fabricação de uma vacina utilizando a tecnologia tradicional e o efeito dela no organismo.</p><p style="text-align: center;"><img src="vacinas.png"></p><p>O antígeno utilizado na vacina causa um efeito protetor contra o vírus porque: induz a produção de proteínas neutralizadoras.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
