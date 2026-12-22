@@ -310,7 +310,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "A bomba reduz neutros e neutrinos, e abana-se com o leque da reação em cadeia (ANDRADE, C. D. Poesia completa e prosa. Rio de Janeiro: Aguilar, 1973. Fragmento.) Nesse fragmento de poema, o autor refere-se à bomba atômica de urânio. Essa reação é dita “em cadeia” porque na fissão do <sup>235</sup>U ocorre uma liberação de prótons, que bombardearão outros núcleos.", 
+    texto: "A bomba reduz neutros e neutrinos, e abana-se com o leque da reação em cadeia (ANDRADE, C. D. Poesia completa e prosa. Rio de Janeiro: Aguilar, 1973. Fragmento) Nesse fragmento de poema, o autor refere-se à bomba atômica de urânio. Essa reação é dita “em cadeia” porque na fissão do <sup>235</sup>U ocorre uma liberação de prótons, que bombardearão outros núcleos.", 
     resposta: false,
     dificuldade: "fácil"
   },
