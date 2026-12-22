@@ -2245,7 +2245,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Um curioso estudante, empolgado com a aula de circuito elétrico que assistiu na escola, resolve desmontar sua lanterna. Utilizando-se da lâmpada e da pilha, retiradas do equipamento, e de um fio com as extremidades descascadas, faz as seguintes ligações com a intenção de acender a lâmpada: <p><img src="lanternapolo.png"></p></p><p></p>(GONÇALVES FILHO, A.; BAROLLI, E. Instalação Elétrica: investigando e aprendendo. São Paulo: Scipione, 1997. Adaptado)<p>Tendo por base os esquemas mostrados, em quais casos a lâmpada acendeu: [1], [3], [7].</p>`,
+    texto: "<p> Na linha de uma tradição antiga, o astrônomo grego Ptolomeu 100-170 d.C., afirmou a tese do geocentrismo, segundo a qual a Terra seria o centro do universo, sendo que o Sol, a Lua e os planetas girariam em seu redor em órbitas circulares. A teoria de Ptolomeu resolvia de modo razoável os problemas astronômicos da sua época. Vários séculos mais tarde, o clérigo e astrônomo polonês Nicolau Copérnico 1473-1543, ao encontrar inexatidões na teoria de Ptolomeu, formulou a teoria do heliocentrismo, segundo a qual o Sol deveria ser considerado o centro do universo, com a Terra, a Lua e os planetas girando circularmente em torno dele. Por fim, o astrônomo e matemático alemão Johannes Kepler 1571- 1630, depois de estudar o planeta Marte por cerca de trinta anos, verificou que a sua órbita é elíptica. Esse resultado generalizou-se para os demais planetas.A respeito dos estudiosos citados no texto, é correto afirmar que: Copérnico viveu em uma época em que a pesquisa científica era livre e amplamente incentivada pelas autoridades.</p>",
     resposta: false,
     dificuldade: "fácil"
   },
