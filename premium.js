@@ -2200,7 +2200,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>O quadro lista alguns dispositivos eletrônicos presentes no dia a dia, bem como a faixa de força eletromotriz necessária ao seu funcionamento.</p><p><img src="eletromotriz.png"></p><p>Considere que uma bateria é construída pela associação em série de três pilhas de lítio-iodo, nas condições-padrão, conforme as semirreações de redução apresentadas.</p><p>(I2<sub>2</sub>+ 2 e<sup>-</sup> I)</p><p>Essa bateria é adequada para o funcionamento do dispositivo eletrônico constante no número: IV</p>`,
+    texto: `<p>O quadro lista alguns dispositivos eletrônicos presentes no dia a dia, bem como a faixa de força eletromotriz necessária ao seu funcionamento.</p><p><img src="eletromotriz.png"></p><p>Considere que uma bateria é construída pela associação em série de três pilhas de lítio-iodo, nas condições-padrão, conforme as semirreações de redução apresentadas.</p><p>-I2<sub>2</sub>+ 2 e<sup>-</sup> I-</p><p>Essa bateria é adequada para o funcionamento do dispositivo eletrônico constante no número: IV</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
