@@ -2030,12 +2030,12 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Em uma aula sobre metabolismo energético, foi apresentado um experimento clássico realizado por Engelmann. Um recipiente contendo bactérias aeróbias e uma alga verde filamentosa foi submetido à iluminação de uma fonte de luz, representada pelo microespectro. Após a explicação, um aluno esquematizou na lousa o resultado do referido experimento.</p><p style="text-align: center;"<img src="microespectro.png"></p><p>Considerando a figura, a faixa do microespectro em que a alga possui maior taxa de realização fotossintética é a do: Violeta.</p>`,
+    texto: `<p>Em uma aula sobre metabolismo energético, foi apresentado um experimento clássico realizado por Engelmann. Um recipiente contendo bactérias aeróbias e uma alga verde filamentosa foi submetido à iluminação de uma fonte de luz, representada pelo microespectro. Após a explicação, um aluno esquematizou na lousa o resultado do referido experimento.</p><p style="text-align: center;"><img src="microespectro.png"></p><p>Considerando a figura, a faixa do microespectro em que a alga possui maior taxa de realização fotossintética é a do: Violeta.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Uma população  - momento A - sofre isolamento em duas subpopulações  - momento B - por um fator de isolamento - I. Passado um tempo, essas subpopulações apresentam características fenotípicas e genotípicas que as distinguem - momento C, representadas na figura pelas tonalidades de cor. O posterior desaparecimento do fator de isolamento I pode levar, no momento D, às situações D1 e D2.</p><p><img src="isolamento.png"></p><p>A representação indica que, no momento D, na situação: D1 ocorrem duas populações separadas por isolamento reprodutivo.</p>`,
+    texto: `<p>Uma população  - momento A - sofre isolamento em duas subpopulações  - momento B - por um fator de isolamento - I. Passado um tempo, essas subpopulações apresentam características fenotípicas e genotípicas que as distinguem - momento C, representadas na figura pelas tonalidades de cor. O posterior desaparecimento do fator de isolamento I pode levar, no momento D, às situações D1 e D2.</p><p style="text-align: center;"><img src="isolamento.png"></p><p>A representação indica que, no momento D, na situação: D1 ocorrem duas populações separadas por isolamento reprodutivo.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
