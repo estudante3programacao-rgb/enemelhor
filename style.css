@@ -363,6 +363,7 @@ h1 {
     background: linear-gradient(90deg, var(--primaria), var(--secundaria));
     transition: width 0.7s ease;
 }
+
 .naosou:hover {
     background: #8b5cf6;
     color: white;
@@ -627,7 +628,6 @@ h1 {
     border-color: var(--secundaria);
     box-shadow: 0 0 10px rgba(79, 70, 229, 0.3);
 }
-
 
 .teste-botoes-premium {
     display: flex;
