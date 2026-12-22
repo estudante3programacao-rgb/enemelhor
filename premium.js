@@ -2035,7 +2035,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: `<p>Uma população  - momento A - sofre isolamento em duas subpopulações  - momento B - por um fator de isolamento - I. Passado um tempo, essas subpopulações apresentam características fenotípicas e genotípicas que as distinguem (momento C), representadas na figura pelas tonalidades de cor. O posterior desaparecimento do fator de isolamento I pode levar, no momento D, às situações D1 e D2.</p><p><img src="isolamento.png"></p><p>A representação indica que, no momento D, na situação: D1 ocorrem duas populações separadas por isolamento reprodutivo.</p>`,
+    texto: `<p>Uma população  - momento A - sofre isolamento em duas subpopulações  - momento B - por um fator de isolamento - I. Passado um tempo, essas subpopulações apresentam características fenotípicas e genotípicas que as distinguem - momento C, representadas na figura pelas tonalidades de cor. O posterior desaparecimento do fator de isolamento I pode levar, no momento D, às situações D1 e D2.</p><p><img src="isolamento.png"></p><p>A representação indica que, no momento D, na situação: D1 ocorrem duas populações separadas por isolamento reprodutivo.</p>`,
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2080,7 +2080,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Entre esses preconceitos estava o canibalismo. A prática não era, porém, uma mentira, uma invenção europeia, mas um ritual controlado por regras. Entre os tupis, por exemplo, os guerreiros se sentiam honrados quando morriam em um banquete canibal. Para os europeus, no entanto, comer carne humana era abominável, pois nem mesmo os leões ingeriam seus semelhantes. Portanto, para os conquistadores, o canibalismo era sinônimo de barbarismo e da incapacidade de se autogovernar.</p><p>(RAMINELLI, R. Canibalismo para alemão ver. In: FIGUEIREDO, L. (Org.). História do Brasil para ocupados. Rio de Janeiro: Casa da Palavra, 2013. Adaptado)</p><p>No texto, europeus e ameríndios atribuíram à prática relatada, respectivamente, o significado de: selvageria — empoderamento.</p>",
+    texto: "<p>Entre esses preconceitos estava o canibalismo. A prática não era, porém, uma mentira, uma invenção europeia, mas um ritual controlado por regras. Entre os tupis, por exemplo, os guerreiros se sentiam honrados quando morriam em um banquete canibal. Para os europeus, no entanto, comer carne humana era abominável, pois nem mesmo os leões ingeriam seus semelhantes. Portanto, para os conquistadores, o canibalismo era sinônimo de barbarismo e da incapacidade de se autogovernar.</p><p>(RAMINELLI, R. Canibalismo para alemão ver. In: FIGUEIREDO, L. - Org. História do Brasil para ocupados. Rio de Janeiro: Casa da Palavra, 2013. Adaptado)</p><p>No texto, europeus e ameríndios atribuíram à prática relatada, respectivamente, o significado de: selvageria — empoderamento.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
@@ -2185,7 +2185,7 @@ const perguntasPremium = [
     dificuldade: "fácil"
   },
   {
-    texto: "<p>Conforme regulamento da Agência Nacional de Aviação Civil - Anac, o passageiro que embarcar em voo doméstico poderá transportar bagagem de mão, contudo a soma das dimensões da bagagem (altura + comprimento + largura) não pode ser superior a 115 cm.</p><p>A figura mostra a planificação de uma caixa que tem a forma de um paralelepípedo retângulo.</p><p>O maior valor possível para x, em centímetros, para que a caixa permaneça dentro dos padrões permitidos pela Anac é: 49.</p>",
+    texto: "<p>Conforme regulamento da Agência Nacional de Aviação Civil - Anac, o passageiro que embarcar em voo doméstico poderá transportar bagagem de mão, contudo a soma das dimensões da bagagem [ altura + comprimento + largura ] não pode ser superior a 115 cm.</p><p>A figura mostra a planificação de uma caixa que tem a forma de um paralelepípedo retângulo.</p><p>O maior valor possível para x, em centímetros, para que a caixa permaneça dentro dos padrões permitidos pela Anac é: 49.</p>",
     resposta: true,
     dificuldade: "fácil"
   },
