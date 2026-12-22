@@ -727,13 +727,13 @@ h1 {
 }
 
 .NomePremium {
-  width: 50%;
-  height: 10px;
-  background: #ddd;
-  border-radius: 10px;
-  overflow: hidden;
-  margin: 0 auto;
-  margin-botton: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    padding: 2rem;
+    border: 1px solid var(--vidro);
+    border-radius: 16px;
 }
 
 .premium-login {
